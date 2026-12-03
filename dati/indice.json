@@ -7,9 +7,9 @@
       "data": "2026-11-21"
     },
     "carburanti.json": {
-      "byte": 1086,
-      "sha256": "edb5bb9b2e0dc1e4c9ab7ec4bd21e8b4e7b2b729dfc034ee93eaeea9f2fc2aeb",
-      "data": "2026-11-23"
+      "byte": 1085,
+      "sha256": "78d59ff13ea7d47ed5bf021b97bec384684c87ee0a229eb6fcee0759b39eeb8d",
+      "data": "2026-11-30"
     },
     "listino.json": {
       "byte": 288075,
@@ -17,8 +17,8 @@
       "data": "2026-11-21"
     },
     "storico_carburanti_it.csv": {
-      "byte": 35024,
-      "sha256": "4763dcfebf527ba27bc8ae7e2d7007e2bb313f87af23c18a561253ff59647cc3"
+      "byte": 35056,
+      "sha256": "82fe800dc908b0338964f976e5fd8f53c7e563a19ab656385b5f79b95e763030"
     },
     "tariffe.json": {
       "byte": 794,
