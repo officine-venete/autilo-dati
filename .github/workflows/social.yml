@@ -40,7 +40,7 @@ jobs:
       - name: Ricorda cosa è stato caricato
         if: always()
         run: |
-          git add social/caricati.json social/stato.json 2>/dev/null || true
+          git add social/
           if git diff --cached --quiet; then
             exit 0
           fi
