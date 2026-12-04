@@ -55,7 +55,22 @@ def test_senza_chiave_non_fa_niente(monkeypatch, tmp_path, capsys):
     (social / "coda" / "prova.json").write_text(json.dumps({"post": [post(domani)]}))
     monkeypatch.setattr(sb, "SOCIAL", social)
     monkeypatch.setattr(sb, "CARICATI", social / "caricati.json")
+    monkeypatch.setattr(sb, "STATO", social / "stato.json")
     monkeypatch.delenv("BUFFER_TOKEN", raising=False)
     assert sb.main() == 0
     assert "manca il segreto BUFFER_TOKEN" in capsys.readouterr().out
     assert not (social / "caricati.json").exists()
+
+
+def test_con_la_chiave_controlla_i_canali_anche_senza_post(monkeypatch, tmp_path):
+    social = tmp_path / "social"
+    (social / "coda").mkdir(parents=True)
+    monkeypatch.setattr(sb, "SOCIAL", social)
+    monkeypatch.setattr(sb, "CARICATI", social / "caricati.json")
+    monkeypatch.setattr(sb, "STATO", social / "stato.json")
+    monkeypatch.setenv("BUFFER_TOKEN", "chiave-di-prova")
+    monkeypatch.setattr(sb, "canali", lambda token: {"facebook": {"id": "1", "nome": "Autilo"}})
+    assert sb.main() == 0
+    stato = json.loads((social / "stato.json").read_text())
+    assert stato == {"chiave": "funziona", "canali": {"facebook": "Autilo"}, "mancano": ["x"]}
+    assert "chiave-di-prova" not in (social / "stato.json").read_text()

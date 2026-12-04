@@ -6,7 +6,9 @@ escono entro ORIZZONTE: Buffer li pubblica all'ora stabilita. Così in Buffer
 restano pochi post alla volta (il piano gratuito ne tiene 10 per canale).
 
 Quello che è già stato caricato è in social/caricati.json, per non caricarlo
-due volte. Senza il segreto BUFFER_TOKEN lo script non fa niente.
+due volte. A ogni giro controlla anche la chiave e i canali collegati e
+scrive l'esito, senza segreti, in social/stato.json. Senza il segreto
+BUFFER_TOKEN lo script non fa niente.
 """
 from __future__ import annotations
 
@@ -22,6 +24,7 @@ from zoneinfo import ZoneInfo
 RADICE = pathlib.Path(__file__).resolve().parent.parent
 SOCIAL = RADICE / "social"
 CARICATI = SOCIAL / "caricati.json"
+STATO = SOCIAL / "stato.json"
 API = "https://api.buffer.com"
 IMMAGINI = "https://raw.githubusercontent.com/officine-venete/autilo-dati/main/social/immagini/"
 ITALIA = ZoneInfo("Europe/Rome")
@@ -87,19 +90,25 @@ def graphql(token: str, query: str) -> dict:
     return risposta["data"]
 
 
-def canali(token: str) -> dict[str, str]:
-    """Id dei canali Buffer di Autilo per ogni rete."""
+def canali(token: str) -> dict[str, dict]:
+    """Canali Buffer di Autilo per ogni rete: {"facebook": {"id", "nome"}, ...}."""
     org = graphql(token, "query { account { organizations { id name } } }")
     organizzazioni = org["account"]["organizations"]
-    trovati: dict[str, str] = {}
+    trovati: dict[str, dict] = {}
     for o in organizzazioni:
         dati = graphql(token, f"query {{ channels(input: {{ organizationId: {stringa(o['id'])} }}) "
                               "{ id name service } }")
         for c in dati["channels"]:
             for rete, servizi in RETI.items():
                 if c["service"].lower() in servizi:
-                    trovati.setdefault(rete, c["id"])
+                    trovati.setdefault(rete, {"id": c["id"], "nome": c["name"]})
     return trovati
+
+
+def scrivi_stato(stato: dict) -> None:
+    """Esito dell'ultimo controllo della chiave e dei canali (senza segreti)."""
+    STATO.write_text(json.dumps(stato, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
+                     encoding="utf-8")
 
 
 def crea_post(token: str, canale: str, testo: str, ora: dt.datetime, immagine: str) -> str:
@@ -128,21 +137,36 @@ def main() -> int:
     adesso = dt.datetime.now(dt.timezone.utc)
     caricati = leggi_caricati()
     lavoro = da_caricare(leggi_coda(), caricati, adesso)
+    if not token:
+        if lavoro:
+            print(f"::notice::{len(lavoro)} post da caricare, ma manca il segreto BUFFER_TOKEN.")
+        else:
+            print("Manca il segreto BUFFER_TOKEN; nessun post da caricare adesso.")
+        return 0
+    # Ogni volta si controllano chiave e canali, anche senza post da caricare.
+    try:
+        trovati = canali(token)
+    except RuntimeError as e:
+        scrivi_stato({"chiave": "non funziona", "errore": str(e)[:300]})
+        print(f"::error::{e}")
+        return 1
+    scrivi_stato({"chiave": "funziona",
+                  "canali": {rete: c["nome"] for rete, c in sorted(trovati.items())},
+                  "mancano": [rete for rete in RETI if rete not in trovati]})
+    for rete in RETI:
+        if rete not in trovati:
+            print(f"::warning::In Buffer non c'è un canale {rete} collegato.")
     if not lavoro:
         print("Nessun post da caricare su Buffer adesso.")
         return 0
-    if not token:
-        print(f"::notice::{len(lavoro)} post da caricare, ma manca il segreto BUFFER_TOKEN.")
-        return 0
-    ids = canali(token)
     errori = 0
     for post, rete in lavoro:
-        if rete not in ids:
-            print(f"::error::In Buffer non c'è un canale {rete} collegato.")
+        if rete not in trovati:
+            print(f"::error::{post['id']}: in Buffer non c'è un canale {rete} collegato.")
             errori += 1
             continue
         try:
-            buffer_id = crea_post(token, ids[rete], post[TESTO[rete]], quando(post),
+            buffer_id = crea_post(token, trovati[rete]["id"], post[TESTO[rete]], quando(post),
                                   IMMAGINI + post["immagine"])
         except RuntimeError as e:
             print(f"::error::{post['id']} su {rete}: {e}")
