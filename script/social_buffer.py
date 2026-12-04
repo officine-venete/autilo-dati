@@ -112,7 +112,12 @@ def scrivi_stato(stato: dict) -> None:
                      encoding="utf-8")
 
 
-def crea_post(token: str, canale: str, testo: str, ora: dt.datetime, immagine: str) -> str:
+# Dati che alcune reti vogliono in più: per Facebook il tipo di post.
+METADATI = {"facebook": "metadata: { facebook: { type: post } }", "x": ""}
+
+
+def crea_post(token: str, canale: str, testo: str, ora: dt.datetime, immagine: str,
+              rete: str = "x") -> str:
     due_at = ora.strftime("%Y-%m-%dT%H:%M:%S.000Z")
     query = f"""mutation {{
   createPost(input: {{
@@ -122,6 +127,7 @@ def crea_post(token: str, canale: str, testo: str, ora: dt.datetime, immagine: s
     mode: customScheduled
     dueAt: {stringa(due_at)}
     assets: [{{ image: {{ url: {stringa(immagine)} }} }}]
+    {METADATI[rete]}
   }}) {{
     ... on PostActionSuccess {{ post {{ id dueAt }} }}
     ... on MutationError {{ message }}
@@ -153,9 +159,10 @@ def main() -> int:
         scrivi_stato({"chiave": "non funziona", "errore": errore})
         print(f"::error::{errore}")
         return 1
-    scrivi_stato({"chiave": "funziona",
-                  "canali": {rete: c["nome"] for rete, c in sorted(trovati.items())},
-                  "mancano": [rete for rete in RETI if rete not in trovati]})
+    stato = {"chiave": "funziona",
+             "canali": {rete: c["nome"] for rete, c in sorted(trovati.items())},
+             "mancano": [rete for rete in RETI if rete not in trovati]}
+    scrivi_stato(stato)
     for rete in RETI:
         if rete not in trovati:
             print(f"::warning::In Buffer non c'è un canale {rete} collegato.")
@@ -163,16 +170,20 @@ def main() -> int:
         print("Nessun post da caricare su Buffer adesso.")
         return 0
     errori = 0
+    problemi: list[str] = []
     for post, rete in lavoro:
         if rete not in trovati:
             print(f"::error::{post['id']}: in Buffer non c'è un canale {rete} collegato.")
+            problemi.append(f"{post['id']}: manca il canale {rete}")
             errori += 1
             continue
         try:
             buffer_id = crea_post(token, trovati[rete]["id"], post[TESTO[rete]], quando(post),
-                                  IMMAGINI + post["immagine"])
-        except RuntimeError as e:
-            print(f"::error::{post['id']} su {rete}: {e}")
+                                  IMMAGINI + post["immagine"], rete)
+        except Exception as e:  # noqa: BLE001 - si prova con gli altri post
+            messaggio = f"{post['id']} su {rete}: {type(e).__name__}: {e}".replace(token, "***")
+            print(f"::error::{messaggio}")
+            problemi.append(messaggio[:300])
             errori += 1
             continue
         caricati.setdefault(post["id"], {})[rete] = {
@@ -180,6 +191,8 @@ def main() -> int:
             "caricato": adesso.strftime("%Y-%m-%dT%H:%M:%SZ"),
         }
         print(f"{post['id']} {post['ora']} su {rete}: caricato ({post['titolo']})")
+    stato["errori"] = problemi
+    scrivi_stato(stato)
     CARICATI.parent.mkdir(parents=True, exist_ok=True)
     CARICATI.write_text(json.dumps(caricati, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                         encoding="utf-8")
