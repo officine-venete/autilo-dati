@@ -75,3 +75,13 @@ def test_con_la_chiave_controlla_i_canali_anche_senza_post(monkeypatch, tmp_path
     stato = json.loads((social / "stato.json").read_text())
     assert stato == {"chiave": "funziona", "canali": {"facebook": "Autilo"}, "mancano": ["x"]}
     assert "chiave-di-prova" not in (social / "stato.json").read_text()
+
+
+def test_crea_la_cartella_social_se_non_c_e(monkeypatch, tmp_path):
+    social = tmp_path / "social"  # non esiste ancora: nessun post approvato
+    monkeypatch.setattr(sb, "SOCIAL", social)
+    monkeypatch.setattr(sb, "CARICATI", social / "caricati.json")
+    monkeypatch.setattr(sb, "STATO", social / "stato.json")
+    monkeypatch.delenv("BUFFER_TOKEN", raising=False)
+    assert sb.main() == 0
+    assert (social / "stato.json").exists()

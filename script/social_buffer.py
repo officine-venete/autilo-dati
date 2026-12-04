@@ -107,6 +107,7 @@ def canali(token: str) -> dict[str, dict]:
 
 def scrivi_stato(stato: dict) -> None:
     """Esito dell'ultimo controllo della chiave e dei canali (senza segreti)."""
+    STATO.parent.mkdir(parents=True, exist_ok=True)
     STATO.write_text(json.dumps(stato, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                      encoding="utf-8")
 
@@ -179,6 +180,7 @@ def main() -> int:
             "caricato": adesso.strftime("%Y-%m-%dT%H:%M:%SZ"),
         }
         print(f"{post['id']} {post['ora']} su {rete}: caricato ({post['titolo']})")
+    CARICATI.parent.mkdir(parents=True, exist_ok=True)
     CARICATI.write_text(json.dumps(caricati, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                         encoding="utf-8")
     return 1 if errori else 0
