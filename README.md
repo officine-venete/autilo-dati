@@ -44,6 +44,22 @@ che per l'Italia riporta le medie nazionali comunicate dal MASE.
 `tool/genera_catalogo.py`; poi si copiano qui insieme a `tariffe.json`. Il
 workflow rifà l'indice e lo pubblica.
 
+## Post social
+
+Due volte a settimana Autilo pubblica su Facebook e su X un confronto tra
+due auto del catalogo. Le bozze si preparano nel progetto dell'app; quelle
+approvate arrivano qui:
+
+- `social/coda/*.json`: i post approvati, con data, ora (italiana), testi
+  per Facebook e per X e nome dell'immagine;
+- `social/immagini/`: le immagini dei post;
+- `social/caricati.json`: i post già mandati a Buffer.
+
+Il workflow "Post social su Buffer" (`.github/workflows/social.yml`) gira
+ogni giorno e manda a [Buffer](https://buffer.com) i post che escono nei 6
+giorni successivi; Buffer li pubblica all'ora stabilita. Serve il segreto
+`BUFFER_TOKEN` (chiave API di Buffer).
+
 ## Fonti e licenze
 
 - Prezzi dei carburanti: Commissione europea, DG Energia,

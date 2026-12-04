@@ -1,0 +1,54 @@
+name: Post social su Buffer
+
+# Ogni giorno manda a Buffer i post approvati che escono nei prossimi giorni
+# (script/social_buffer.py). Buffer li pubblica su Facebook e su X.
+on:
+  schedule:
+    # Ogni giorno alle 06:23 UTC (07:23 in Italia, 08:23 con l'ora legale).
+    - cron: "23 6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "social/coda/**"
+      - "script/social_buffer.py"
+      - ".github/workflows/social.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post-social
+  cancel-in-progress: false
+
+jobs:
+  carica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Carica su Buffer i post dei prossimi giorni
+        env:
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+        run: python script/social_buffer.py
+
+      - name: Ricorda cosa è stato caricato
+        if: always()
+        run: |
+          git add social/caricati.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Post social caricati su Buffer"
+          for i in 1 2 3; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep 5
+          done
+          exit 1
