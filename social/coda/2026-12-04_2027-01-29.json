@@ -1,0 +1,304 @@
+{
+ "approvato_il": "2026-12-04",
+ "post": [
+  {
+   "id": "2026-12-04",
+   "data": "2026-12-04",
+   "ora": "14:00",
+   "tipo": "rivali",
+   "auto": [
+    "toyota-yaris-ibrida-1490-85kw",
+    "peugeot-208-ibrida-1199-107kw"
+   ],
+   "km": 15000,
+   "anni": 5,
+   "titolo": "Toyota Yaris o Peugeot 208?",
+   "testo_facebook": "Toyota Yaris o Peugeot 208? 🚗\n\nCon 15.000 km l'anno, in 5 anni la Toyota Yaris costa circa 2.870 € meno: 26.383 € contro 29.252 €, cioè 440 € al mese contro 488 €.\n\nLa Toyota Yaris risparmia soprattutto nel carburante: 1.880 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nConfronta le tue auto, gratis e senza registrazione 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Toyota Yaris o Peugeot 208? 🚗\n\nIn 5 anni, con 15.000 km l'anno, la Toyota Yaris costa circa 2.870 € meno: 26.383 € contro 29.252 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2026-12-04.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "toyota-yaris-ibrida-1490-85kw": 26383,
+    "peugeot-208-ibrida-1199-107kw": 29252
+   },
+   "spostato_da": "2026-12-11"
+  },
+  {
+   "id": "2026-12-11",
+   "data": "2026-12-11",
+   "ora": "12:30",
+   "tipo": "rivali",
+   "auto": [
+    "audi-q3-diesel-1968-110kw",
+    "bmw-x1-ibrida-1499-115kw"
+   ],
+   "km": 20000,
+   "anni": 5,
+   "titolo": "Audi Q3 o BMW X1?",
+   "testo_facebook": "Audi Q3 o BMW X1? 🚗\n\nCon 20.000 km l'anno, in 5 anni la Audi Q3 costa circa 1.590 € meno: 45.183 € contro 46.775 €, cioè 753 € al mese contro 780 €.\n\nLa Audi Q3 risparmia soprattutto nel carburante: 830 €. La BMW X1 però spende meno nella manutenzione: 360 € di differenza.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nProva con le auto che stai guardando 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Audi Q3 o BMW X1? 🚗\n\nIn 5 anni, con 20.000 km l'anno, la Audi Q3 costa circa 1.590 € meno: 45.183 € contro 46.775 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2026-12-11.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "audi-q3-diesel-1968-110kw": 45183,
+    "bmw-x1-ibrida-1499-115kw": 46775
+   },
+   "spostato_da": "2027-01-22"
+  },
+  {
+   "id": "2026-12-15",
+   "data": "2026-12-15",
+   "ora": "12:30",
+   "tipo": "elettrica",
+   "auto": [
+    "volkswagen-polo-benzina-999-81kw",
+    "opel-corsa-elettrica-x-115kw"
+   ],
+   "km": 20000,
+   "anni": 5,
+   "titolo": "Volkswagen Polo o Opel Corsa elettrica?",
+   "testo_facebook": "Volkswagen Polo o Opel Corsa elettrica? 🚗\n\nCon 20.000 km l'anno, in 5 anni sono quasi pari: 34.150 € contro 34.536 €, appena 390 € di differenza.\n\nLa Opel Corsa elettrica però spende meno nei costi di carburante e ricarica: 7.080 € di differenza.\n\nRicaricando sempre alle colonnine, la Opel Corsa elettrica arriverebbe a 41.840 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nFai il tuo confronto con i tuoi km 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Volkswagen Polo o Opel Corsa elettrica? 🚗\n\nIn 5 anni, con 20.000 km l'anno, sono quasi pari: 34.150 € contro 34.536 €.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2026-12-15.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "volkswagen-polo-benzina-999-81kw": 34150,
+    "opel-corsa-elettrica-x-115kw": 34536
+   }
+  },
+  {
+   "id": "2026-12-18",
+   "data": "2026-12-18",
+   "ora": "12:30",
+   "tipo": "rivali",
+   "auto": [
+    "kia-sportage-plugin-1598-132kw",
+    "cupra-formentor-plugin-x-200kw"
+   ],
+   "km": 10000,
+   "anni": 3,
+   "titolo": "Kia Sportage plug-in o Cupra Formentor plug-in?",
+   "testo_facebook": "Kia Sportage plug-in o Cupra Formentor plug-in? 🚗\n\nCon 10.000 km l'anno, in 3 anni la Kia Sportage plug-in costa circa 6.520 € meno: 28.909 € contro 35.427 €, cioè 803 € al mese contro 984 €.\n\nLa Kia Sportage plug-in risparmia soprattutto nell'acquisto, tolto quanto vale l'auto quando la rivendi: 3.310 €.\n\nRicaricando sempre alle colonnine, la Kia Sportage plug-in arriverebbe a 29.586 €. Ricaricando sempre alle colonnine, la Cupra Formentor plug-in arriverebbe a 36.084 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nProva con le auto che stai guardando 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Kia Sportage plug-in o Cupra Formentor plug-in? 🚗\n\nIn 3 anni, con 10.000 km l'anno, la Kia Sportage plug-in costa circa 6.520 € meno: 28.909 € contro 35.427 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2026-12-18.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "kia-sportage-plugin-1598-132kw": 28909,
+    "cupra-formentor-plugin-x-200kw": 35427
+   }
+  },
+  {
+   "id": "2026-12-22",
+   "data": "2026-12-22",
+   "ora": "12:30",
+   "tipo": "motori",
+   "auto": [
+    "fiat-500-ibrida-999-52kw",
+    "fiat-500-elettrica-x-70kw"
+   ],
+   "km": 15000,
+   "anni": 10,
+   "titolo": "Fiat 500: ibrida o elettrica?",
+   "testo_facebook": "Fiat 500: ibrida o elettrica? 🚗\n\nCon 15.000 km l'anno, in 10 anni la versione elettrica costa circa 6.910 € meno: 37.248 € contro 44.157 €, cioè 310 € al mese contro 368 €.\n\nLa versione elettrica risparmia soprattutto nei costi di carburante e ricarica: 9.580 €. La versione ibrida però spende meno nell'acquisto, tolto quanto vale l'auto quando la rivendi: 5.090 € di differenza.\n\nRicaricando sempre alle colonnine, la versione elettrica arriverebbe a 47.422 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nFai il tuo confronto con i tuoi km 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Fiat 500: ibrida o elettrica? 🚗\n\nIn 10 anni, con 15.000 km l'anno, la versione elettrica costa circa 6.910 € meno: 37.248 € contro 44.157 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2026-12-22.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "fiat-500-ibrida-999-52kw": 44157,
+    "fiat-500-elettrica-x-70kw": 37248
+   }
+  },
+  {
+   "id": "2026-12-25-natale",
+   "data": "2026-12-25",
+   "ora": "10:00",
+   "tipo": "auguri",
+   "ricorrenza": "natale",
+   "auto": [],
+   "titolo": "Buon Natale",
+   "testo_facebook": "Buon Natale da Autilo! 🎄\n\nGrazie a chi usa Autilo per fare i conti prima di scegliere l'auto e a chi ci scrive per migliorarla. Buone feste e buona strada a tutti!",
+   "testo_x": "Buon Natale da Autilo! 🎄\n\nGrazie a chi usa Autilo per fare i conti prima di scegliere l'auto. Buone feste e buona strada a tutti!",
+   "immagine": "2026-12-25-natale.png"
+  },
+  {
+   "id": "2026-12-29",
+   "data": "2026-12-29",
+   "ora": "12:30",
+   "tipo": "rivali",
+   "auto": [
+    "mercedes-benz-gla-elettrica-x-165kw",
+    "bmw-x1-diesel-1995-120kw-xdrive"
+   ],
+   "km": 20000,
+   "anni": 5,
+   "titolo": "Mercedes-Benz GLA elettrica o BMW X1?",
+   "testo_facebook": "Mercedes-Benz GLA elettrica o BMW X1? 🚗\n\nCon 20.000 km l'anno, in 5 anni la Mercedes-Benz GLA elettrica costa circa 3.120 € meno: 45.296 € contro 48.414 €, cioè 755 € al mese contro 807 €.\n\nLa Mercedes-Benz GLA elettrica risparmia soprattutto nei costi di carburante e ricarica: 5.680 €. La BMW X1 però spende meno nell'acquisto, tolto quanto vale l'auto quando la rivendi: 4.020 € di differenza.\n\nRicaricando sempre alle colonnine, la Mercedes-Benz GLA elettrica arriverebbe a 54.009 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nConfronta le tue auto, gratis e senza registrazione 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Mercedes-Benz GLA elettrica o BMW X1? 🚗\n\nIn 5 anni, con 20.000 km l'anno, la Mercedes-Benz GLA elettrica costa circa 3.120 € meno: 45.296 € contro 48.414 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2026-12-29.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "mercedes-benz-gla-elettrica-x-165kw": 45296,
+    "bmw-x1-diesel-1995-120kw-xdrive": 48414
+   }
+  },
+  {
+   "id": "2027-01-01-capodanno",
+   "data": "2027-01-01",
+   "ora": "10:30",
+   "tipo": "auguri",
+   "ricorrenza": "capodanno",
+   "auto": [],
+   "titolo": "Buon 2027",
+   "testo_facebook": "Buon 2027 da Autilo! 🥂\n\nChe sia un anno di belle strade e di spese senza sorprese. Se quest'anno c'è un'auto nuova in vista, Autilo ti aiuta a fare i conti 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Buon 2027 da Autilo! 🥂\n\nChe sia un anno di belle strade e di spese senza sorprese. Un'auto nuova in vista? Fai i conti 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2027-01-01-capodanno.png"
+  },
+  {
+   "id": "2027-01-05",
+   "data": "2027-01-05",
+   "ora": "12:30",
+   "tipo": "sorpresa",
+   "auto": [
+    "toyota-aygo-x-ibrida-1490-85kw",
+    "ford-kuga-benzina-x-137kw"
+   ],
+   "km": 15000,
+   "anni": 5,
+   "titolo": "Toyota Aygo X o Ford Kuga?",
+   "testo_facebook": "Toyota Aygo X o Ford Kuga? 🚗\n\nCon 15.000 km l'anno, in 5 anni la Toyota Aygo X costa circa 13.000 € meno: 25.014 € contro 37.987 €, cioè 417 € al mese contro 633 €.\n\nLa Toyota Aygo X risparmia soprattutto nell'acquisto, tolto quanto vale l'auto quando la rivendi: 8.250 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nFai il tuo confronto con i tuoi km 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Toyota Aygo X o Ford Kuga? 🚗\n\nIn 5 anni, con 15.000 km l'anno, la Toyota Aygo X costa circa 13.000 € meno: 25.014 € contro 37.987 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2027-01-05.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "toyota-aygo-x-ibrida-1490-85kw": 25014,
+    "ford-kuga-benzina-x-137kw": 37987
+   }
+  },
+  {
+   "id": "2027-01-08",
+   "data": "2027-01-08",
+   "ora": "12:30",
+   "tipo": "rivali",
+   "auto": [
+    "byd-atto-2-dm-i-plugin-x-156kw",
+    "ford-puma-ibrida-999-114kw"
+   ],
+   "km": 15000,
+   "anni": 5,
+   "titolo": "BYD Atto 2 DM-i plug-in o Ford Puma?",
+   "testo_facebook": "BYD Atto 2 DM-i plug-in o Ford Puma? 🚗\n\nCon 15.000 km l'anno, in 5 anni sono quasi pari: 31.199 € contro 31.361 €, appena 160 € di differenza.\n\nLa Ford Puma però spende meno nell'acquisto, tolto quanto vale l'auto quando la rivendi: 1.210 € di differenza.\n\nRicaricando sempre alle colonnine, la BYD Atto 2 DM-i plug-in arriverebbe a 33.146 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nProva con le auto che stai guardando 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "BYD Atto 2 DM-i plug-in o Ford Puma? 🚗\n\nIn 5 anni, con 15.000 km l'anno, sono quasi pari: 31.199 € contro 31.361 €.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2027-01-08.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "byd-atto-2-dm-i-plugin-x-156kw": 31199,
+    "ford-puma-ibrida-999-114kw": 31361
+   }
+  },
+  {
+   "id": "2027-01-12",
+   "data": "2027-01-12",
+   "ora": "12:30",
+   "tipo": "elettrica",
+   "auto": [
+    "skoda-fabia-benzina-999-70kw",
+    "byd-dolphin-surf-elettrica-x-65kw"
+   ],
+   "km": 20000,
+   "anni": 3,
+   "titolo": "Skoda Fabia o BYD Dolphin Surf elettrica?",
+   "testo_facebook": "Skoda Fabia o BYD Dolphin Surf elettrica? 🚗\n\nCon 20.000 km l'anno, in 3 anni la BYD Dolphin Surf elettrica costa circa 630 € meno: 19.156 € contro 19.790 €, cioè 532 € al mese contro 550 €.\n\nLa BYD Dolphin Surf elettrica risparmia soprattutto nei costi di carburante e ricarica: 3.340 €. La Skoda Fabia però spende meno nell'acquisto, tolto quanto vale l'auto quando la rivendi: 3.710 € di differenza.\n\nRicaricando sempre alle colonnine, la BYD Dolphin Surf elettrica arriverebbe a 24.039 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nFai il tuo confronto con i tuoi km 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Skoda Fabia o BYD Dolphin Surf elettrica? 🚗\n\nIn 3 anni, con 20.000 km l'anno, la BYD Dolphin Surf elettrica costa circa 630 € meno: 19.156 € contro 19.790 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2027-01-12.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "skoda-fabia-benzina-999-70kw": 19790,
+    "byd-dolphin-surf-elettrica-x-65kw": 19156
+   }
+  },
+  {
+   "id": "2027-01-15",
+   "data": "2027-01-15",
+   "ora": "12:30",
+   "tipo": "rivali",
+   "auto": [
+    "volkswagen-polo-benzina-999-59kw",
+    "peugeot-208-ibrida-1199-81kw"
+   ],
+   "km": 10000,
+   "anni": 10,
+   "titolo": "Volkswagen Polo o Peugeot 208?",
+   "testo_facebook": "Volkswagen Polo o Peugeot 208? 🚗\n\nCon 10.000 km l'anno, in 10 anni la Volkswagen Polo costa circa 2.950 € meno: 39.597 € contro 42.545 €, cioè 330 € al mese contro 355 €.\n\nLa Volkswagen Polo risparmia soprattutto nell'acquisto, tolto quanto vale l'auto quando la rivendi: 2.430 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nFai il tuo confronto con i tuoi km 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Volkswagen Polo o Peugeot 208? 🚗\n\nIn 10 anni, con 10.000 km l'anno, la Volkswagen Polo costa circa 2.950 € meno: 39.597 € contro 42.545 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2027-01-15.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "volkswagen-polo-benzina-999-59kw": 39597,
+    "peugeot-208-ibrida-1199-81kw": 42545
+   }
+  },
+  {
+   "id": "2027-01-19",
+   "data": "2027-01-19",
+   "ora": "12:30",
+   "tipo": "motori",
+   "auto": [
+    "mercedes-benz-gla-plugin-1332-120kw",
+    "mercedes-benz-gla-elettrica-x-200kw"
+   ],
+   "km": 15000,
+   "anni": 5,
+   "titolo": "Mercedes-Benz GLA: ibrida plug-in o elettrica?",
+   "testo_facebook": "Mercedes-Benz GLA: ibrida plug-in o elettrica? 🚗\n\nCon 15.000 km l'anno, in 5 anni la versione elettrica costa circa 2.370 € meno: 45.501 € contro 47.871 €, cioè 758 € al mese contro 798 €.\n\nLa versione elettrica risparmia soprattutto nei costi di carburante e ricarica: 4.640 €. La versione ibrida plug-in però spende meno nell'acquisto, tolto quanto vale l'auto quando la rivendi: 4.860 € di differenza.\n\nRicaricando sempre alle colonnine, la versione ibrida plug-in arriverebbe a 49.691 €. Ricaricando sempre alle colonnine, la versione elettrica arriverebbe a 52.036 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nConfronta le tue auto, gratis e senza registrazione 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Mercedes-Benz GLA: ibrida plug-in o elettrica? 🚗\n\nIn 5 anni, con 15.000 km l'anno, la versione elettrica costa circa 2.370 € meno: 45.501 € contro 47.871 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2027-01-19.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "mercedes-benz-gla-plugin-1332-120kw": 47871,
+    "mercedes-benz-gla-elettrica-x-200kw": 45501
+   }
+  },
+  {
+   "id": "2027-01-26",
+   "data": "2027-01-26",
+   "ora": "12:30",
+   "tipo": "sorpresa",
+   "auto": [
+    "hyundai-i20-gpl-998-62kw",
+    "tesla-model-3-elettrica-x-235kw"
+   ],
+   "km": 15000,
+   "anni": 5,
+   "titolo": "Hyundai i20 o Tesla Model 3 elettrica?",
+   "testo_facebook": "Hyundai i20 o Tesla Model 3 elettrica? 🚗\n\nCon 15.000 km l'anno, in 5 anni la Hyundai i20 costa circa 13.800 € meno: 21.186 € contro 35.012 €, cioè 353 € al mese contro 584 €.\n\nLa Hyundai i20 risparmia soprattutto nell'acquisto, tolto quanto vale l'auto quando la rivendi: 16.000 €. La Tesla Model 3 elettrica però spende meno nei costi di carburante e ricarica: 1.210 € di differenza.\n\nRicaricando sempre alle colonnine, la Tesla Model 3 elettrica arriverebbe a 39.904 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nProva con le auto che stai guardando 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Hyundai i20 o Tesla Model 3 elettrica? 🚗\n\nIn 5 anni, con 15.000 km l'anno, la Hyundai i20 costa circa 13.800 € meno: 21.186 € contro 35.012 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2027-01-26.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "hyundai-i20-gpl-998-62kw": 21186,
+    "tesla-model-3-elettrica-x-235kw": 35012
+   }
+  },
+  {
+   "id": "2027-01-29",
+   "data": "2027-01-29",
+   "ora": "12:30",
+   "tipo": "rivali",
+   "auto": [
+    "renault-clio-ibrida-1598-67kw",
+    "toyota-yaris-ibrida-1490-85kw"
+   ],
+   "km": 15000,
+   "anni": 3,
+   "titolo": "Renault Clio o Toyota Yaris?",
+   "testo_facebook": "Renault Clio o Toyota Yaris? 🚗\n\nCon 15.000 km l'anno, in 3 anni sono quasi pari: 17.938 € contro 18.206 €, appena 270 € di differenza.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nFai il tuo confronto con i tuoi km 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "Renault Clio o Toyota Yaris? 🚗\n\nIn 3 anni, con 15.000 km l'anno, sono quasi pari: 17.938 € contro 18.206 €.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2027-01-29.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "renault-clio-ibrida-1598-67kw": 17938,
+    "toyota-yaris-ibrida-1490-85kw": 18206
+   }
+  }
+ ]
+}
