@@ -1,6 +1,6 @@
 {
  "versione": 3,
- "data_aggiornamento": "2026-11-21",
+ "data_aggiornamento": "2026-12-01",
  "nota": "Generato da autilo_prezzi_v3.xlsx con tool/genera_catalogo.py. Prezzi chiavi in mano dell'allestimento centrale; 'stima' e 'datato' compaiono nell'app come 'da verificare'.",
  "quota_km_elettrici_plugin_eea": 0.243,
  "auto": [
@@ -424,10 +424,10 @@
    "cilindrata_cc": 999,
    "consumo_l100": 6.65,
    "veicoli_eea": 1562,
-   "prezzo_listino_eur": 17700,
+   "prezzo_listino_eur": 17800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/dacia-sandero-quanto-costa-con-lofferta-di-agosto-2026/",
+   "fonte_prezzo": "https://cdn.group.renault.com/dac/it/listini/sandero-stepway-my25.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -441,8 +441,8 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-11-06",
-   "nota_listino": "listino: TCe 110 CV; versione Stepway (Streetway TCe 100 è 16.800)"
+   "data_prezzo": "2026-11-10",
+   "nota_listino": "listino ufficiale Dacia Italia del 10/11/2026, versione Stepway, chiavi in mano = listino IVA esclusa 13.978,23 x 1,22 + messa su strada 746,56"
   },
   {
    "id": "dacia-sandero-gpl-1199-88kw",
@@ -490,7 +490,7 @@
    "prezzo_listino_eur": 19900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/dacia-sandero-quanto-costa-con-lofferta-di-agosto-2026/",
+   "fonte_prezzo": "https://cdn.group.renault.com/dac/it/listini/sandero-streetway-my25.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -504,9 +504,9 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-11-06",
+   "data_prezzo": "2026-11-10",
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (81 kW)",
-   "nota_listino": "riga aggiunta dal listino: Hybrid 155 CV; dati motore da listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Dacia Italia del 10/11/2026, chiavi in mano = listino IVA esclusa 15.699,54 x 1,22 + messa su strada 746,56, consumo non nel dataset"
   },
   {
    "id": "fiat-grande-panda-elettrica-x-83kw",
@@ -1110,7 +1110,7 @@
    "id": "peugeot-208-benzina-1199-74kw",
    "marca": "Peugeot",
    "modello": "208",
-   "allestimento": "Allure",
+   "allestimento": "Allure Plus",
    "motore": "Turbo 100 CV",
    "alimentazione": "benzina",
    "segmento": "utilitaria",
@@ -1118,10 +1118,10 @@
    "cilindrata_cc": 1199,
    "consumo_l100": 6.54,
    "veicoli_eea": 1162,
-   "prezzo_listino_eur": 24250,
+   "prezzo_listino_eur": 24800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/peugeot-208-quanto-costa-con-lo-sconto-di-agosto/",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/208.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -1135,24 +1135,24 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-10-14",
-   "nota_listino": "listino: Turbo 100 CV"
+   "data_prezzo": "2026-12-01",
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, allestimento Allure Plus (sostituisce Allure)"
   },
   {
    "id": "peugeot-208-elettrica-x-100kw",
    "marca": "Peugeot",
    "modello": "208",
-   "allestimento": "Allure",
+   "allestimento": "Allure Plus",
    "motore": "e-208 136 CV",
    "alimentazione": "elettrica",
    "segmento": "utilitaria",
    "potenza_kw": 100,
    "consumo_kwh100": 15.5,
    "veicoli_eea": 404,
-   "prezzo_listino_eur": 37080,
+   "prezzo_listino_eur": 37180,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/peugeot-208-quanto-costa-con-lo-sconto-di-agosto/",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/208.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -1166,24 +1166,24 @@
     "5": 0.37,
     "10": 0.16
    },
-   "data_prezzo": "2026-10-14",
-   "nota_listino": "listino: e-208 136 CV"
+   "data_prezzo": "2026-12-01",
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, allestimento Allure Plus (sostituisce Allure)"
   },
   {
    "id": "peugeot-208-elettrica-x-115kw",
    "marca": "Peugeot",
    "modello": "208",
-   "allestimento": "Allure",
+   "allestimento": "Allure Plus",
    "motore": "e-208 156 CV",
    "alimentazione": "elettrica",
    "segmento": "utilitaria",
    "potenza_kw": 115,
    "consumo_kwh100": 14.0,
    "veicoli_eea": 209,
-   "prezzo_listino_eur": 38080,
+   "prezzo_listino_eur": 38180,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/peugeot-208-quanto-costa-con-lo-sconto-di-agosto/",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/208.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -1197,9 +1197,9 @@
     "5": 0.37,
     "10": 0.16
    },
-   "data_prezzo": "2026-10-14",
+   "data_prezzo": "2026-12-01",
    "note_dati": "kWh/100 km: WLTP dichiarato",
-   "nota_listino": "listino: e-208 156 CV"
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, allestimento Allure Plus (sostituisce Allure)"
   },
   {
    "id": "peugeot-208-ibrida-1199-74kw",
@@ -1298,17 +1298,17 @@
    "id": "peugeot-208-ibrida-1199-81kw",
    "marca": "Peugeot",
    "modello": "208",
-   "allestimento": "Allure",
+   "allestimento": "Allure Plus",
    "motore": "Hybrid 110 e-DCS6",
    "alimentazione": "ibrida",
    "segmento": "utilitaria",
    "potenza_kw": 81,
    "cilindrata_cc": 1199,
    "consumo_l100": 5.76,
-   "prezzo_listino_eur": 26870,
+   "prezzo_listino_eur": 27420,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/peugeot-208-quanto-costa-con-lo-sconto-di-agosto/",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/208.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -1322,24 +1322,24 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-10-14",
-   "nota_listino": "riga aggiunta dal listino: Hybrid 110 e-DCS6; consumo copiato dal mild hybrid EEA più vicino"
+   "data_prezzo": "2026-12-01",
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, allestimento Allure Plus (sostituisce Allure)"
   },
   {
    "id": "peugeot-208-ibrida-1199-107kw",
    "marca": "Peugeot",
    "modello": "208",
-   "allestimento": "Allure",
+   "allestimento": "Allure Plus",
    "motore": "Hybrid 145 e-DCS6",
    "alimentazione": "ibrida",
    "segmento": "utilitaria",
    "potenza_kw": 107,
    "cilindrata_cc": 1199,
    "consumo_l100": 6.35,
-   "prezzo_listino_eur": 28070,
+   "prezzo_listino_eur": 28620,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/peugeot-208-quanto-costa-con-lo-sconto-di-agosto/",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/208.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -1353,8 +1353,8 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-10-14",
-   "nota_listino": "riga aggiunta dal listino: Hybrid 145 e-DCS6; consumo copiato dal mild hybrid EEA più vicino"
+   "data_prezzo": "2026-12-01",
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, allestimento Allure Plus (sostituisce Allure)"
   },
   {
    "id": "toyota-yaris-ibrida-1490-85kw",
@@ -1461,10 +1461,10 @@
    "potenza_kw": 100,
    "consumo_kwh100": 15.7,
    "veicoli_eea": 471,
-   "prezzo_listino_eur": 37450,
+   "prezzo_listino_eur": 37650,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Opel/corsa.html",
+   "fonte_prezzo": "https://www.media.stellantis.com/uploads/it/news/mkt2026232listinipcopel_13_11_26-6afab4761711e.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -1478,8 +1478,8 @@
     "5": 0.37,
     "10": 0.16
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026, l'elettrica si vende solo in allestimento Ultimate (in estate era 37.150)",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Opel Italia del 13/11/2026 (Stellantis Media), chiavi in mano con messa su strada",
+   "data_prezzo": "2026-11-13"
   },
   {
    "id": "opel-corsa-benzina-1199-74kw",
@@ -1496,7 +1496,7 @@
    "prezzo_listino_eur": 21600,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Opel/corsa.html",
+   "fonte_prezzo": "https://www.media.stellantis.com/uploads/it/news/mkt2026232listinipcopel_13_11_26-6afab4761711e.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -1510,8 +1510,8 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-11-18",
-   "nota_listino": "listino 2026 consultato il 18/11/2026 (in estate 21.350)"
+   "data_prezzo": "2026-11-13",
+   "nota_listino": "listino ufficiale Opel Italia del 13/11/2026 (Stellantis Media), chiavi in mano con messa su strada"
   },
   {
    "id": "opel-corsa-elettrica-x-115kw",
@@ -1524,10 +1524,10 @@
    "potenza_kw": 115,
    "consumo_kwh100": 14.0,
    "veicoli_eea": 65,
-   "prezzo_listino_eur": 38450,
+   "prezzo_listino_eur": 38650,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Opel/corsa.html",
+   "fonte_prezzo": "https://www.media.stellantis.com/uploads/it/news/mkt2026232listinipcopel_13_11_26-6afab4761711e.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -1542,8 +1542,8 @@
     "10": 0.16
    },
    "note_dati": "kWh/100 km: stima: come Peugeot e-208 (stessa piattaforma)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, solo allestimento Ultimate (in estate era 38.150)",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Opel Italia del 13/11/2026 (Stellantis Media), chiavi in mano con messa su strada",
+   "data_prezzo": "2026-11-13"
   },
   {
    "id": "opel-corsa-benzina-1199-96kw",
@@ -1591,7 +1591,7 @@
    "prezzo_listino_eur": 24400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Opel/corsa.html",
+   "fonte_prezzo": "https://www.media.stellantis.com/uploads/it/news/mkt2026232listinipcopel_13_11_26-6afab4761711e.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -1605,8 +1605,8 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-11-18",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, 81 kW (110 CV) di sistema"
+   "data_prezzo": "2026-11-13",
+   "nota_listino": "listino ufficiale Opel Italia del 13/11/2026 (Stellantis Media), chiavi in mano con messa su strada"
   },
   {
    "id": "suzuki-swift-ibrida-1197-61kw",
@@ -5716,17 +5716,17 @@
    "id": "peugeot-3008-elettrica-x-157kw",
    "marca": "Peugeot",
    "modello": "3008",
-   "allestimento": "Allure (e-3008 210 CV, 73 kWh)",
+   "allestimento": "Allure Plus (e-3008 210 CV, 74 kWh)",
    "motore": "e-3008 210 CV 73 kWh",
    "alimentazione": "elettrica",
    "segmento": "SUV medio",
    "potenza_kw": 157,
    "consumo_kwh100": 17.0,
    "veicoli_eea": 494,
-   "prezzo_listino_eur": 43780,
+   "prezzo_listino_eur": 44630,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Peugeot/e-3008.html",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/3008.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -5741,8 +5741,8 @@
     "10": 0.17
    },
    "note_dati": "kWh/100 km: WLTP dichiarato",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, Allure Business 45.180 (anche su automoto.it e alvolante.it)",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, allestimento Allure Plus (sostituisce Allure)",
+   "data_prezzo": "2026-12-01"
   },
   {
    "id": "peugeot-3008-plugin-1598-133kw",
@@ -5823,10 +5823,10 @@
    "consumo_l100_reale_misto": 6.23,
    "consumo_kwh100": 16.3,
    "veicoli_eea": 111,
-   "prezzo_listino_eur": 47980,
+   "prezzo_listino_eur": 48330,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Peugeot/3008/bluehdi-130-s-s-allure-pack.html",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/3008.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -5840,9 +5840,9 @@
     "5": 0.45,
     "10": 0.2
    },
-   "data_prezzo": "2026-11-18",
+   "data_prezzo": "2026-12-01",
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 100 kW dello stesso modello",
-   "nota_listino": "la Plug-in Hybrid 195 è stata sostituita dalla 225 CV (165 kW): prezzo della nuova, consumi ancora della 195"
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada"
   },
   {
    "id": "peugeot-3008-ibrida-1199-100kw",
@@ -5856,10 +5856,10 @@
    "cilindrata_cc": 1199,
    "consumo_l100": 7.05,
    "veicoli_eea": 101,
-   "prezzo_listino_eur": 43050,
+   "prezzo_listino_eur": 43550,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Peugeot/3008/bluehdi-130-s-s-allure-pack.html",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/3008.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -5873,23 +5873,23 @@
     "5": 0.52,
     "10": 0.26
    },
-   "data_prezzo": "2026-11-18",
-   "nota_listino": "listino 2026 consultato il 18/11/2026 (a marzo 2026 era 42.320), 107 kW (145 CV) di sistema"
+   "data_prezzo": "2026-12-01",
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada"
   },
   {
    "id": "peugeot-3008-elettrica-x-169kw",
    "marca": "Peugeot",
    "modello": "3008",
-   "allestimento": "Allure Long Range (e-3008 230 CV, 98 kWh)",
+   "allestimento": "Allure Plus Long Range (e-3008 230 CV, 97 kWh)",
    "motore": "e-3008 230 CV 97 kWh Long Range",
    "alimentazione": "elettrica",
    "segmento": "SUV medio",
    "potenza_kw": 169,
    "consumo_kwh100": 17.0,
-   "prezzo_listino_eur": 48430,
+   "prezzo_listino_eur": 49280,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Peugeot/e-3008.html",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/3008.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 2,
@@ -5904,8 +5904,8 @@
     "10": 0.17
    },
    "note_dati": "kWh/100 km: stima: come la versione da 157 kW",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, allestimento Allure Plus (sostituisce Allure)",
+   "data_prezzo": "2026-12-01"
   },
   {
    "id": "volkswagen-tiguan-diesel-1968-110kw",
@@ -7076,7 +7076,7 @@
    "prezzo_listino_eur": 48100,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/BMW/x1/sdrive-18i-sport.html",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7090,8 +7090,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "data_prezzo": "2026-05-28",
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026"
+   "data_prezzo": "2026-09-30",
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada"
   },
   {
    "id": "bmw-x1-elettrica-x-150kw",
@@ -7107,7 +7107,7 @@
    "prezzo_listino_eur": 47900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://autosupermarket.it/auto/bmw/x1",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -7121,8 +7121,8 @@
     "5": 0.37,
     "10": 0.16
    },
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026, c'è anche una Pure Edition a 43.100",
-   "data_prezzo": "2026-05-28"
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada, allestimento base",
+   "data_prezzo": "2026-09-30"
   },
   {
    "id": "bmw-x1-benzina-1499-100kw",
@@ -7139,7 +7139,7 @@
    "prezzo_listino_eur": 45400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/BMW/x1/sdrive-16d-xline.html",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7153,8 +7153,8 @@
     "5": 0.49,
     "10": 0.24
    },
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026 (sDrive18i base 42.500 anche nel PDF ufficiale su bmw.it)",
-   "data_prezzo": "2026-05-28"
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada",
+   "data_prezzo": "2026-09-30"
   },
   {
    "id": "bmw-x1-diesel-1995-110kw-2",
@@ -7171,7 +7171,7 @@
    "prezzo_listino_eur": 50100,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/BMW/x1/sdrive-18i-sport.html",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7185,8 +7185,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "data_prezzo": "2026-05-28",
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026, 110 kW più 10 kW del sistema a 48 V (163 CV)"
+   "data_prezzo": "2026-09-30",
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada, 120 kW (163 CV) con il mild hybrid 48V"
   },
   {
    "id": "bmw-x1-diesel-1995-145kw",
@@ -7203,7 +7203,7 @@
    "prezzo_listino_eur": 55800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/BMW/x1/sdrive-16d-xline.html",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7217,8 +7217,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026, 155 kW (211 CV) con il mild hybrid 48V",
-   "data_prezzo": "2026-05-28"
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada, 155 kW (211 CV) con il mild hybrid 48V",
+   "data_prezzo": "2026-09-30"
   },
   {
    "id": "bmw-x1-plugin-1499-100kw",
@@ -7237,7 +7237,7 @@
    "prezzo_listino_eur": 55300,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/BMW/x1/sdrive-18i-sport.html",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7251,9 +7251,9 @@
     "5": 0.43,
     "10": 0.19
    },
-   "data_prezzo": "2026-05-28",
+   "data_prezzo": "2026-09-30",
    "note_dati": "consumo a batteria scarica dalla versione termico da 100 kW dello stesso modello",
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026, 245 CV di sistema (motore a benzina 100 kW)"
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada, 180 kW (245 CV) di sistema"
   },
   {
    "id": "bmw-x1-plugin-1499-92kw",
@@ -7304,7 +7304,7 @@
    "prezzo_listino_eur": 53800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/BMW/x1/sdrive-16d-xline.html",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7318,8 +7318,8 @@
     "5": 0.49,
     "10": 0.24
    },
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026, 160 kW (218 CV) con il mild hybrid 48V",
-   "data_prezzo": "2026-05-28"
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada, 160 kW (218 CV) con il mild hybrid 48V",
+   "data_prezzo": "2026-09-30"
   },
   {
    "id": "bmw-x1-diesel-1496-85kw",
@@ -7367,7 +7367,7 @@
    "prezzo_listino_eur": 48100,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/BMW/x1/sdrive-18i-sport.html",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7381,8 +7381,8 @@
     "5": 0.49,
     "10": 0.24
    },
-   "data_prezzo": "2026-05-28",
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026, 115 kW più 10 kW del sistema a 48 V (170 CV)"
+   "data_prezzo": "2026-09-30",
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada, 125 kW (170 CV) con il mild hybrid 48V"
   },
   {
    "id": "bmw-x1-plugin-1499-110kw",
@@ -7401,7 +7401,7 @@
    "prezzo_listino_eur": 57900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/BMW/x1/sdrive-18i-sport.html",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7415,25 +7415,25 @@
     "5": 0.43,
     "10": 0.19
    },
-   "data_prezzo": "2026-05-28",
+   "data_prezzo": "2026-09-30",
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 115 kW dello stesso modello",
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026, 326 CV di sistema (motore a benzina 110 kW)"
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada, 240 kW (326 CV) di sistema"
   },
   {
    "id": "bmw-x1-elettrica-x-225kw",
    "marca": "BMW",
    "modello": "X1",
    "allestimento": "iX1 xDrive30",
-   "motore": "elettrico 306 CV",
+   "motore": "elettrico 313 CV",
    "alimentazione": "elettrica",
    "segmento": "SUV premium",
-   "potenza_kw": 225,
+   "potenza_kw": 230,
    "consumo_kwh100": 17.3,
    "veicoli_eea": 303,
    "prezzo_listino_eur": 58800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://autosupermarket.it/auto/bmw/x1",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -7447,8 +7447,8 @@
     "5": 0.37,
     "10": 0.16
    },
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026, nel listino 2026 la xDrive30 ha 230 kW (313 CV)",
-   "data_prezzo": "2026-05-28"
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada, allestimento base, potenza aggiornata a 230 kW (313 CV) come da listino",
+   "data_prezzo": "2026-09-30"
   },
   {
    "id": "bmw-x1-diesel-1995-140kw",
@@ -7496,7 +7496,7 @@
    "prezzo_listino_eur": 63800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/BMW/x1/sdrive-16d-xline.html",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7510,8 +7510,8 @@
     "5": 0.49,
     "10": 0.24
    },
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026",
-   "data_prezzo": "2026-05-28"
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada, allestimento base",
+   "data_prezzo": "2026-09-30"
   },
   {
    "id": "bmw-x1-benzina-1998-131kw",
@@ -8800,7 +8800,7 @@
    "id": "peugeot-308-sw-diesel-1499-96kw",
    "marca": "Peugeot",
    "modello": "308 SW",
-   "allestimento": "Allure BlueHDi 130 EAT8",
+   "allestimento": "Allure Plus BlueHDi 130 EAT8",
    "motore": "1.5 BlueHDi 130 EAT8 130 CV",
    "alimentazione": "diesel",
    "segmento": "station wagon",
@@ -8808,10 +8808,10 @@
    "cilindrata_cc": 1499,
    "consumo_l100": 5.37,
    "veicoli_eea": 1282,
-   "prezzo_listino_eur": 37530,
+   "prezzo_listino_eur": 38480,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Peugeot/308-sw/active-pack-puretech-110-s-s.html",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/308.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -8825,8 +8825,8 @@
     "5": 0.48,
     "10": 0.23
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026 (a gennaio 2026 era 37.020)",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada (950 euro), allestimento Allure Plus (sostituisce Allure)",
+   "data_prezzo": "2026-12-01"
   },
   {
    "id": "peugeot-308-sw-benzina-1199-96kw",
@@ -8897,7 +8897,7 @@
    "id": "peugeot-308-sw-plugin-1598-132kw",
    "marca": "Peugeot",
    "modello": "308 SW",
-   "allestimento": "Allure Plug-in Hybrid 195 e-DCS7",
+   "allestimento": "Allure Plus Plug-in Hybrid 195 e-DCS7",
    "motore": "1.6 Plug-in Hybrid 195 CV",
    "alimentazione": "plugin",
    "segmento": "station wagon",
@@ -8907,10 +8907,10 @@
    "consumo_l100_reale_misto": 5.69,
    "consumo_kwh100": 17.7,
    "veicoli_eea": 41,
-   "prezzo_listino_eur": 43955,
+   "prezzo_listino_eur": 44755,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Peugeot/308-sw/allure-bluehdi-130-s-s.html",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/308.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -8925,8 +8925,8 @@
     "10": 0.2
    },
    "note_dati": "consumo a batteria scarica dalla versione termico da 96 kW dello stesso modello",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, 144 kW (195 CV) di sistema",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada (950 euro), allestimento Allure Plus (sostituisce Allure)",
+   "data_prezzo": "2026-12-01"
   },
   {
    "id": "peugeot-308-sw-ibrida-x-107kw",
@@ -8938,10 +8938,10 @@
    "segmento": "station wagon",
    "potenza_kw": 107,
    "consumo_l100": 6.97,
-   "prezzo_listino_eur": 35550,
+   "prezzo_listino_eur": 36000,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Peugeot/308-sw/active-pack-puretech-110-s-s.html",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/308.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -8956,23 +8956,23 @@
     "10": 0.25
    },
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (96 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada (950 euro)",
+   "data_prezzo": "2026-12-01"
   },
   {
    "id": "peugeot-308-sw-elettrica-x-115kw",
    "marca": "Peugeot",
    "modello": "308 SW",
-   "allestimento": "Allure (e-308 SW 156 CV, 58,3 kWh)",
+   "allestimento": "Allure Plus (e-308 SW 156 CV, 58,3 kWh)",
    "motore": "elettrico 156 CV",
    "alimentazione": "elettrica",
    "segmento": "station wagon",
    "potenza_kw": 115,
    "consumo_kwh100": 15.1,
-   "prezzo_listino_eur": 41200,
+   "prezzo_listino_eur": 42000,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Peugeot/e-308-sw/sw-e-156-allure.html",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/308.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 2,
@@ -8987,8 +8987,8 @@
     "10": 0.16
    },
    "note_dati": "kWh/100 km: WLTP dichiarato",
-   "nota_listino": "listino 2026 consultato il 18/11/2026 (uguale su alvolante.it)",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada (950 euro), allestimento Allure Plus (sostituisce Allure)",
+   "data_prezzo": "2026-12-01"
   },
   {
    "id": "opel-astra-sports-tourer-ibrida-x-107kw",
@@ -9000,10 +9000,10 @@
    "segmento": "station wagon",
    "potenza_kw": 107,
    "consumo_l100": 5.65,
-   "prezzo_listino_eur": 36450,
+   "prezzo_listino_eur": 37000,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.hwupgrade.it/immagini/Listino_Astra_2026_X.pdf",
+   "fonte_prezzo": "https://www.media.stellantis.com/uploads/it/news/mkt2026232listinipcopel_13_11_26-6afab4761711e.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9017,9 +9017,9 @@
     "5": 0.5,
     "10": 0.25
    },
-   "data_prezzo": "2026-03-13",
+   "data_prezzo": "2026-11-13",
    "note_dati": "consumo copiato da Opel Corsa con motore simile (74 kW)",
-   "nota_listino": "listino: 1.2 Turbo Hybrid 145 145 CV; dati motore da listino (nessun dato EEA)"
+   "nota_listino": "listino ufficiale Opel Italia del 13/11/2026 (Stellantis Media), chiavi in mano con messa su strada"
   },
   {
    "id": "opel-astra-sports-tourer-plugin-x-143kw",
@@ -9032,10 +9032,10 @@
    "potenza_kw": 143,
    "consumo_l100": 6.71,
    "consumo_kwh100": 15.5,
-   "prezzo_listino_eur": 43250,
+   "prezzo_listino_eur": 43800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.hwupgrade.it/immagini/Listino_Astra_2026_X.pdf",
+   "fonte_prezzo": "https://www.media.stellantis.com/uploads/it/news/mkt2026232listinipcopel_13_11_26-6afab4761711e.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9049,9 +9049,9 @@
     "5": 0.44,
     "10": 0.2
    },
-   "data_prezzo": "2026-03-13",
+   "data_prezzo": "2026-11-13",
    "note_dati": "consumo a batteria scarica: media delle ibride del segmento; kWh/100 km: media del segmento",
-   "nota_listino": "listino: 1.6 Turbo Plug-in Hybrid 195 195 CV; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Opel Italia del 13/11/2026 (Stellantis Media), chiavi in mano con messa su strada"
   },
   {
    "id": "opel-astra-sports-tourer-diesel-x-96kw",
@@ -9063,10 +9063,10 @@
    "segmento": "station wagon",
    "potenza_kw": 96,
    "consumo_l100": 5.37,
-   "prezzo_listino_eur": 36950,
+   "prezzo_listino_eur": 37500,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.hwupgrade.it/immagini/Listino_Astra_2026_X.pdf",
+   "fonte_prezzo": "https://www.media.stellantis.com/uploads/it/news/mkt2026232listinipcopel_13_11_26-6afab4761711e.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9080,9 +9080,9 @@
     "5": 0.48,
     "10": 0.23
    },
-   "data_prezzo": "2026-03-13",
+   "data_prezzo": "2026-11-13",
    "note_dati": "consumo copiato da Peugeot 308 SW con motore di pari potenza (96 kW)",
-   "nota_listino": "listino: 1.5 Diesel 130 130 CV; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Opel Italia del 13/11/2026 (Stellantis Media), chiavi in mano con messa su strada"
   },
   {
    "id": "opel-astra-sports-tourer-elettrica-x-115kw",
@@ -9094,10 +9094,10 @@
    "segmento": "station wagon",
    "potenza_kw": 115,
    "consumo_kwh100": 15.1,
-   "prezzo_listino_eur": 43200,
+   "prezzo_listino_eur": 43750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.hwupgrade.it/immagini/Listino_Astra_2026_X.pdf",
+   "fonte_prezzo": "https://www.media.stellantis.com/uploads/it/news/mkt2026232listinipcopel_13_11_26-6afab4761711e.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 2,
@@ -9111,9 +9111,9 @@
     "5": 0.38,
     "10": 0.16
    },
-   "data_prezzo": "2026-03-13",
+   "data_prezzo": "2026-11-13",
    "note_dati": "kWh/100 km: stima: come Peugeot 308 SW elettrica (stessa piattaforma)",
-   "nota_listino": "listino: Elettrica 156 CV 156 CV; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Opel Italia del 13/11/2026 (Stellantis Media), chiavi in mano con messa su strada"
   },
   {
    "id": "cupra-leon-sportstourer-diesel-1968-110kw",
@@ -9130,7 +9130,7 @@
    "prezzo_listino_eur": 39500,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/leon-st.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/Listino_CUPRA_LeonSP_112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9144,8 +9144,8 @@
     "5": 0.48,
     "10": 0.23
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026 (listino ufficiale di ottobre 2025: 38.900)",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 20/11/2026",
+   "data_prezzo": "2026-11-20"
   },
   {
    "id": "cupra-leon-sportstourer-plugin-1395-110kw",
@@ -9164,7 +9164,7 @@
    "prezzo_listino_eur": 45100,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/leon-st.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/Listino_CUPRA_LeonSP_112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9179,25 +9179,25 @@
     "10": 0.2
    },
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 110 kW dello stesso modello",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, 150 kW (204 CV) di sistema",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 20/11/2026, 150 kW (204 CV) di sistema",
+   "data_prezzo": "2026-11-20"
   },
   {
    "id": "cupra-leon-sportstourer-ibrida-1498-110kw",
    "marca": "Cupra",
    "modello": "Leon Sportstourer",
-   "allestimento": "1.5 Hybrid 150 CV DSG",
-   "motore": "1.5 Hybrid 150 CV",
+   "allestimento": "1.5 Hybrid 160 CV DSG",
+   "motore": "1.5 Hybrid 118 kW 160 CV",
    "alimentazione": "ibrida",
    "segmento": "station wagon",
-   "potenza_kw": 110,
+   "potenza_kw": 118,
    "cilindrata_cc": 1498,
    "consumo_l100": 6.8,
    "veicoli_eea": 74,
-   "prezzo_listino_eur": 38950,
+   "prezzo_listino_eur": 39450,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/leon-st.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/Listino_CUPRA_LeonSP_112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9211,8 +9211,8 @@
     "5": 0.5,
     "10": 0.25
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 20/11/2026: il 1.5 Hybrid da 150 CV è sostituito da quello da 118 kW (160 CV), a listino anche un 1.5 Hybrid da 85 kW (116 CV) a 38.150, consumo della versione da 150 CV",
+   "data_prezzo": "2026-11-20"
   },
   {
    "id": "cupra-leon-sportstourer-benzina-x-110kw",
@@ -9227,7 +9227,7 @@
    "prezzo_listino_eur": 35150,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/leon-st.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/Listino_CUPRA_LeonSP_112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9242,8 +9242,8 @@
     "10": 0.25
    },
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (110 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 20/11/2026",
+   "data_prezzo": "2026-11-20"
   },
   {
    "id": "cupra-leon-sportstourer-plugin-x-200kw",
@@ -9259,7 +9259,7 @@
    "prezzo_listino_eur": 50700,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/leon-st.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/Listino_CUPRA_LeonSP_112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9274,8 +9274,8 @@
     "10": 0.2
    },
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 110 kW dello stesso modello; kWh/100 km da un'altra versione dello stesso modello",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 20/11/2026",
+   "data_prezzo": "2026-11-20"
   },
   {
    "id": "cupra-leon-sportstourer-plugin-x-155kw",
@@ -9288,10 +9288,10 @@
    "potenza_kw": 155,
    "consumo_l100": 6.8,
    "consumo_kwh100": 15.9,
-   "prezzo_listino_eur": 57000,
+   "prezzo_listino_eur": 57950,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/leon-st.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/Listino_CUPRA_LeonSP_112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9306,8 +9306,8 @@
     "10": 0.2
    },
    "note_dati": "potenza non indicata nel listino: 155 kW stimati da un'altra versione; consumo a batteria scarica dalla versione ibrida da 110 kW dello stesso modello; kWh/100 km da un'altra versione dello stesso modello",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, la VZ Extreme plug-in ha 200 kW (272 CV) di sistema",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 20/11/2026, la VZ Extreme plug-in ha 200 kW (272 CV) di sistema",
+   "data_prezzo": "2026-11-20"
   },
   {
    "id": "cupra-leon-sportstourer-benzina-x-110kw-2",
@@ -9322,7 +9322,7 @@
    "prezzo_listino_eur": 61500,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/leon-st.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/Listino_CUPRA_LeonSP_112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9337,8 +9337,8 @@
     "10": 0.25
    },
    "note_dati": "potenza non indicata nel listino: 110 kW stimati da un'altra versione; consumo copiato dal motore EEA più simile dello stesso modello (110 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, potenza corretta a 245 kW (333 CV) come da listino: la stima di 110 kW era sbagliata, consumo ancora stimato da un motore meno potente",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 20/11/2026, 245 kW (333 CV), consumo ancora stimato da un motore meno potente",
+   "data_prezzo": "2026-11-20"
   },
   {
    "id": "audi-a5-avant-ibrida-x-110kw",
@@ -9666,7 +9666,7 @@
    "prezzo_listino_eur": 37700,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/formentor.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/listino-formentor-112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9680,8 +9680,8 @@
     "5": 0.52,
     "10": 0.26
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026, allestimento base (la Impulse non è nel listino consultato)",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 04/11/2026, allestimento base",
+   "data_prezzo": "2026-11-04"
   },
   {
    "id": "cupra-formentor-plugin-1395-110kw",
@@ -9700,7 +9700,7 @@
    "prezzo_listino_eur": 46900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/formentor.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/listino-formentor-112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9715,8 +9715,8 @@
     "10": 0.2
    },
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 110 kW dello stesso modello",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, 150 kW (204 CV) di sistema",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 04/11/2026, 150 kW (204 CV) di sistema",
+   "data_prezzo": "2026-11-04"
   },
   {
    "id": "cupra-formentor-diesel-1968-110kw",
@@ -9733,7 +9733,7 @@
    "prezzo_listino_eur": 42300,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/formentor.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/listino-formentor-112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9747,8 +9747,8 @@
     "5": 0.49,
     "10": 0.23
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 04/11/2026",
+   "data_prezzo": "2026-11-04"
   },
   {
    "id": "cupra-formentor-benzina-1984-140kw",
@@ -9820,14 +9820,14 @@
    "motore": "2.0 TSI 195 kW 265 CV",
    "alimentazione": "benzina",
    "segmento": "SUV medio",
-   "potenza_kw": 180,
+   "potenza_kw": 195,
    "cilindrata_cc": 1984,
    "consumo_l100": 9.71,
    "veicoli_eea": 224,
    "prezzo_listino_eur": 52800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/formentor.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/listino-formentor-112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9841,8 +9841,8 @@
     "5": 0.52,
     "10": 0.26
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026, nel listino 195 kW (265 CV), i dati EEA sono della versione precedente da 180 kW",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 04/11/2026: 195 kW (265 CV), potenza corretta da 180 kW (soggetta a superbollo), consumo EEA della versione precedente da 180 kW",
+   "data_prezzo": "2026-11-04"
   },
   {
    "id": "cupra-formentor-benzina-2480-287kw",
@@ -9879,18 +9879,18 @@
    "id": "cupra-formentor-ibrida-1498-110kw",
    "marca": "Cupra",
    "modello": "Formentor",
-   "allestimento": "1.5 Hybrid 150 CV DSG",
-   "motore": "1.5 Hybrid 110 kW 150 CV",
+   "allestimento": "1.5 Hybrid 160 CV DSG",
+   "motore": "1.5 Hybrid 118 kW 160 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV medio",
-   "potenza_kw": 110,
+   "potenza_kw": 118,
    "cilindrata_cc": 1498,
    "consumo_l100": 7.39,
    "veicoli_eea": 64,
-   "prezzo_listino_eur": 41400,
+   "prezzo_listino_eur": 41850,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/formentor.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/listino-formentor-112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9904,8 +9904,8 @@
     "5": 0.52,
     "10": 0.26
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 04/11/2026: il 1.5 Hybrid ora ha 118 kW (160 CV) al posto di 110 kW (150 CV), consumo della versione da 150 CV",
+   "data_prezzo": "2026-11-04"
   },
   {
    "id": "cupra-formentor-plugin-x-200kw",
@@ -9921,7 +9921,7 @@
    "prezzo_listino_eur": 56150,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Cupra/formentor.html",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/listino-formentor-112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9936,8 +9936,8 @@
     "10": 0.2
    },
    "note_dati": "consumo a batteria scarica dalla versione termico da 180 kW dello stesso modello; kWh/100 km da un'altra versione dello stesso modello",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale CUPRA Italia valido dal 04/11/2026",
+   "data_prezzo": "2026-11-04"
   },
   {
    "id": "ford-kuga-ibrida-2488-112kw",
@@ -11056,7 +11056,7 @@
    "prezzo_listino_eur": 52600,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/BMW/x1/sdrive-18i-sport.html",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X1_U11_da_prod_01112026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -11070,8 +11070,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "data_prezzo": "2026-05-28",
-   "nota_listino": "listino BMW Italia valido dal 28/05/2026; consumo reale stimato: WLTP 4,9 l/100 km +30% (scarto della sDrive20d nei dati EEA)"
+   "data_prezzo": "2026-09-30",
+   "nota_listino": "listino ufficiale BMW Italia valido dal 30/09/2026 (produzione dal 01/11/2026), prezzo con messa su strada, 120 kW (163 CV) con il mild hybrid 48V"
   },
   {
    "id": "bmw-x3-ibrida-1998-153kw",

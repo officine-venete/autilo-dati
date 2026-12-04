@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "data_aggiornamento": "2026-11-21",
+ "data_aggiornamento": "2026-12-01",
  "nota": "Tutte le versioni lette dai listini 2026 (foglio 'Listino verificato').",
  "modelli": {
   "Alfa Romeo|Tonale": [
@@ -4202,6 +4202,28 @@
     "fonte": "https://www.businessonline.it/news/jeep-compass-2-nuovi-allestimenti-summit-business-come-cambiano-prezzi-se-convengono-no_n83854.html",
     "affidabilita": "verificato",
     "note": "La versione 4xe elettrica da 375 CV e citata ma senza prezzo"
+   }
+  ],
+  "Kia|Ceed Sportswagon": [
+   {
+    "allestimento": "Business",
+    "motore": "1.0 T-GDi 100 CV, cambio manuale",
+    "alimentazione": "benzina",
+    "prezzo_eur": 26100,
+    "data": "2026-11-21",
+    "fonte": "https://www.alvolante.it/listino_auto/kia-ceed_sportswagon/1.0_tgdi_business-sommario",
+    "affidabilita": "verificato",
+    "note": "listino Kia Italia in vigore (alvolante.it, consultato il 21/11/2026); da gennaio 2027 la sostituisce la K4 Sportswagon; consumo reale stimato: WLTP 5,3 l/100 km +20%"
+   },
+   {
+    "allestimento": "Business DCT",
+    "motore": "1.0 T-GDi mild hybrid 100 CV, cambio DCT",
+    "alimentazione": "ibrida",
+    "prezzo_eur": 29100,
+    "data": "2026-11-21",
+    "fonte": "https://www.alvolante.it/listino_auto/kia-ceed_sportswagon/1.0_tgdi_mhev_business_dct-automatica-dotazione",
+    "affidabilita": "verificato",
+    "note": "listino Kia Italia in vigore (alvolante.it, consultato il 21/11/2026); da gennaio 2027 la sostituisce la K4 Sportswagon; consumo reale stimato: WLTP 5,4 l/100 km +20% (dato WLTP da autotijd.be)"
    }
   ],
   "Kia|Picanto": [
