@@ -60,6 +60,7 @@ def test_senza_chiave_non_fa_niente(monkeypatch, tmp_path, capsys):
     assert sb.main() == 0
     assert "manca il segreto BUFFER_TOKEN" in capsys.readouterr().out
     assert not (social / "caricati.json").exists()
+    assert json.loads((social / "stato.json").read_text()) == {"chiave": "manca"}
 
 
 def test_con_la_chiave_controlla_i_canali_anche_senza_post(monkeypatch, tmp_path):

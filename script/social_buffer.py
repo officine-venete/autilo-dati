@@ -138,6 +138,7 @@ def main() -> int:
     caricati = leggi_caricati()
     lavoro = da_caricare(leggi_coda(), caricati, adesso)
     if not token:
+        scrivi_stato({"chiave": "manca"})
         if lavoro:
             print(f"::notice::{len(lavoro)} post da caricare, ma manca il segreto BUFFER_TOKEN.")
         else:
@@ -146,9 +147,10 @@ def main() -> int:
     # Ogni volta si controllano chiave e canali, anche senza post da caricare.
     try:
         trovati = canali(token)
-    except RuntimeError as e:
-        scrivi_stato({"chiave": "non funziona", "errore": str(e)[:300]})
-        print(f"::error::{e}")
+    except Exception as e:  # noqa: BLE001 - l'esito va scritto comunque
+        errore = f"{type(e).__name__}: {e}".replace(token, "***")[:300]
+        scrivi_stato({"chiave": "non funziona", "errore": errore})
+        print(f"::error::{errore}")
         return 1
     scrivi_stato({"chiave": "funziona",
                   "canali": {rete: c["nome"] for rete, c in sorted(trovati.items())},
