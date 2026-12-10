@@ -1,34 +1,34 @@
 {
   "formato": 1,
-  "data_aggiornamento": "2026-11-30",
+  "data_aggiornamento": "2026-12-07",
   "nota": "Prezzi in euro al litro, tasse comprese. 'oggi' è la media nazionale dell'ultima settimana pubblicata; le medie sono aritmetiche sulle settimane del periodo.",
   "fonte": "Commissione europea, Weekly Oil Bulletin: prezzi medi nazionali settimanali per l'Italia comunicati dal MASE, tasse comprese",
   "url_fonte": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
   "file_fonte": "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
-  "settimana": "2026-11-30",
+  "settimana": "2026-12-07",
   "oggi": {
-    "benzina": 1.928,
-    "diesel": 2.19,
-    "gpl": 0.847
+    "benzina": 1.895,
+    "diesel": 2.171,
+    "gpl": 0.85
   },
   "media_5_anni": {
-    "benzina": 1.819,
-    "diesel": 1.794,
+    "benzina": 1.82,
+    "diesel": 1.796,
     "gpl": 0.754
   },
   "media_5_anni_periodo": {
-    "dal": "2021-12-06",
-    "al": "2026-11-30",
+    "dal": "2021-12-13",
+    "al": "2026-12-07",
     "settimane": 259
   },
   "media_3_anni": {
-    "benzina": 1.806,
-    "diesel": 1.789,
-    "gpl": 0.733
+    "benzina": 1.807,
+    "diesel": 1.792,
+    "gpl": 0.734
   },
   "media_1_anno": {
-    "benzina": 1.857,
-    "diesel": 1.986,
-    "gpl": 0.757
+    "benzina": 1.86,
+    "diesel": 1.995,
+    "gpl": 0.76
   }
 }
