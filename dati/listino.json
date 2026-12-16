@@ -1,8 +1,54 @@
 {
  "versione": 1,
- "data_aggiornamento": "2026-12-01",
+ "data_aggiornamento": "2026-12-16",
  "nota": "Tutte le versioni lette dai listini 2026 (foglio 'Listino verificato').",
  "modelli": {
+  "Alfa Romeo|Junior": [
+   {
+    "allestimento": "Ibrida Ti",
+    "motore": "1.2 Hybrid 145 CV eDCT6",
+    "alimentazione": "ibrida",
+    "cambio": "automatico doppia frizione eDCT6",
+    "prezzo_eur": 35200,
+    "data": "2026-12-01",
+    "fonte": "https://www.alfaromeo.it/modelli/junior-ibrida",
+    "affidabilita": "verificato",
+    "note": "prezzo di listino dal sito Alfa Romeo Italia (IVA e MIS incluse, IPT e PFU esclusi), listino Junior del 1/12/2026 (data dal titolo del listino su media.stellantis.com; nel listino del 1/04/2026 la Ti costava 34.450); potenza del motore termico 100 kW/136 CV come per la Fiat 600 Hybrid (145 CV di sistema); consumo reale stimato: WLTP 4,9 l/100 km +33% (scarto della Peugeot 2008 1.2 ibrida 100 kW nei dati EEA; Junior non c'è nel CSV)"
+   },
+   {
+    "allestimento": "Ibrida Q4 Ti",
+    "motore": "1.2 Hybrid 145 CV eDCT6, integrale elettrica Q4",
+    "alimentazione": "ibrida",
+    "cambio": "automatico doppia frizione eDCT6",
+    "prezzo_eur": 38200,
+    "data": "2026-12-01",
+    "fonte": "https://www.alfaromeo.it/modelli/junior-ibrida-q4",
+    "affidabilita": "verificato",
+    "note": "prezzo di listino dal sito Alfa Romeo Italia (IVA e MIS incluse, IPT e PFU esclusi), listino Junior del 1/12/2026 (data dal titolo del listino su media.stellantis.com; nel listino del 1/04/2026 la Ti Q4 costava 37.450); potenza del motore termico 100 kW/136 CV (145 CV di sistema), trazione integrale eAWD; consumo reale stimato: WLTP 5,3 l/100 km +33% (scarto della Peugeot 2008 1.2 ibrida 100 kW nei dati EEA)"
+   },
+   {
+    "allestimento": "Elettrica Ti (156 CV, 54 kWh)",
+    "motore": "elettrico 54 kWh 156 CV",
+    "alimentazione": "elettrica",
+    "cambio": "automatico monomarcia",
+    "prezzo_eur": 44150,
+    "data": "2026-12-01",
+    "fonte": "https://www.alfaromeo.it/modelli/junior-elettrica",
+    "affidabilita": "verificato",
+    "note": "prezzo di listino dal sito Alfa Romeo Italia (IVA e MIS incluse, IPT e PFU esclusi), listino Junior del 1/12/2026 (data dal titolo del listino su media.stellantis.com; nel listino del 1/04/2026 la Ti costava 43.200); batteria 54 kWh (51 netti), consumo WLTP 15,0-15,2 kWh/100 km dal listino ufficiale del 1/04/2026 (preso il valore più alto)"
+   },
+   {
+    "allestimento": "Elettrica Veloce (280 CV, 54 kWh)",
+    "motore": "elettrico 54 kWh 280 CV",
+    "alimentazione": "elettrica",
+    "cambio": "automatico monomarcia",
+    "prezzo_eur": 50350,
+    "data": "2026-12-01",
+    "fonte": "https://www.alfaromeo.it/modelli/junior-elettrica",
+    "affidabilita": "verificato",
+    "note": "prezzo di listino dal sito Alfa Romeo Italia (IVA e MIS incluse, IPT e PFU esclusi), listino Junior del 1/12/2026 (data dal titolo del listino su media.stellantis.com; nel listino del 1/04/2026 costava 49.400); il motore da 280 CV c'è solo nell'allestimento Veloce; batteria 54 kWh (51 netti), consumo WLTP 18,0-18,8 kWh/100 km dal listino ufficiale del 1/04/2026 (preso il valore più alto)"
+   }
+  ],
   "Alfa Romeo|Tonale": [
    {
     "allestimento": "Tonale",
@@ -1206,6 +1252,30 @@
     "note": "CV dal nome versione (la scheda riporta 98 CV). Confermato 30100 da alvolante.it del 2026-11-02 (offerta nov 2026 a 27050) e da hdmotori 2026-03-18 (batteria 18 kWh). Prezzo di lancio 26500"
    }
   ],
+  "BYD|Dolphin G DM-i": [
+   {
+    "allestimento": "Active (176 CV, 7,42 kWh)",
+    "motore": "1.5 plug-in hybrid 176 CV, batteria 7,42 kWh",
+    "alimentazione": "plug-in",
+    "cambio": "automatico E-CVT",
+    "prezzo_eur": 24790,
+    "data": "2026-06-16",
+    "fonte": "https://www.byd.com/it/news/tecnologia-super-hybrid-5-debutta-su-byd-dolphin-g-dm-i",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale BYD Italia del 16/06/2026 (comunicato stampa, prezzi con messa su strada inclusa; prezzo di lancio 23.640), stesso prezzo su alvolante.it e hdmotori.it; la batteria da 7,42 kWh c'è solo sull'allestimento base Active; WLTP: 2,6 l/100 km a batteria carica, 4,3 l/100 km a batteria scarica, CO2 60 g/km (byd.com/it); 15,8 kWh/100 km da L'Argus (la casa non lo pubblica in Italia); consumo a batteria scarica stimato: WLTP 4,3 l/100 km +20% (nessuna ibrida BYD nei dati EEA)"
+   },
+   {
+    "allestimento": "Comfort (212 CV, 18,3 kWh)",
+    "motore": "1.5 plug-in hybrid 212 CV, batteria 18,3 kWh",
+    "alimentazione": "plug-in",
+    "cambio": "automatico E-CVT",
+    "prezzo_eur": 28790,
+    "data": "2026-06-16",
+    "fonte": "https://www.byd.com/it/news/tecnologia-super-hybrid-5-debutta-su-byd-dolphin-g-dm-i",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale BYD Italia del 16/06/2026 (comunicato stampa, prezzi con messa su strada inclusa), stesso prezzo su alvolante.it; WLTP: 1,4 l/100 km a batteria carica, 4,5 l/100 km a batteria scarica, CO2 32 g/km, 105 km in elettrico (byd.com/it); 16,0 kWh/100 km (L'Argus e sito BYD Svizzera, versione Boost); consumo a batteria scarica stimato: WLTP 4,5 l/100 km +20% (nessuna ibrida BYD nei dati EEA)"
+   }
+  ],
   "BYD|Dolphin Surf": [
    {
     "allestimento": "Active",
@@ -2182,6 +2252,41 @@
     "fonte": "https://www.motorbox.com/auto/listino-nuovo/cupra-leon-sportourer/1538-1007505/l/",
     "affidabilita": "datato",
     "note": "listino MY2024 probabilmente superato. CV non indicati"
+   }
+  ],
+  "DR|DR 5": [
+   {
+    "allestimento": "Collection 1.5",
+    "motore": "1.5 benzina 95 CV",
+    "alimentazione": "benzina",
+    "cambio": "manuale 5 rapporti",
+    "prezzo_eur": 20900,
+    "data": "2026-01-07",
+    "fonte": "https://www.auto.it/marche/dr-motor-drm/modelli/dr-5-2026-3475",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale non consultabile (drautomobiles.com non raggiungibile), prezzo da auto.it confermato da automoto.it e hdmotori.it (24/11/2025); data della scheda alvolante.it (7/1/2026); non indicato se chiavi in mano; versione base DR 5 a 19.900; consumo reale stimato: WLTP 7,6 l/100 km (CO2 172 g/km) +20% (nessun motore DR/Chery nei dati EEA)"
+   },
+   {
+    "allestimento": "Collection 1.5 Bifuel GPL",
+    "motore": "1.5 benzina/GPL 88 CV",
+    "alimentazione": "gpl",
+    "cambio": "manuale 5 rapporti",
+    "prezzo_eur": 22900,
+    "data": "2026-01-07",
+    "fonte": "https://www.alvolante.it/listino_auto/dr-5/1.5_bifuel_collection-sommario",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale non consultabile (drautomobiles.com non raggiungibile), prezzo da alvolante.it (scheda del 7/1/2026) confermato da auto.it, drivek.it, automoto.it e hdmotori.it; non indicato se chiavi in mano; versione base DR 5 GPL a 21.900; consumo a GPL = WLTP benzina 7,6 l/100 km x 1,25 = 9,5 (uguale al dato GPL dichiarato), +20% di scarto reale (nessun motore DR/Chery nei dati EEA)"
+   },
+   {
+    "allestimento": "Collection 1.5 HEV (DHT)",
+    "motore": "1.5 benzina full hybrid (termico 95 CV, elettrico 204 CV)",
+    "alimentazione": "ibrida",
+    "cambio": "automatico DHT",
+    "prezzo_eur": 26900,
+    "data": "2026-01-07",
+    "fonte": "https://www.alvolante.it/listino_auto/dr-5/1.5_hev_collection-automatica-sommario",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale non consultabile (drautomobiles.com non raggiungibile), prezzo da alvolante.it (scheda del 7/1/2026) confermato da auto.it, drivek.it e patentati.it (chiavi in mano IPT esclusa); versione base DR 5 HEV a 25.900; i siti di listini indicano 220 kW/299 CV, che è la somma di termico 95 CV ed elettrico 204 CV: qui potenza del termico (70 kW, come per la MG3 Hybrid+); consumo reale stimato: WLTP 5,3 l/100 km (CO2 120 g/km) +20% (nessun motore DR/Chery nei dati EEA)"
    }
   ],
   "Dacia|Duster": [
@@ -3851,6 +3956,40 @@
     "note": "listino Hyundai del 28/7/2026; attribuzione prezzi-allestimenti confermata da motorbox"
    }
   ],
+  "Jaecoo|Jaecoo 5": [
+   {
+    "allestimento": "Pure 1.6 TGDi (7DCT)",
+    "motore": "1.6 TGDi benzina 147 CV",
+    "alimentazione": "benzina",
+    "cambio": "automatico doppia frizione 7 rapporti",
+    "prezzo_eur": 27500,
+    "data": "2025-09-01",
+    "fonte": "https://www.electricmotornews.com/wp-content/uploads/2025/10/Listino-Prezzi-Jaecoo-5-Sett-25.pdf.pdf",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale Jaecoo 5 ICE/EV in vigore dal 1/9/2025, chiavi in mano (messa su strada 690 euro inclusa, contributo ambientale escluso), copia del PDF ufficiale pubblicata da electricmotornews.com (originale su static.omodajaecooitalia.com non raggiungibile); prezzo ancora uguale su alvolante.it (giugno 2026) e patentati.it; solo due allestimenti (Pure, Exclusive 30.500); cilindrata da alvolante.it; consumo reale stimato: WLTP 7,0 l/100 km +20% (nessun motore Chery/Omoda/Jaecoo nei dati EEA)"
+   },
+   {
+    "allestimento": "Pure SHS-H (DHT150)",
+    "motore": "1.5 TGDi full hybrid 224 CV",
+    "alimentazione": "ibrida",
+    "cambio": "automatico (trasmissione ibrida dedicata DHT150)",
+    "prezzo_eur": 28900,
+    "data": "2026-02-01",
+    "fonte": "https://www.omodajaecooitalia.com/wp-content/uploads/2026/03/Listino-Jaecoo-5-SHS-H-Febbraio-2026.pdf",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale Jaecoo 5 SHS-H in vigore dal 1/2/2026, chiavi in mano (messa su strada 690 euro inclusa, contributo ambientale escluso); 165 kW di sistema (termico 105 kW, elettrico 150 kW), batteria 1,83 kWh; cilindrata da auto.it; consumo reale stimato: WLTP 5,3 l/100 km (CO2 120 g/km) +20% (nessun motore Chery/Omoda/Jaecoo nei dati EEA)"
+   },
+   {
+    "allestimento": "Pure EV",
+    "motore": "elettrico 211 CV, batteria 60,9 kWh",
+    "alimentazione": "elettrica",
+    "prezzo_eur": 35500,
+    "data": "2025-09-01",
+    "fonte": "https://www.electricmotornews.com/wp-content/uploads/2025/10/Listino-Prezzi-Jaecoo-5-Sett-25.pdf.pdf",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale Jaecoo 5 ICE/EV in vigore dal 1/9/2025, chiavi in mano (messa su strada 690 euro inclusa), copia del PDF ufficiale pubblicata da electricmotornews.com (originale su static.omodajaecooitalia.com non raggiungibile); prezzo uguale su automoto.it (Exclusive 38.500); consumo WLTP 16,5 kWh/100 km, batteria 60,9 kWh, autonomia 402 km"
+   }
+  ],
   "Jaecoo|Jaecoo 7": [
    {
     "allestimento": "Pure (SHS-H)",
@@ -4673,6 +4812,30 @@
     "note": "prezzo promo 15.900 solo pronta consegna; qui il listino"
    }
   ],
+  "MG|HS": [
+   {
+    "allestimento": "Hybrid+ Comfort",
+    "motore": "1.5 T-GDI full hybrid 224 CV",
+    "alimentazione": "ibrida",
+    "cambio": "automatico",
+    "prezzo_eur": 31990,
+    "data": "2026-08-09",
+    "fonte": "https://www.alvolante.it/listino_auto/mg-hs/1.5_t-gdi_hybrid%2B_comfort-automatica-sommario",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale non consultabile (mgmotor.eu non raggiungibile), prezzo da alvolante.it (scheda del 9/8/2026) confermato da motorbox.com e patentati.it; Luxury 34.490; 165 kW di sistema; consumo reale stimato: WLTP 5,5 l/100 km (CO2 126 g/km) +23% (scarto della ZS Hybrid+ nei dati EEA)"
+   },
+   {
+    "allestimento": "PHEV Comfort",
+    "motore": "1.5 T-GDI plug-in hybrid 272 CV",
+    "alimentazione": "plug-in",
+    "cambio": "automatico",
+    "prezzo_eur": 37990,
+    "data": "2026-08-09",
+    "fonte": "https://www.alvolante.it/listino_auto/mg-hs/1.5_t-gdi_phev_comfort-automatica-sommario",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale non consultabile (mgmotor.eu non raggiungibile), prezzo da alvolante.it (scheda del 9/8/2026) confermato da motorbox.com e quotidianomotori.com (37.990, 272 CV); Luxury 40.490; consumo elettrico WLTP 21,8 kWh/100 km da dati EEA (HS plug-in 1496 cc, 1634 veicoli, autonomia 127 km); a batteria scarica consumo stimato della HS Hybrid+ (WLTP 5,5 l/100 km +23%)"
+   }
+  ],
   "MG|MG3": [
    {
     "allestimento": "Standard",
@@ -4745,6 +4908,179 @@
     "fonte": "https://www.sicurauto.it/news/novita-del-mercato/mg-zs-quanto-costa-con-lofferta-di-ottobre-2026/",
     "affidabilita": "verificato",
     "note": "cv e carburante impliciti dallo stesso motore Hybrid+; cambio non indicato"
+   }
+  ],
+  "MINI|Aceman": [
+   {
+    "allestimento": "E Favoured",
+    "motore": "elettrico 184 CV, batteria 38,5 kWh netti",
+    "alimentazione": "elettrica",
+    "cambio": "automatico",
+    "prezzo_eur": 37050,
+    "data": "2026-05-18",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0457774IT/650091",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale All-Electric MINI Aceman (J05) valido dal 18/05/2026 (produzione da 09/2026), prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); prezzo confermato su alvolante.it il 16/12/2026; consumo WLTP 14,1-14,6 kWh/100 km (valore alto), batteria 42,5 kWh lordi / 38,5 netti, autonomia 301-309 km"
+   },
+   {
+    "allestimento": "SE Favoured",
+    "motore": "elettrico 218 CV, batteria 49,2 kWh netti",
+    "alimentazione": "elettrica",
+    "cambio": "automatico",
+    "prezzo_eur": 40450,
+    "data": "2026-05-18",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0457774IT/650091",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale All-Electric MINI Aceman (J05) valido dal 18/05/2026 (produzione da 09/2026), prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); prezzo confermato su alvolante.it il 16/12/2026; consumo WLTP 14,0-14,7 kWh/100 km (valore alto), batteria 54,2 kWh lordi / 49,2 netti, autonomia 384-405 km"
+   }
+  ],
+  "MINI|Cooper": [
+   {
+    "allestimento": "C Favoured 3 porte",
+    "motore": "1.5 benzina 156 CV",
+    "alimentazione": "benzina",
+    "cambio": "automatico doppia frizione 7 rapporti",
+    "prezzo_eur": 30200,
+    "data": "2026-06-08",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0457774IT/648860",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale MINI Cooper 3 Porte (F66) valido dal 08/06/2026, prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); prezzo confermato su patentati.it il 16/12/2026; WLTP 5,9-6,5 l/100 km; consumo reale EEA su 222 veicoli (COOPER C 115 kW)"
+   },
+   {
+    "allestimento": "S Favoured 3 porte",
+    "motore": "2.0 benzina 204 CV",
+    "alimentazione": "benzina",
+    "cambio": "automatico doppia frizione 7 rapporti",
+    "prezzo_eur": 33900,
+    "data": "2026-06-08",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0457774IT/648860",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale MINI Cooper 3 Porte (F66) valido dal 08/06/2026, prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); prezzo confermato su patentati.it il 16/12/2026; WLTP 6,1-6,7 l/100 km; consumo reale EEA su 226 veicoli (COOPER S 150 kW)"
+   },
+   {
+    "allestimento": "E Favoured (All-Electric, 3 porte)",
+    "motore": "elettrico 184 CV, batteria 36,6 kWh netti",
+    "alimentazione": "elettrica",
+    "cambio": "automatico",
+    "prezzo_eur": 34450,
+    "data": "2026-05-18",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0457774IT/650090",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale All-Electric MINI Cooper (J01) valido dal 18/05/2026 (produzione da 09/2026), prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte), prezzo invariato rispetto al listino di gennaio 2026; consumo WLTP 13,8-14,3 kWh/100 km (valore alto), batteria 40,7 kWh lordi / 36,6 netti, autonomia 290-300 km"
+   },
+   {
+    "allestimento": "SE Favoured (All-Electric, 3 porte)",
+    "motore": "elettrico 218 CV, batteria 49,2 kWh netti",
+    "alimentazione": "elettrica",
+    "cambio": "automatico",
+    "prezzo_eur": 38450,
+    "data": "2026-05-18",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0457774IT/650090",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale All-Electric MINI Cooper (J01) valido dal 18/05/2026 (produzione da 09/2026), prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); consumo WLTP 14,1-14,7 kWh/100 km (valore alto), batteria 54,2 kWh lordi / 49,2 netti, autonomia 385-400 km"
+   }
+  ],
+  "MINI|Cooper 5 Porte": [
+   {
+    "allestimento": "C Favoured",
+    "motore": "1.5 benzina 156 CV",
+    "alimentazione": "benzina",
+    "cambio": "automatico doppia frizione 7 rapporti",
+    "prezzo_eur": 31400,
+    "data": "2026-12-16",
+    "fonte": "https://www.patentati.it/listini-auto/marca/Mini/cooper/5-porte-1-5-c-favoured.html",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale aggiornato non trovato: l'ultimo listino MINI Cooper 5 Porte (F65) pubblicato sul sito stampa è valido dal 05/01/2026 (30.900 euro, https://www.press.bmwgroup.com/italy/article/attachment/T0454345IT/641906); prezzo da patentati.it e alvolante.it consultati il 16/12/2026 (+500 euro, aumento coerente con quello del listino ufficiale 3 Porte dal 08/06/2026), data di validità non indicata; WLTP 6,0-6,6 l/100 km; consumo reale EEA su 222 veicoli (COOPER C 115 kW, nome che nei dati EEA non distingue 3 e 5 porte)"
+   },
+   {
+    "allestimento": "S Favoured",
+    "motore": "2.0 benzina 204 CV",
+    "alimentazione": "benzina",
+    "cambio": "automatico doppia frizione 7 rapporti",
+    "prezzo_eur": 34900,
+    "data": "2026-12-16",
+    "fonte": "https://www.patentati.it/listini-auto/marca/Mini/cooper/5-porte-2-0-s-favoured.html",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale aggiornato non trovato: l'ultimo listino MINI Cooper 5 Porte (F65) pubblicato sul sito stampa è valido dal 05/01/2026 (34.400 euro, https://www.press.bmwgroup.com/italy/article/attachment/T0454345IT/641906); prezzo da patentati.it e alvolante.it consultati il 16/12/2026 (+500 euro, come per la 3 Porte dal 08/06/2026), data di validità non indicata; WLTP 6,3-6,8 l/100 km; consumo reale EEA su 226 veicoli (COOPER S 150 kW, 3 e 5 porte insieme)"
+   }
+  ],
+  "MINI|Countryman": [
+   {
+    "allestimento": "ONE Classic",
+    "motore": "1.5 benzina 122 CV",
+    "alimentazione": "benzina",
+    "cambio": "automatico doppia frizione 7 rapporti",
+    "prezzo_eur": 34050,
+    "data": "2026-09-01",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0459860IT/653315",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale MINI Countryman (U25) valido dal 01/09/2026, prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); la ONE non è offerta in Favoured, preso l'allestimento più vicino (Classic); consumo reale stimato: WLTP 6,6 l/100 km (forchetta 6,5-6,7) +24% (scarto della Countryman Cooper 1.5 100 kW nei dati EEA)"
+   },
+   {
+    "allestimento": "ONE D Classic",
+    "motore": "2.0 diesel mild hybrid 48V 122 CV",
+    "alimentazione": "diesel",
+    "cambio": "automatico doppia frizione 7 rapporti",
+    "prezzo_eur": 37150,
+    "data": "2026-09-01",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0459860IT/653315",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale MINI Countryman (U25) valido dal 01/09/2026, prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); la ONE D non è offerta in Favoured, preso l'allestimento più vicino (Classic); consumo reale stimato: WLTP 4,7 l/100 km (forchetta 4,6-4,7) +28% (scarto della Countryman D 110 kW nei dati EEA)"
+   },
+   {
+    "allestimento": "C Favoured",
+    "motore": "1.5 benzina mild hybrid 48V 170 CV",
+    "alimentazione": "ibrida",
+    "cambio": "automatico doppia frizione 7 rapporti",
+    "prezzo_eur": 37300,
+    "data": "2026-09-01",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0459860IT/653315",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale MINI Countryman (U25) valido dal 01/09/2026, prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); prezzo confermato su patentati.it il 16/12/2026; consumo reale stimato: WLTP 6,0 l/100 km (centro della forchetta 5,8-6,2) +25% (scarto della Countryman C 115 kW nei dati EEA)"
+   },
+   {
+    "allestimento": "D Favoured",
+    "motore": "2.0 diesel mild hybrid 48V 163 CV",
+    "alimentazione": "diesel",
+    "cambio": "automatico doppia frizione 7 rapporti",
+    "prezzo_eur": 40400,
+    "data": "2026-09-01",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0459860IT/653315",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale MINI Countryman (U25) valido dal 01/09/2026, prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); consumo reale stimato: WLTP 4,7 l/100 km (centro della forchetta 4,5-4,9) +28% (scarto della Countryman D 110 kW nei dati EEA)"
+   },
+   {
+    "allestimento": "E Favoured",
+    "motore": "elettrico 204 CV, batteria 65,2 kWh netti",
+    "alimentazione": "elettrica",
+    "cambio": "automatico",
+    "prezzo_eur": 41000,
+    "data": "2026-09-01",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0459860IT/653315",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale MINI Countryman (U25) valido dal 01/09/2026, prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte) (+300 euro rispetto al listino di maggio 2026); prezzo confermato su alvolante.it il 16/12/2026; consumo WLTP 14,7-16,3 kWh/100 km (valore alto), batteria 65,2 kWh netti, autonomia 454-500 km"
+   },
+   {
+    "allestimento": "S ALL4 Favoured",
+    "motore": "2.0 benzina mild hybrid 48V 218 CV, integrale",
+    "alimentazione": "ibrida",
+    "cambio": "automatico doppia frizione 7 rapporti",
+    "prezzo_eur": 43400,
+    "data": "2026-09-01",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0459860IT/653315",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale MINI Countryman (U25) valido dal 01/09/2026, prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); consumo reale stimato: WLTP 6,7 l/100 km (centro della forchetta 6,5-6,9) +27% (scarto della Countryman S ALL4 registrata a 150 kW nei dati EEA)"
+   },
+   {
+    "allestimento": "SE ALL4 Favoured",
+    "motore": "elettrico 313 CV, integrale, batteria 65 kWh netti",
+    "alimentazione": "elettrica",
+    "cambio": "automatico",
+    "prezzo_eur": 46900,
+    "data": "2026-09-01",
+    "fonte": "https://www.press.bmwgroup.com/italy/article/attachment/T0459860IT/653315",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale MINI Countryman (U25) valido dal 01/09/2026, prezzo 'IVA e Delivery Package inclusi' (trasporto e stoccaggio; immatricolazione, IPT e contributo PFU a parte); consumo WLTP 15,7-17,4 kWh/100 km (valore alto), batteria 65 kWh netti, autonomia 424-467 km"
    }
   ],
   "Mercedes-Benz|GLA": [
@@ -4955,6 +5291,30 @@
     "fonte": "https://www.patentati.it/listini-auto/marca/Mercedes-Benz/classe-gla/gla-200-d-amg-line-adv-plus/configuratore.html",
     "affidabilita": "datato",
     "note": "idem"
+   }
+  ],
+  "Nissan|Juke": [
+   {
+    "allestimento": "DIG-T 114 N-Connecta (manuale)",
+    "motore": "1.0 DIG-T benzina 114 CV",
+    "alimentazione": "benzina",
+    "cambio": "manuale 6 marce",
+    "prezzo_eur": 27650,
+    "data": "2026-10-05",
+    "fonte": "https://www.nissan.it/veicoli/veicoli-nuovi/juke.html",
+    "affidabilita": "verificato",
+    "note": "prezzo di listino dal sito Nissan Italia (promozione esclusa), uguale a quattroruote.it; listino Nissan JUKE n°3/2026 del 05/10/2026 (italy.nissannews.com), PDF non consultato: non verificato se il prezzo è chiavi in mano; con DCT 29.350; consumo reale EEA su 2750 veicoli"
+   },
+   {
+    "allestimento": "Hybrid 143 N-Connecta",
+    "motore": "1.6 benzina full hybrid 143 CV (105 kW di sistema)",
+    "alimentazione": "ibrida",
+    "cambio": "automatico",
+    "prezzo_eur": 31950,
+    "data": "2026-10-05",
+    "fonte": "https://www.automoto.it/listino/nissan/juke/16-hev-n-connecta/191249",
+    "affidabilita": "verificato",
+    "note": "listino Nissan JUKE n°3/2026 del 05/10/2026 (italy.nissannews.com), PDF non consultato: prezzo da automoto.it (listino Ott'26) e quattroruote.it; ad aprile 2026 era 31.800 (alvolante.it); non verificato se il prezzo è chiavi in mano; potenza 69 kW del motore termico come nei dati EEA (105 kW di sistema); consumo reale EEA su 1433 veicoli"
    }
   ],
   "Nissan|Qashqai": [
@@ -6975,6 +7335,30 @@
     "fonte": "https://www.patentati.it/listini-auto/marca/Suzuki/swift-hybrid/1-2-hybrid-cool-2wd.html",
     "affidabilita": "datato",
     "note": "pagina senza data (indica 2026)"
+   }
+  ],
+  "Suzuki|Vitara": [
+   {
+    "allestimento": "1.4 Hybrid Top 2WD (manuale)",
+    "motore": "1.4 Boosterjet benzina mild hybrid 48V 110 CV",
+    "alimentazione": "ibrida",
+    "cambio": "manuale 6 marce",
+    "prezzo_eur": 28950,
+    "data": "2026-03-05",
+    "fonte": "https://asset.moto.it/pricelist/auto/996a171e2b3c3785831b86ed4f448ebf/listino-mar-26.pdf",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale Suzuki Vitara Hybrid in vigore dal 05/03/2026, chiavi in mano (IPT esclusa), prezzo confermato su quattroruote.it e drivek.it a dicembre 2026 (automatico 30.950); 80,9 kW, CO2 WLTP 119 g/km; consumo reale stimato: WLTP 5,3 l/100 km +15% (scarto della Vitara 1.4 Hybrid 129 CV nei dati EEA)"
+   },
+   {
+    "allestimento": "1.4 Hybrid 4WD AllGrip Top (manuale)",
+    "motore": "1.4 Boosterjet benzina mild hybrid 48V 110 CV, integrale AllGrip",
+    "alimentazione": "ibrida",
+    "cambio": "manuale 6 marce",
+    "prezzo_eur": 31950,
+    "data": "2026-03-05",
+    "fonte": "https://asset.moto.it/pricelist/auto/996a171e2b3c3785831b86ed4f448ebf/listino-mar-26.pdf",
+    "affidabilita": "verificato",
+    "note": "listino ufficiale Suzuki Vitara Hybrid in vigore dal 05/03/2026, chiavi in mano (IPT esclusa), prezzo confermato su quattroruote.it e drivek.it a dicembre 2026 (automatico 33.950); CO2 WLTP 128 g/km; consumo reale stimato: WLTP 5,4 l/100 km +15% (scarto della Vitara 1.4 Hybrid 129 CV nei dati EEA)"
    }
   ],
   "Tesla|Model 3": [
