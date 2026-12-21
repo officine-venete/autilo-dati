@@ -1,0 +1,26 @@
+{
+ "approvato_il": "2026-12-21",
+ "post": [
+  {
+   "id": "2027-01-22",
+   "data": "2027-01-22",
+   "ora": "12:30",
+   "tipo": "elettrica",
+   "auto": [
+    "mini-cooper-5-porte-benzina-1998-150kw",
+    "peugeot-208-elettrica-x-115kw"
+   ],
+   "km": 20000,
+   "anni": 10,
+   "titolo": "MINI Cooper S 5 Porte o Peugeot 208 elettrica?",
+   "testo_facebook": "MINI Cooper S 5 Porte o Peugeot 208 elettrica? 🚗\n\nCon 20.000 km l'anno, in 10 anni la Peugeot 208 elettrica costa circa 21.300 € meno: 52.405 € contro 73.734 €, cioè 437 € al mese contro 614 €.\n\nLa Peugeot 208 elettrica risparmia soprattutto nei costi di carburante e ricarica: 21.100 €. La MINI Cooper S 5 Porte però spende meno nell'acquisto, tolto quanto vale l'auto quando la rivendi: 5.510 € di differenza.\n\nRicaricando sempre alle colonnine, la Peugeot 208 elettrica arriverebbe a 67.014 €.\n\nNel conto ci sono acquisto meno rivendita, carburante, bollo, assicurazione e manutenzione. Stime con i dati al 16/11/2026.\n\nProva con le auto che stai guardando 👉 https://officine-venete.github.io/autilo-dati/",
+   "testo_x": "MINI Cooper S 5 Porte o Peugeot 208 elettrica? 🚗\n\nIn 10 anni, con 20.000 km l'anno, la Peugeot 208 elettrica costa circa 21.300 € meno: 52.405 € contro 73.734 €, tutto compreso.\n\nFai il tuo confronto 👉 https://officine-venete.github.io/autilo-dati/",
+   "immagine": "2027-01-22.png",
+   "dati_al": "2026-11-16",
+   "totali": {
+    "mini-cooper-5-porte-benzina-1998-150kw": 73734,
+    "peugeot-208-elettrica-x-115kw": 52405
+   }
+  }
+ ]
+}
