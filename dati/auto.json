@@ -1,6 +1,6 @@
 {
  "versione": 3,
- "data_aggiornamento": "2026-12-16",
+ "data_aggiornamento": "2027-01-02",
  "nota": "Generato da autilo_prezzi_v3.xlsx con tool/genera_catalogo.py. Prezzi chiavi in mano dell'allestimento centrale; 'stima' e 'datato' compaiono nell'app come 'da verificare'.",
  "quota_km_elettrici_plugin_eea": 0.243,
  "auto": [
@@ -112,7 +112,7 @@
    "prezzo_listino_eur": 23350,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/toyota-aygo-x-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "fonte_prezzo": "https://www.toyota.it/content/dam/toyota/nmsc/italy/gamma/pdf/listino-e-specifiche/Aygo-X-Hybrid-Listino-e-Specifiche.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -126,9 +126,9 @@
     "5": 0.49,
     "10": 0.24
    },
-   "data_prezzo": "2026-10-19",
+   "data_prezzo": "2025-10-08",
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (53 kW)",
-   "nota_listino": "riga aggiunta dal listino: 1.5 Hybrid 115 CV; dati motore da listino (nessun dato EEA)"
+   "nota_listino": "listino ufficiale Toyota Italia Aygo X Hybrid N.1/25 in vigore dal 08/10/2025 (ancora pubblicato), chiavi in mano (IPT e PFU esclusi), WLTP 3,8 l/100 km"
   },
   {
    "id": "leapmotor-t03-elettrica-x-70kw",
@@ -141,10 +141,10 @@
    "potenza_kw": 70,
    "consumo_kwh100": 16.3,
    "veicoli_eea": 6195,
-   "prezzo_listino_eur": 18900,
+   "prezzo_listino_eur": 19900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/leapmotor-t03-quanto-costa-senza-incentivi/",
+   "fonte_prezzo": "https://www.leapmotor.net/it-it/modelli/t03",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -158,26 +158,26 @@
     "5": 0.37,
     "10": 0.16
    },
-   "data_prezzo": "2026-10-15",
+   "data_prezzo": "2027-01-01",
    "note_dati": "kWh/100 km: WLTP dichiarato",
-   "nota_listino": "listino: 70 kW; prezzo promo 15.900 solo pronta consegna; qui il listino"
+   "nota_listino": "pagina prezzi Leapmotor Italia consultata il 02/01/2027, listino da 19.900 IVA e messa su strada inclusi (IPT, PFU e kit sicurezza esclusi), promo 16.900 fino al 31/01/2027"
   },
   {
    "id": "kia-picanto-benzina-998-49kw",
    "marca": "Kia",
    "modello": "Picanto",
    "allestimento": "Style 1.0 GDi 68 CV (manuale)",
-   "motore": "1.0 67 CV",
+   "motore": "1.0 GDi 68 CV",
    "alimentazione": "benzina",
    "segmento": "citycar",
-   "potenza_kw": 49,
+   "potenza_kw": 50,
    "cilindrata_cc": 998,
    "consumo_l100": 5.77,
    "veicoli_eea": 2208,
    "prezzo_listino_eur": 19900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Kia/picanto/1-0-mpi-urban.html",
+   "fonte_prezzo": "https://www.kia.com/content/dam/kwcms/kme/it/it/assets/contents/utility/price-list/2026/listino-kia-picanto-pubblico-02_01_2026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -191,8 +191,8 @@
     "5": 0.49,
     "10": 0.24
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026 (stesso prezzo su automoto.it), oggi 50 kW (68 CV), Urban 17.800, GT-Line 21.050",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Kia Italia Picanto del 02/01/2026 (il più recente pubblicato), chiavi in mano (IVA e messa su strada 900 euro incluse), il listino indica 50 kW",
+   "data_prezzo": "2026-01-02"
   },
   {
    "id": "kia-picanto-benzina-998-74kw",
@@ -237,9 +237,9 @@
    "consumo_kwh100": 13.2,
    "veicoli_eea": 4021,
    "prezzo_listino_eur": 17900,
-   "affidabilita_prezzo": "verificato",
-   "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Dacia/spring/comfort-electric-45-33kw/configuratore.html",
+   "affidabilita_prezzo": "stima",
+   "stato_listino": "fuori listino",
+   "fonte_prezzo": "https://cdn.group.renault.com/dac/it/listini/nuova-spring.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -253,8 +253,8 @@
     "5": 0.37,
     "10": 0.16
    },
-   "data_prezzo": "2026-11-18",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, invariato dal lancio di ottobre 2025, da febbraio 2026 in Italia la Spring si trova solo in pronta consegna"
+   "data_prezzo": "2025-11-11",
+   "nota_listino": "assente dal listino ufficiale Dacia Italia della nuova Spring del 18/11/2026 (solo electric 80 da 60 kW), ultimo prezzo noto da patentati.it"
   },
   {
    "id": "dacia-spring-elettrica-x-33kw",
@@ -297,9 +297,9 @@
    "potenza_kw": 74,
    "consumo_kwh100": 13.6,
    "prezzo_listino_eur": 19700,
-   "affidabilita_prezzo": "verificato",
-   "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Dacia/spring/comfort-electric-45-33kw/configuratore.html",
+   "affidabilita_prezzo": "stima",
+   "stato_listino": "fuori listino",
+   "fonte_prezzo": "https://cdn.group.renault.com/dac/it/listini/nuova-spring.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -313,9 +313,9 @@
     "5": 0.37,
     "10": 0.16
    },
-   "data_prezzo": "2026-11-18",
+   "data_prezzo": "2025-11-11",
    "note_dati": "kWh/100 km da un'altra versione dello stesso modello",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, invariato dal lancio di ottobre 2025, da febbraio 2026 solo in pronta consegna"
+   "nota_listino": "assente dal listino ufficiale Dacia Italia della nuova Spring del 18/11/2026 (niente più Extreme né electric 100), ultimo prezzo noto da patentati.it"
   },
   {
    "id": "hyundai-i10-benzina-998-49kw",
@@ -361,10 +361,10 @@
    "cilindrata_cc": 999,
    "consumo_l100": 6.86,
    "veicoli_eea": 19721,
-   "prezzo_listino_eur": 16800,
+   "prezzo_listino_eur": 16900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/dacia-sandero-quanto-costa-con-lofferta-di-agosto-2026/",
+   "fonte_prezzo": "https://cdn.group.renault.com/dac/it/listini/sandero-streetway-my25.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -378,8 +378,8 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-11-06",
-   "nota_listino": "listino: TCe 100 CV; Stepway Expression TCe 110 17.700"
+   "data_prezzo": "2026-11-27",
+   "nota_listino": "listino ufficiale Dacia Italia del 27/11/2026, Expression TCe 100 manuale chiavi in mano (IVA esclusa 13.240,52 x 1,22 + 746,56)"
   },
   {
    "id": "dacia-sandero-benzina-999-49kw",
@@ -455,10 +455,10 @@
    "potenza_kw": 88,
    "cilindrata_cc": 1199,
    "consumo_l100": 8.31,
-   "prezzo_listino_eur": 16600,
+   "prezzo_listino_eur": 16700,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/dacia-sandero-quanto-costa-con-lofferta-di-agosto-2026/",
+   "fonte_prezzo": "https://cdn.group.renault.com/dac/it/listini/sandero-streetway-my25.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -472,9 +472,9 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-11-06",
+   "data_prezzo": "2026-11-27",
    "note_dati": "consumo GPL = benzina della versione da 81 kW x 1.25",
-   "nota_listino": "riga aggiunta dal listino: Eco-G 120 CV; dati motore da listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Dacia Italia del 27/11/2026, Expression Eco-G 120 manuale chiavi in mano (IVA esclusa 13.076,59 x 1,22 + 746,56)"
   },
   {
    "id": "dacia-sandero-ibrida-1800-114kw",
@@ -554,7 +554,7 @@
    "prezzo_listino_eur": 19650,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/fiat-grande-panda-quanto-costa-con-lofferta-di-ottobre/",
+   "fonte_prezzo": "https://www.fiat.it/modello/grande-panda-benzina",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -568,9 +568,9 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-10-12",
+   "data_prezzo": "2027-01-01",
    "note_dati": "consumo copiato da Peugeot 208 con motore di pari potenza (74 kW)",
-   "nota_listino": "riga aggiunta dal listino: 1.2 100 CV; dati motore da listino; consumo non nel dataset"
+   "nota_listino": "pagina prezzi Fiat Italia consultata il 02/01/2027, Icon da 19.650 IVA e messa su strada incluse (da ricontrollare sul PDF del listino del 01/12/2026)"
   },
   {
    "id": "fiat-grande-panda-ibrida-1199-81kw",
@@ -586,7 +586,7 @@
    "prezzo_listino_eur": 22150,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/fiat-grande-panda-quanto-costa-con-lofferta-di-ottobre/",
+   "fonte_prezzo": "https://www.fiat.it/modello/grande-panda-ibrido",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -600,9 +600,9 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-10-12",
+   "data_prezzo": "2027-01-01",
    "note_dati": "consumo copiato da Peugeot 208 con motore simile (74 kW)",
-   "nota_listino": "riga aggiunta dal listino: 1.2 Hybrid 110 CV; dati motore da listino; consumo non nel dataset"
+   "nota_listino": "pagina prezzi Fiat Italia consultata il 02/01/2027, Icon Hybrid 110 da 22.150 IVA e messa su strada incluse, IPT e PFU esclusi (da ricontrollare sul PDF del listino del 01/12/2026)"
   },
   {
    "id": "fiat-grande-panda-elettrica-x-115kw",
@@ -771,10 +771,10 @@
    "potenza_kw": 74,
    "cilindrata_cc": 1199,
    "consumo_l100": 6.05,
-   "prezzo_listino_eur": 18850,
+   "prezzo_listino_eur": 18650,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/citroen-c3-quanto-costa-con-lo-sconto-di-ottobre-e-il-finanziamento/",
+   "fonte_prezzo": "https://www.citroen.it/modelli/c3.html",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -788,8 +788,8 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-10-13",
-   "nota_listino": "riga aggiunta dal listino: PureTech 100 S&S; consumo copiato dal 1.2 benzina EEA più vicino"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "pagina prezzi Citroen Italia consultata il 02/01/2027 (Plus Turbo 100 manuale da 18.650, come nel listino ufficiale del 05/06/2026, IVA e messa su strada incluse), il 18.850 di sicurauto.it non trova conferma ufficiale"
   },
   {
    "id": "citroen-c3-ibrida-1199-81kw",
@@ -1623,7 +1623,7 @@
    "prezzo_listino_eur": 22950,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Suzuki/swift-hybrid/1-2-hybrid-top-2wd.html",
+   "fonte_prezzo": "https://auto.suzuki.it/modello/NUOVA_SWIFT_HYBRID/listino.aspx",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -1637,8 +1637,8 @@
     "5": 0.5,
     "10": 0.24
    },
-   "nota_listino": "listino ufficiale Suzuki aggiornato ad agosto 2026 (autosupermarket.it), invariato al 18/11/2026, 60 kW (81 CV)",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale sul sito Suzuki Italia (pagina del 27/12/2026, data del listino non indicata), chiavi in mano (IPT e vernice metallizzata escluse), invariato",
+   "data_prezzo": "2026-12-27"
   },
   {
    "id": "suzuki-swift-ibrida-1373-95kw",
@@ -1675,7 +1675,7 @@
    "id": "volkswagen-polo-benzina-999-70kw",
    "marca": "Volkswagen",
    "modello": "Polo",
-   "allestimento": "Life (manuale)",
+   "allestimento": "Edition Plus",
    "motore": "1.0 TSI 95 CV",
    "alimentazione": "benzina",
    "segmento": "utilitaria",
@@ -1683,7 +1683,7 @@
    "cilindrata_cc": 999,
    "consumo_l100": 6.18,
    "veicoli_eea": 10114,
-   "prezzo_listino_eur": 24900,
+   "prezzo_listino_eur": 25200,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Polo.pdf",
@@ -1700,14 +1700,14 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-10-17",
-   "nota_listino": "listino: 1.0 TSI 95 CV; listino ufficiale VW, anno modello 2027, valido dal 17/10/2026"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), Life sostituito da Edition Plus, 1.0 TSI 95 CV manuale"
   },
   {
    "id": "volkswagen-polo-benzina-999-59kw",
    "marca": "Volkswagen",
    "modello": "Polo",
-   "allestimento": "Life (manuale)",
+   "allestimento": "Edition Plus",
    "motore": "1.0 80 CV",
    "alimentazione": "benzina",
    "segmento": "utilitaria",
@@ -1715,7 +1715,7 @@
    "cilindrata_cc": 999,
    "consumo_l100": 5.87,
    "veicoli_eea": 2240,
-   "prezzo_listino_eur": 24200,
+   "prezzo_listino_eur": 24500,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Polo.pdf",
@@ -1732,22 +1732,22 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-10-17",
-   "nota_listino": "listino: 1.0 80 CV; listino ufficiale VW, anno modello 2027, valido dal 17/10/2026"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), Life sostituito da Edition Plus, il 1.0 80 CV c'è anche in Young a 22.350"
   },
   {
    "id": "volkswagen-polo-benzina-999-81kw",
    "marca": "Volkswagen",
    "modello": "Polo",
-   "allestimento": "Style (DSG)",
+   "allestimento": "R-Line Plus (DSG)",
    "motore": "1.0 TSI 115 CV",
    "alimentazione": "benzina",
    "segmento": "utilitaria",
-   "potenza_kw": 81,
+   "potenza_kw": 85,
    "cilindrata_cc": 999,
    "consumo_l100": 6.69,
    "veicoli_eea": 529,
-   "prezzo_listino_eur": 30400,
+   "prezzo_listino_eur": 30800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Polo.pdf",
@@ -1764,8 +1764,8 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-10-17",
-   "nota_listino": "listino: 1.0 TSI 115 CV; listino ufficiale VW, anno modello 2027, valido dal 17/10/2026; il 115 CV c'è solo da Style in su"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), Style eliminato: il 1.0 TSI 115 CV c'è solo in R-Line Plus DSG, potenza 85 kW"
   },
   {
    "id": "volkswagen-polo-benzina-1984-152kw",
@@ -1877,7 +1877,7 @@
    "prezzo_listino_eur": 21490,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/MG/mg3.html",
+   "fonte_prezzo": "https://www.mgmotor.it/note-legali-promo-mg",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -1891,8 +1891,8 @@
     "5": 0.5,
     "10": 0.24
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026, 143 kW (195 CV) di sistema, i 75 kW sono del motore termico",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "prezzo di listino ufficiale MG Italia dalle note legali delle promozioni (consultate il 02/01/2027, data del listino non indicata), non indicato se chiavi in mano",
+   "data_prezzo": "2027-01-02"
   },
   {
    "id": "fiat-500-ibrida-999-52kw",
@@ -1971,7 +1971,7 @@
    "prezzo_listino_eur": 25650,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/fiat-500-piu-economica-quanto-costa-offerta-di-ottobre/",
+   "fonte_prezzo": "https://www.fiat.it/modello/fiat-500-elettrica",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -1985,25 +1985,25 @@
     "5": 0.37,
     "10": 0.16
    },
-   "data_prezzo": "2026-10-16",
+   "data_prezzo": "2027-01-01",
    "note_dati": "kWh/100 km: WLTP dichiarato (batteria 23,8 kWh)",
-   "nota_listino": "listino: 500e 23,8 kWh; solo Berlina (3+1 e Cabrio costano di piu')"
+   "nota_listino": "pagina prezzi Fiat Italia consultata il 02/01/2027, 500e Icon 95 CV da 25.650 IVA e messa su strada incluse"
   },
   {
    "id": "skoda-fabia-benzina-999-59kw",
    "marca": "Skoda",
    "modello": "Fabia",
-   "allestimento": "Your Way (manuale)",
+   "allestimento": "Black Look (manuale)",
    "motore": "1.0 MPI 80 CV",
    "alimentazione": "benzina",
    "segmento": "utilitaria",
    "potenza_kw": 59,
    "cilindrata_cc": 999,
    "consumo_l100": 5.87,
-   "prezzo_listino_eur": 21850,
+   "prezzo_listino_eur": 22000,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/news/skoda-fabia-novita-il-2026-411549",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/c046b4ac-7acb-41f9-8d5f-b267eef26de1",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2017,25 +2017,25 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-02-18",
+   "data_prezzo": "2026-12-29",
    "note_dati": "consumo copiato da Volkswagen Polo con motore di pari potenza (59 kW)",
-   "nota_listino": "listino: 1.0 MPI 80 CV; chiavi in mano; dati motore da listino (nessun dato EEA)"
+   "nota_listino": "listino ufficiale Skoda Italia Fabia con data di validità 29/12/2026, chiavi in mano (IVA e messa su strada 742 euro incluse, IPT esclusa), Your Way non più a listino, usato Black Look (allestimento subito sopra Selection), WLTP 5,1-5,4 l/100 km"
   },
   {
    "id": "skoda-fabia-benzina-999-70kw",
    "marca": "Skoda",
    "modello": "Fabia",
-   "allestimento": "Your Way (manuale)",
+   "allestimento": "Black Look (manuale)",
    "motore": "1.0 TSI 95 CV",
    "alimentazione": "benzina",
    "segmento": "utilitaria",
    "potenza_kw": 70,
    "cilindrata_cc": 999,
    "consumo_l100": 6.18,
-   "prezzo_listino_eur": 22600,
+   "prezzo_listino_eur": 22750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/news/skoda-fabia-novita-il-2026-411549",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/c046b4ac-7acb-41f9-8d5f-b267eef26de1",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2049,25 +2049,25 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-02-18",
+   "data_prezzo": "2026-12-29",
    "note_dati": "consumo copiato da Volkswagen Polo con motore di pari potenza (70 kW)",
-   "nota_listino": "riga aggiunta dal listino: 1.0 TSI 95 CV; chiavi in mano; dati motore da listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Skoda Italia Fabia con data di validità 29/12/2026, chiavi in mano (IPT esclusa), Your Way non più a listino, usato Black Look, WLTP 4,9-5,2 l/100 km"
   },
   {
    "id": "skoda-fabia-benzina-999-85kw",
    "marca": "Skoda",
    "modello": "Fabia",
-   "allestimento": "Your Way (manuale)",
+   "allestimento": "Black Look (manuale)",
    "motore": "1.0 TSI 115 CV",
    "alimentazione": "benzina",
    "segmento": "utilitaria",
    "potenza_kw": 85,
    "cilindrata_cc": 999,
    "consumo_l100": 6.67,
-   "prezzo_listino_eur": 23500,
+   "prezzo_listino_eur": 23650,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/news/skoda-fabia-novita-il-2026-411549",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/c046b4ac-7acb-41f9-8d5f-b267eef26de1",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2081,9 +2081,9 @@
     "5": 0.5,
     "10": 0.24
    },
-   "data_prezzo": "2026-02-18",
+   "data_prezzo": "2026-12-29",
    "note_dati": "consumo copiato da Volkswagen T-Cross con motore di pari potenza (85 kW)",
-   "nota_listino": "riga aggiunta dal listino: 1.0 TSI 115 CV; chiavi in mano; dati motore da listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Skoda Italia Fabia con data di validità 29/12/2026, chiavi in mano (IPT esclusa), Your Way non più a listino, usato Black Look, WLTP 5,0-5,3 l/100 km"
   },
   {
    "id": "byd-dolphin-surf-elettrica-x-65kw",
@@ -2151,17 +2151,17 @@
    "id": "jeep-avenger-elettrica-x-115kw",
    "marca": "Jeep",
    "modello": "Avenger",
-   "allestimento": "Altitude BEV",
+   "allestimento": "Altitude",
    "motore": "elettrico 156 CV",
    "alimentazione": "elettrica",
    "segmento": "SUV compatto",
    "potenza_kw": 115,
    "consumo_kwh100": 15.6,
    "veicoli_eea": 2428,
-   "prezzo_listino_eur": 40400,
+   "prezzo_listino_eur": 40850,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/jeep-avenger-quanto-costa-con-lofferta-speciale-di-novembre/",
+   "fonte_prezzo": "https://www.jeep-official.it/modello/nuova-avenger/elettrica",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -2175,9 +2175,9 @@
     "5": 0.4,
     "10": 0.17
    },
-   "data_prezzo": "2026-11-03",
+   "data_prezzo": "2027-01-01",
    "note_dati": "kWh/100 km: WLTP dichiarato",
-   "nota_listino": "listino: elettrico; listino 2026; cv non indicati"
+   "nota_listino": "pagina prezzi Jeep Italia consultata il 02/01/2027, Altitude elettrica 156 CV 54 kWh, IVA e messa su strada incluse, IPT e PFU esclusi"
   },
   {
    "id": "jeep-avenger-benzina-x-74kw",
@@ -2189,10 +2189,10 @@
    "segmento": "SUV compatto",
    "potenza_kw": 74,
    "consumo_l100": 6.6,
-   "prezzo_listino_eur": 27700,
+   "prezzo_listino_eur": 28050,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/jeep-avenger-quanto-costa-con-lofferta-speciale-di-novembre/",
+   "fonte_prezzo": "https://www.jeep-official.it/modello/nuova-avenger/e-hybrid-benzina",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -2206,9 +2206,9 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-11-03",
+   "data_prezzo": "2027-01-01",
    "note_dati": "consumo copiato da Peugeot 2008 con motore di pari potenza (74 kW)",
-   "nota_listino": "listino: 1.2 Turbo 100 CV; listino 2026; cambio non indicato in pagina; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "pagina prezzi Jeep Italia consultata il 02/01/2027, Altitude 1.2 Turbo 100 CV manuale, IVA e messa su strada incluse (data del listino non indicata)"
   },
   {
    "id": "jeep-avenger-ibrida-x-81kw",
@@ -2220,10 +2220,10 @@
    "segmento": "SUV compatto",
    "potenza_kw": 81,
    "consumo_l100": 6.35,
-   "prezzo_listino_eur": 29700,
+   "prezzo_listino_eur": 30050,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/jeep-avenger-quanto-costa-con-lofferta-speciale-di-novembre/",
+   "fonte_prezzo": "https://www.jeep-official.it/modello/nuova-avenger/e-hybrid-benzina",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -2237,9 +2237,9 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-11-03",
+   "data_prezzo": "2027-01-01",
    "note_dati": "consumo copiato da Peugeot 2008 con motore simile (100 kW)",
-   "nota_listino": "listino: 1.2 Turbo e-Hybrid 110 CV; listino 2026; classificazione carburante da verificare; cambio non indicato; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "pagina prezzi Jeep Italia consultata il 02/01/2027, Altitude e-Hybrid 110 CV automatico, IVA e messa su strada incluse (data del listino non indicata)"
   },
   {
    "id": "toyota-yaris-cross-ibrida-1490-68kw",
@@ -2254,9 +2254,9 @@
    "consumo_l100": 4.42,
    "veicoli_eea": 1445,
    "prezzo_listino_eur": 31350,
-   "affidabilita_prezzo": "verificato",
-   "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/toyota-yaris-cross-quanto-costa-con-offerta-di-lancio-ottobre/",
+   "affidabilita_prezzo": "stima",
+   "stato_listino": "fuori listino",
+   "fonte_prezzo": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/italy/gamma/pdf/listino-e-specifiche/Yaris-Cross-Listino-Specifiche.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2271,7 +2271,7 @@
     "10": 0.26
    },
    "data_prezzo": "2026-11-04",
-   "nota_listino": "listino: 1.5 Hybrid 116 CV; fino a esaurimento scorte; FWD dedotta"
+   "nota_listino": "assente dal listino ufficiale Toyota Italia Yaris Cross N.3/26 del 17/08/2026 (solo 1.5 Hybrid 130 da 96 kW), ultimo prezzo noto da sicurauto.it"
   },
   {
    "id": "toyota-yaris-cross-ibrida-x-82kw",
@@ -2284,9 +2284,9 @@
    "potenza_kw": 82,
    "consumo_l100": 4.42,
    "prezzo_listino_eur": 34250,
-   "affidabilita_prezzo": "verificato",
-   "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/toyota-yaris-cross-quanto-costa-con-offerta-di-lancio-ottobre/",
+   "affidabilita_prezzo": "stima",
+   "stato_listino": "fuori listino",
+   "fonte_prezzo": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/italy/gamma/pdf/listino-e-specifiche/Yaris-Cross-Listino-Specifiche.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2302,22 +2302,22 @@
    },
    "data_prezzo": "2026-11-04",
    "note_dati": "potenza non indicata nel listino: 82 kW stimati da un'altra versione; consumo copiato dal motore EEA più simile dello stesso modello (68 kW)",
-   "nota_listino": "listino: 1.5 Hybrid; fino a esaurimento scorte; FWD dedotta; cv non indicati; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "Lounge assente dal listino ufficiale Toyota Italia Yaris Cross N.3/26 del 17/08/2026, ultimo prezzo noto da sicurauto.it"
   },
   {
    "id": "toyota-yaris-cross-ibrida-x-96kw",
    "marca": "Toyota",
    "modello": "Yaris Cross",
-   "allestimento": "Trend 131 CV (E-CVT)",
-   "motore": "1.5 Hybrid 131 CV",
+   "allestimento": "Icon 1.5 Hybrid 130 CV FWD (E-CVT)",
+   "motore": "1.5 Hybrid 130 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV compatto",
    "potenza_kw": 96,
    "consumo_l100": 4.42,
-   "prezzo_listino_eur": 31850,
+   "prezzo_listino_eur": 32500,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/toyota-yaris-cross-quanto-costa-con-offerta-di-lancio-ottobre/",
+   "fonte_prezzo": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/italy/gamma/pdf/listino-e-specifiche/Yaris-Cross-Listino-Specifiche.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2331,9 +2331,9 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-11-04",
+   "data_prezzo": "2026-08-17",
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (68 kW)",
-   "nota_listino": "listino: 1.5 Hybrid 131 CV; fino a esaurimento scorte; FWD dedotta; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Toyota Italia Yaris Cross N.3/26 del 17/08/2026, chiavi in mano (IPT esclusa), allestimento Trend non più a listino, usato Icon (Yaris Cross 29.600), WLTP 4,4 l/100 km"
   },
   {
    "id": "dacia-duster-diesel-1461-85kw",
@@ -2412,7 +2412,7 @@
    "prezzo_listino_eur": 28200,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/dacia-duster-quanto-costa-con-offerta-ottobre-2026/",
+   "fonte_prezzo": "https://cdn.group.renault.com/dac/it/listini/duster-my-25.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2426,8 +2426,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-20",
-   "nota_listino": "listino: Hybrid 155 156 CV; 1.8 full hybrid; cambio non dichiarato in pagina"
+   "data_prezzo": "2026-12-21",
+   "nota_listino": "listino ufficiale Dacia Italia Duster del 21/12/2026, Journey Hybrid 155 4x2 chiavi in mano (IVA esclusa 22.502,82 x 1,22 + messa su strada 746,56), invariato"
   },
   {
    "id": "dacia-duster-ibrida-1199-12kw",
@@ -2444,7 +2444,7 @@
    "prezzo_listino_eur": 24700,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/dacia-duster-quanto-costa-con-offerta-ottobre-2026/",
+   "fonte_prezzo": "https://cdn.group.renault.com/dac/it/listini/duster-my-25.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2458,8 +2458,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-20",
-   "nota_listino": "listino: Tce 140 MHEV 140 CV; cambio non dichiarato"
+   "data_prezzo": "2026-12-21",
+   "nota_listino": "listino ufficiale Dacia Italia Duster del 21/12/2026, Journey mild hybrid 140 4x2 chiavi in mano (IVA esclusa 19.633,97), invariato"
   },
   {
    "id": "dacia-duster-benzina-999-67kw",
@@ -2536,7 +2536,7 @@
    "prezzo_listino_eur": 23400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/dacia-duster-quanto-costa-con-offerta-ottobre-2026/",
+   "fonte_prezzo": "https://cdn.group.renault.com/dac/it/listini/duster-my-25.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2550,9 +2550,9 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-20",
+   "data_prezzo": "2026-12-21",
    "note_dati": "consumo GPL = benzina della versione da 110 kW x 1.25",
-   "nota_listino": "listino: Eco-G 120 122 CV; 1.0 turbo benzina/GPL; cambio non dichiarato; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Dacia Italia Duster del 21/12/2026, Journey Eco-G 120 4x2 manuale chiavi in mano (IVA esclusa 18.568,39), invariato"
   },
   {
    "id": "renault-captur-ibrida-1598-69kw",
@@ -2724,10 +2724,10 @@
    "cilindrata_cc": 1332,
    "consumo_l100": 7.45,
    "veicoli_eea": 434,
-   "prezzo_listino_eur": 28700,
+   "prezzo_listino_eur": 28900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/renault-captur-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "fonte_prezzo": "https://cdn.group.renault.com/ren/it/listini/captur-hjb-ph2.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2741,8 +2741,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-26",
-   "nota_listino": "listino: Full Hybrid E-Tech 160 CV 160 CV; denominazione come in pagina ('160 CV' distinta da 'series 160'); cambio non indicato"
+   "data_prezzo": "2026-11-03",
+   "nota_listino": "listino ufficiale Renault Italia Captur del 03/11/2026, Evolution Full Hybrid E-Tech 160 chiavi in mano (IVA esclusa 22.973,28 x 1,22 + 872,60), WLTP 4,4-4,5 l/100 km"
   },
   {
    "id": "renault-captur-plugin-1598-74kw",
@@ -2788,10 +2788,10 @@
    "segmento": "SUV compatto",
    "potenza_kw": 85,
    "consumo_l100": 7.28,
-   "prezzo_listino_eur": 24550,
+   "prezzo_listino_eur": 24750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/renault-captur-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "fonte_prezzo": "https://cdn.group.renault.com/ren/it/listini/captur-hjb-ph2.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2805,8 +2805,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-26",
-   "nota_listino": "listino: TCe 115 115 CV; cambio non indicato; riga aggiunta dal listino; consumo copiato dal motore EEA più simile"
+   "data_prezzo": "2026-11-03",
+   "nota_listino": "listino ufficiale Renault Italia Captur del 03/11/2026, Evolution TCe 115 chiavi in mano (IVA esclusa 19.571,64), WLTP 5,7-5,8 l/100 km"
   },
   {
    "id": "renault-captur-gpl-x-88kw",
@@ -2818,10 +2818,10 @@
    "segmento": "SUV compatto",
    "potenza_kw": 88,
    "consumo_l100": 8.75,
-   "prezzo_listino_eur": 24550,
+   "prezzo_listino_eur": 24750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/renault-captur-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "fonte_prezzo": "https://cdn.group.renault.com/ren/it/listini/captur-hjb-ph2.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2835,9 +2835,9 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-26",
+   "data_prezzo": "2026-11-03",
    "note_dati": "consumo GPL = benzina della versione da 103 kW x 1.25",
-   "nota_listino": "listino: Eco-G 120 120 CV; cambio non indicato; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Renault Italia Captur del 03/11/2026, Evolution ECO-G 120 chiavi in mano (IVA esclusa 19.571,64), WLTP 7,2 l/100 km"
   },
   {
    "id": "renault-captur-gpl-x-74kw",
@@ -2850,9 +2850,9 @@
    "potenza_kw": 74,
    "consumo_l100": 6.76,
    "prezzo_listino_eur": 24200,
-   "affidabilita_prezzo": "verificato",
-   "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/renault-captur-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "affidabilita_prezzo": "stima",
+   "stato_listino": "fuori listino",
+   "fonte_prezzo": "https://cdn.group.renault.com/ren/it/listini/captur-hjb-ph2.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -2868,7 +2868,7 @@
    },
    "data_prezzo": "2026-10-26",
    "note_dati": "consumo GPL = benzina della versione da 69 kW x 1.25",
-   "nota_listino": "listino: Eco-G 100 100 CV; fuori produzione (fino a esaurimento scorte); cambio non indicato; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "Eco-G 100 assente dal listino ufficiale Renault Italia del 03/11/2026 (solo ECO-G 120), ultimo prezzo noto da sicurauto.it (ottobre 2026)"
   },
   {
    "id": "volkswagen-t-roc-benzina-999-81kw",
@@ -3060,16 +3060,16 @@
    "id": "volkswagen-t-roc-ibrida-x-105kw",
    "marca": "Volkswagen",
    "modello": "T-Roc",
-   "allestimento": "Life (DSG)",
-   "motore": "1.5 eTSI ACT",
+   "allestimento": "Life 1.5 eTSI 115 CV (DSG)",
+   "motore": "1.5 eTSI mild hybrid 115 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV compatto",
-   "potenza_kw": 105,
+   "potenza_kw": 85,
    "consumo_l100": 7.17,
-   "prezzo_listino_eur": 34300,
+   "prezzo_listino_eur": 34400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/volkswagen-t-roc-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuovo-T-Roc.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3083,24 +3083,24 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-27",
+   "data_prezzo": "2027-01-01",
    "note_dati": "potenza non indicata nel listino: 105 kW stimati da un'altra versione; consumo copiato dal motore EEA più simile dello stesso modello (110 kW)",
-   "nota_listino": "listino: 1.5 eTSI ACT; carburante dedotto da 'eTSI'; cv non indicati nella riga; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), nuovo T-Roc 1.5 eTSI ACT mild hybrid 85 kW (115 CV), 1498 cc: potenza corretta da 105 kW"
   },
   {
    "id": "volkswagen-t-roc-ibrida-x-100kw",
    "marca": "Volkswagen",
    "modello": "T-Roc",
-   "allestimento": "Style",
+   "allestimento": "Style 1.5 TSI Hybrid 136 CV",
    "motore": "1.5 TSI Hybrid 136 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV compatto",
    "potenza_kw": 100,
    "consumo_l100": 7.17,
-   "prezzo_listino_eur": 39650,
+   "prezzo_listino_eur": 39750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/volkswagen-t-roc-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuovo-T-Roc.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3114,24 +3114,24 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-27",
+   "data_prezzo": "2027-01-01",
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (110 kW)",
-   "nota_listino": "listino: 1.5 TSI Hybrid 136 CV; carburante dedotto da 'TSI Hybrid'; cambio non indicato; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), nuovo T-Roc 1.5 TSI Hybrid full hybrid 100 kW (136 CV)"
   },
   {
    "id": "volkswagen-t-roc-ibrida-x-110kw",
    "marca": "Volkswagen",
    "modello": "T-Roc",
-   "allestimento": "Style (DSG)",
+   "allestimento": "Style 1.5 eTSI 150 CV (DSG)",
    "motore": "1.5 eTSI ACT 150 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV compatto",
    "potenza_kw": 110,
    "consumo_l100": 7.17,
-   "prezzo_listino_eur": 40650,
+   "prezzo_listino_eur": 40750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/volkswagen-t-roc-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuovo-T-Roc.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3145,24 +3145,24 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-27",
+   "data_prezzo": "2027-01-01",
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (110 kW)",
-   "nota_listino": "listino: 1.5 eTSI ACT 150 CV; carburante dedotto da 'eTSI'; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), nuovo T-Roc 1.5 eTSI ACT mild hybrid 110 kW (150 CV)"
   },
   {
    "id": "volkswagen-t-roc-ibrida-x-105kw-2",
    "marca": "Volkswagen",
    "modello": "T-Roc",
-   "allestimento": "Style",
-   "motore": "1.5 TSI Hybrid",
+   "allestimento": "Style 1.5 TSI Hybrid 170 CV",
+   "motore": "1.5 TSI Hybrid full hybrid 170 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV compatto",
-   "potenza_kw": 105,
+   "potenza_kw": 125,
    "consumo_l100": 7.17,
-   "prezzo_listino_eur": 42650,
+   "prezzo_listino_eur": 42750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/volkswagen-t-roc-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuovo-T-Roc.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3176,9 +3176,9 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-27",
+   "data_prezzo": "2027-01-01",
    "note_dati": "potenza non indicata nel listino: 105 kW stimati da un'altra versione; consumo copiato dal motore EEA più simile dello stesso modello (110 kW)",
-   "nota_listino": "listino: 1.5 TSI Hybrid; riga senza cv né cambio nella pagina (presumibile versione più potente); carburante dedotto; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), nuovo T-Roc 1.5 TSI Hybrid full hybrid 125 kW (170 CV): potenza corretta da 105 kW"
   },
   {
    "id": "volkswagen-t-cross-benzina-999-81kw",
@@ -3215,7 +3215,7 @@
    "id": "volkswagen-t-cross-benzina-999-70kw",
    "marca": "Volkswagen",
    "modello": "T-Cross",
-   "allestimento": "Life (manuale)",
+   "allestimento": "Edition Plus",
    "motore": "1.0 TSI 95 CV",
    "alimentazione": "benzina",
    "segmento": "SUV compatto",
@@ -3223,7 +3223,7 @@
    "cilindrata_cc": 999,
    "consumo_l100": 6.39,
    "veicoli_eea": 11543,
-   "prezzo_listino_eur": 27500,
+   "prezzo_listino_eur": 27800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-T-Cross.pdf",
@@ -3240,8 +3240,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-15",
-   "nota_listino": "listino: 1.0 TSI 95 CV; listino MY2027"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), Life sostituito da Edition Plus (Trend 25.650)"
   },
   {
    "id": "volkswagen-t-cross-benzina-1498-110kw",
@@ -3278,7 +3278,7 @@
    "id": "volkswagen-t-cross-benzina-999-85kw",
    "marca": "Volkswagen",
    "modello": "T-Cross",
-   "allestimento": "Life (DSG)",
+   "allestimento": "Edition Plus (DSG)",
    "motore": "1.0 TSI 115 CV",
    "alimentazione": "benzina",
    "segmento": "SUV compatto",
@@ -3286,7 +3286,7 @@
    "cilindrata_cc": 999,
    "consumo_l100": 6.67,
    "veicoli_eea": 329,
-   "prezzo_listino_eur": 30450,
+   "prezzo_listino_eur": 30750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-T-Cross.pdf",
@@ -3303,14 +3303,14 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-15",
-   "nota_listino": "listino: 1.0 TSI 115 CV; listino MY2027"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), Life sostituito da Edition Plus DSG"
   },
   {
    "id": "ford-puma-ibrida-999-92kw",
    "marca": "Ford",
    "modello": "Puma",
-   "allestimento": "BlueCruise Edition (automatico (PowerShift))",
+   "allestimento": "BlueCruise Edition (Powershift 7 rapporti)",
    "motore": "1.0 EcoBoost Hybrid 125 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV compatto",
@@ -3318,10 +3318,10 @@
    "cilindrata_cc": 999,
    "consumo_l100": 6.41,
    "veicoli_eea": 75509,
-   "prezzo_listino_eur": 30100,
+   "prezzo_listino_eur": 36350,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.cheautocompro.it/motori-news/acquisto-auto/ford-puma-prezzo-e-versioni-disponibili",
+   "fonte_prezzo": "https://www.ford.it/content/dam/guxeu/it/documents/pricelists/cars/PL-26_Puma_MY2027.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3335,8 +3335,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-03-09",
-   "nota_listino": "listino: 1.0 EcoBoost Hybrid 125 CV; prezzo non marcato come promo nella pagina"
+   "data_prezzo": "2026-09-03",
+   "nota_listino": "listino ufficiale Ford Italia Puma MY2027 in vigore dal 03/09/2026, chiavi in mano (IPT esclusa), WLTP 5,7-6,3 l/100 km, il prezzo precedente (cheautocompro.it) era un prezzo promozionale"
   },
   {
    "id": "ford-puma-diesel-1499-88kw",
@@ -3383,7 +3383,7 @@
    "prezzo_listino_eur": 33250,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://autosupermarket.it/auto/ford/puma",
+   "fonte_prezzo": "https://www.ford.it/content/dam/guxeu/it/documents/pricelists/cars/PL-Listino03_26BX726_Puma_Gen-E_MY2027_2C.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -3397,8 +3397,8 @@
     "5": 0.4,
     "10": 0.17
    },
-   "nota_listino": "Puma Gen-E 2026 con batteria da 46,8 kWh, prezzo base 33.250 (anche su it.motor1.com), Premium 35.200",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Ford Italia Puma Gen-E MY2027 in vigore dal 03/07/2026, chiavi in mano, 123,5 kW (168 CV), 419 km",
+   "data_prezzo": "2026-07-03"
   },
   {
    "id": "ford-puma-ibrida-999-114kw",
@@ -3415,7 +3415,7 @@
    "prezzo_listino_eur": 32000,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.drivek.it/ford/puma/versioni",
+   "fonte_prezzo": "https://www.ford.it/content/dam/guxeu/it/documents/pricelists/cars/PL-26_Puma_MY2027.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3429,8 +3429,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-11-18",
-   "nota_listino": "listino 2026 consultato il 18/11/2026 (uguale su patentati.it)"
+   "data_prezzo": "2026-09-03",
+   "nota_listino": "listino ufficiale Ford Italia Puma MY2027 in vigore dal 03/09/2026, chiavi in mano (IPT esclusa), WLTP 5,6-6,3 l/100 km"
   },
   {
    "id": "ford-puma-benzina-999-70kw",
@@ -3529,7 +3529,7 @@
    "id": "ford-puma-ibrida-999-118kw",
    "marca": "Ford",
    "modello": "Puma",
-   "allestimento": "ST (automatico (Powershift))",
+   "allestimento": "ST (Powershift 7 rapporti)",
    "motore": "1.0 EcoBoost Hybrid 160 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV compatto",
@@ -3537,10 +3537,10 @@
    "cilindrata_cc": 999,
    "consumo_l100": 7.75,
    "veicoli_eea": 152,
-   "prezzo_listino_eur": 32100,
+   "prezzo_listino_eur": 38350,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.cheautocompro.it/motori-news/acquisto-auto/ford-puma-prezzo-e-versioni-disponibili",
+   "fonte_prezzo": "https://www.ford.it/content/dam/guxeu/it/documents/pricelists/cars/PL-26_Puma_MY2027.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3554,25 +3554,25 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-03-09",
-   "nota_listino": "listino: 1.0 EcoBoost Hybrid 160 CV; prezzo non marcato come promo nella pagina; fonte più recente per ST"
+   "data_prezzo": "2026-09-03",
+   "nota_listino": "listino ufficiale Ford Italia Puma MY2027 in vigore dal 03/09/2026, ST 160 CV chiavi in mano (IPT esclusa), WLTP 5,9-6,5 l/100 km, il prezzo precedente (cheautocompro.it) era un prezzo promozionale"
   },
   {
    "id": "mg-zs-benzina-1498-78kw",
    "marca": "MG",
    "modello": "ZS",
    "allestimento": "Standard",
-   "motore": "1.5 115 CV",
+   "motore": "1.5 benzina 115 CV",
    "alimentazione": "benzina",
    "segmento": "SUV compatto",
-   "potenza_kw": 78,
+   "potenza_kw": 85,
    "cilindrata_cc": 1498,
    "consumo_l100": 7.3,
    "veicoli_eea": 4064,
    "prezzo_listino_eur": 20490,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/mg-zs-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "fonte_prezzo": "https://www.mgmotor.it/note-legali-promo-mg",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3586,8 +3586,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-21",
-   "nota_listino": "listino: 1.5 115 CV; promo ottobre 16490 fino al 31/10/2026; cambio non indicato"
+   "data_prezzo": "2027-01-02",
+   "nota_listino": "prezzo di listino ufficiale MG Italia dalle note legali delle promozioni (consultate il 02/01/2027), non indicato se chiavi in mano, mgmotor.it indica 1.5 benzina 85 kW (115 CV)"
   },
   {
    "id": "mg-zs-benzina-999-82kw",
@@ -3636,7 +3636,7 @@
    "prezzo_listino_eur": 25490,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.sicurauto.it/news/novita-del-mercato/mg-zs-quanto-costa-con-lofferta-di-ottobre-2026/",
+   "fonte_prezzo": "https://www.mgmotor.it/note-legali-promo-mg",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3650,8 +3650,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-21",
-   "nota_listino": "listino: 1.5 Hybrid+ 197 CV; promo ottobre 20490 fino al 31/10/2026; cambio non indicato"
+   "data_prezzo": "2027-01-02",
+   "nota_listino": "prezzo di listino ufficiale MG Italia dalle note legali delle promozioni (consultate il 02/01/2027), non indicato se chiavi in mano"
   },
   {
    "id": "peugeot-2008-diesel-1499-96kw",
@@ -3750,7 +3750,7 @@
    "id": "peugeot-2008-benzina-1199-74kw",
    "marca": "Peugeot",
    "modello": "2008",
-   "allestimento": "Edition",
+   "allestimento": "Style",
    "motore": "1.2 Turbo 101 CV",
    "alimentazione": "benzina",
    "segmento": "SUV compatto",
@@ -3761,7 +3761,7 @@
    "prezzo_listino_eur": 28600,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/listino_auto/peugeot-2008",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/2008.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3775,24 +3775,24 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-09-03",
-   "nota_listino": "listino: 1.2 Turbo 101 CV; cambio non indicato"
+   "data_prezzo": "2026-12-01",
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, Edition non più a listino, Style allo stesso prezzo"
   },
   {
    "id": "peugeot-2008-elettrica-x-115kw",
    "marca": "Peugeot",
    "modello": "2008",
-   "allestimento": "Allure / GT",
+   "allestimento": "Allure Plus",
    "motore": "elettrico 156 CV",
    "alimentazione": "elettrica",
    "segmento": "SUV compatto",
    "potenza_kw": 115,
    "consumo_kwh100": 15.4,
    "veicoli_eea": 433,
-   "prezzo_listino_eur": 36000,
-   "affidabilita_prezzo": "stima",
-   "stato_listino": "fuori listino",
-   "fonte_prezzo": "stima listino Italia Ottobre 2026 / generico",
+   "prezzo_listino_eur": 41450,
+   "affidabilita_prezzo": "verificato",
+   "stato_listino": "a listino",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/2008.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -3807,7 +3807,8 @@
     "10": 0.17
    },
    "note_dati": "kWh/100 km: WLTP dichiarato",
-   "nota_listino": "motore non presente nel listino 2026 consultato"
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, e-2008 156 CV di nuovo a listino (batteria 54 kWh, WLTP 15,3-15,6 kWh/100 km)",
+   "data_prezzo": "2026-12-01"
   },
   {
    "id": "peugeot-2008-elettrica-x-100kw",
@@ -3844,7 +3845,7 @@
    "id": "peugeot-2008-ibrida-1199-100kw",
    "marca": "Peugeot",
    "modello": "2008",
-   "allestimento": "Allure (automatico e-DCS6)",
+   "allestimento": "Allure Plus (automatico e-DCS6)",
    "motore": "1.2 Hybrid 145 e-DCS6 145 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV compatto",
@@ -3852,10 +3853,10 @@
    "cilindrata_cc": 1199,
    "consumo_l100": 6.35,
    "veicoli_eea": 51,
-   "prezzo_listino_eur": 34220,
+   "prezzo_listino_eur": 34720,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/listino_auto/peugeot-2008",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/2008.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3869,14 +3870,14 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-09-03",
-   "nota_listino": "listino: 1.2 Hybrid 145 e-DCS6 145 CV; MHEV"
+   "data_prezzo": "2026-12-01",
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, Hybrid 145 e-DCS6, dal 01/12/2026 Allure diventa Allure Plus"
   },
   {
    "id": "peugeot-2008-ibrida-x-81kw",
    "marca": "Peugeot",
    "modello": "2008",
-   "allestimento": "Edition (automatico e-DCS6)",
+   "allestimento": "Style (automatico e-DCS6)",
    "motore": "1.2 Hybrid 110 e-DCS6 110 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV compatto",
@@ -3885,7 +3886,7 @@
    "prezzo_listino_eur": 31420,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/listino_auto/peugeot-2008",
+   "fonte_prezzo": "https://www.peugeot.it/content/dam/peugeot/italy/b2c/our-range/info-and-price-pdf/2008.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -3899,9 +3900,9 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-09-03",
+   "data_prezzo": "2026-12-01",
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (100 kW)",
-   "nota_listino": "listino: 1.2 Hybrid 110 e-DCS6 110 CV; MHEV; riga aggiunta dal listino; consumo non nel dataset"
+   "nota_listino": "listino ufficiale Peugeot Italia valido dal 01/12/2026, chiavi in mano con messa su strada, Hybrid 110 e-DCS6, Edition sostituito da Style allo stesso prezzo"
   },
   {
    "id": "fiat-600-elettrica-x-115kw",
@@ -4284,16 +4285,16 @@
    "id": "omoda-omoda-5-benzina-x-108kw",
    "marca": "Omoda",
    "modello": "Omoda 5",
-   "allestimento": "Comfort 1.6 TGDI 147 CV (7DCT)",
+   "allestimento": "Pure 1.6 TGDi 147 CV (7DCT)",
    "motore": "1.6 TGDi 147 CV",
    "alimentazione": "benzina",
    "segmento": "SUV compatto",
    "potenza_kw": 108,
    "consumo_l100": 7.27,
-   "prezzo_listino_eur": 27900,
+   "prezzo_listino_eur": 26900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.quotidianomotori.com/automobili/omoda-5-shs-h-full-hybrid-italia-2025/",
+   "fonte_prezzo": "https://www.omodajaecooitalia.com/wp-content/uploads/Listino-Omoda-5-ICE-Anniversary-Marzo-2026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -4307,9 +4308,9 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-11-18",
+   "data_prezzo": "2026-03-01",
    "note_dati": "consumo: media dei motori simili del segmento (nessun dato EEA per il modello)",
-   "nota_listino": "listino Omoda 5 con la versione Comfort a 27.900, nel 2026 Pure 26.900 e Premium 29.900 ancora invariati (auto.it)"
+   "nota_listino": "listino ufficiale Omoda 5 ICE Anniversary in vigore dal 01/03/2026, chiavi in mano (messa su strada 600 euro inclusa, contributo ambientale escluso), allestimento Comfort non più a listino, sostituito da Pure"
   },
   {
    "id": "omoda-omoda-5-ibrida-x-165kw",
@@ -4357,7 +4358,7 @@
    "prezzo_listino_eur": 22800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.autosupermarket.it/auto/kia/stonic",
+   "fonte_prezzo": "https://www.kia.com/content/dam/kwcms/kme/it/it/assets/contents/utility/price-list/2026/05/listino-kia-nuova-stonic-30_04_2026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -4371,9 +4372,9 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2025-11-05",
+   "data_prezzo": "2026-04-30",
    "note_dati": "potenza dalla scheda tecnica (74 kW, 998 cc); consumo reale EEA dell'1.2 aspirato da 62 kW, perché il 1.0 T-GDi non è abbinato nei dati EEA",
-   "nota_listino": "listino ufficiale Kia Stonic 2026 del 05/11/2025, ancora in vigore al 18/11/2026"
+   "nota_listino": "listino ufficiale Kia Italia Stonic del 30/04/2026 (il più recente pubblicato), chiavi in mano (IVA e messa su strada 950 euro incluse)"
   },
   {
    "id": "kia-stonic-ibrida-x-85kw",
@@ -4388,7 +4389,7 @@
    "prezzo_listino_eur": 27750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.autosupermarket.it/auto/kia/stonic",
+   "fonte_prezzo": "https://www.kia.com/content/dam/kwcms/kme/it/it/assets/contents/utility/price-list/2026/05/listino-kia-nuova-stonic-30_04_2026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -4402,15 +4403,15 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2025-11-05",
+   "data_prezzo": "2026-04-30",
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (62 kW)",
-   "nota_listino": "listino ufficiale Kia Stonic 2026 del 05/11/2025, ancora in vigore al 18/11/2026"
+   "nota_listino": "listino ufficiale Kia Italia Stonic del 30/04/2026 (il più recente pubblicato), chiavi in mano, Style 27.750 e GT-line 30.750"
   },
   {
    "id": "volkswagen-golf-diesel-1968-85kw",
    "marca": "Volkswagen",
    "modello": "Golf",
-   "allestimento": "Life",
+   "allestimento": "Edition Plus",
    "motore": "2.0 TDI SCR 115 CV",
    "alimentazione": "diesel",
    "segmento": "compatta",
@@ -4418,7 +4419,7 @@
    "cilindrata_cc": 1968,
    "consumo_l100": 5.19,
    "veicoli_eea": 6283,
-   "prezzo_listino_eur": 35000,
+   "prezzo_listino_eur": 35400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Golf.pdf",
@@ -4435,22 +4436,22 @@
     "5": 0.48,
     "10": 0.23
    },
-   "data_prezzo": "2026-10-23",
-   "nota_listino": "listino: 2.0 TDI SCR 115 CV; cambio non indicato"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), allestimento Life eliminato, sostituito da Edition Plus"
   },
   {
    "id": "volkswagen-golf-ibrida-999-81kw",
    "marca": "Volkswagen",
    "modello": "Golf",
-   "allestimento": "R-Line",
-   "motore": "1.5 TSI Hybrid 170 CV",
+   "allestimento": "R-Line Plus 1.5 TSI Hybrid 170 CV",
+   "motore": "1.5 TSI Hybrid full hybrid 170 CV",
    "alimentazione": "ibrida",
    "segmento": "compatta",
-   "potenza_kw": 81,
+   "potenza_kw": 125,
    "cilindrata_cc": 999,
    "consumo_l100": 6.02,
    "veicoli_eea": 2338,
-   "prezzo_listino_eur": 40000,
+   "prezzo_listino_eur": 40400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Golf.pdf",
@@ -4467,14 +4468,14 @@
     "5": 0.51,
     "10": 0.25
    },
-   "data_prezzo": "2026-10-23",
-   "nota_listino": "listino: 1.5 TSI Hybrid 170 CV; cambio non indicato"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), R-Line sostituito da R-Line Plus, 1.5 TSI Hybrid full hybrid 125 kW (170 CV), 1498 cc: potenza corretta da 81 kW"
   },
   {
    "id": "volkswagen-golf-diesel-1968-110kw",
    "marca": "Volkswagen",
    "modello": "Golf",
-   "allestimento": "Style (DSG)",
+   "allestimento": "R-Line Plus (DSG)",
    "motore": "2.0 TDI SCR 150 CV",
    "alimentazione": "diesel",
    "segmento": "compatta",
@@ -4482,7 +4483,7 @@
    "cilindrata_cc": 1968,
    "consumo_l100": 5.56,
    "veicoli_eea": 1855,
-   "prezzo_listino_eur": 41900,
+   "prezzo_listino_eur": 42350,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Golf.pdf",
@@ -4499,8 +4500,8 @@
     "5": 0.48,
     "10": 0.23
    },
-   "data_prezzo": "2026-10-23",
-   "nota_listino": "listino: 2.0 TDI SCR 150 CV"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), Style non più a listino, usato R-Line Plus (Edition Plus DSG 39.450)"
   },
   {
    "id": "volkswagen-golf-benzina-1498-96kw",
@@ -4537,15 +4538,15 @@
    "id": "volkswagen-golf-ibrida-1498-96kw",
    "marca": "Volkswagen",
    "modello": "Golf",
-   "allestimento": "Life",
-   "motore": "1.5 TSI Hybrid 136 CV",
+   "allestimento": "Edition Plus 1.5 TSI Hybrid 136 CV",
+   "motore": "1.5 TSI Hybrid full hybrid 136 CV",
    "alimentazione": "ibrida",
    "segmento": "compatta",
-   "potenza_kw": 96,
+   "potenza_kw": 100,
    "cilindrata_cc": 1498,
    "consumo_l100": 6.2,
    "veicoli_eea": 1372,
-   "prezzo_listino_eur": 35300,
+   "prezzo_listino_eur": 35700,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Golf.pdf",
@@ -4562,8 +4563,8 @@
     "5": 0.51,
     "10": 0.25
    },
-   "data_prezzo": "2026-10-23",
-   "nota_listino": "listino: 1.5 TSI Hybrid 136 CV; cambio non indicato"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), Life sostituito da Edition Plus, 1.5 TSI Hybrid full hybrid 100 kW (136 CV): potenza corretta da 96 kW"
   },
   {
    "id": "volkswagen-golf-benzina-999-81kw",
@@ -4610,7 +4611,7 @@
    "consumo_l100_reale_misto": 4.35,
    "consumo_kwh100": 14.8,
    "veicoli_eea": 735,
-   "prezzo_listino_eur": 43850,
+   "prezzo_listino_eur": 43950,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Golf.pdf",
@@ -4627,9 +4628,9 @@
     "5": 0.44,
     "10": 0.2
    },
-   "data_prezzo": "2026-10-23",
+   "data_prezzo": "2027-01-01",
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 110 kW dello stesso modello",
-   "nota_listino": "listino: 1.5 TSI eHybrid 204 CV"
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), 1.5 TSI eHybrid 150 kW (204 CV) di sistema, 1498 cc"
   },
   {
    "id": "volkswagen-golf-benzina-1984-180kw",
@@ -4666,15 +4667,15 @@
    "id": "volkswagen-golf-ibrida-1498-110kw",
    "marca": "Volkswagen",
    "modello": "Golf",
-   "allestimento": "R-Line (DSG)",
-   "motore": "1.5 eTSI ACT 160 CV",
+   "allestimento": "R-Line Plus 1.5 eTSI 160 CV (DSG)",
+   "motore": "1.5 eTSI mild hybrid 160 CV",
    "alimentazione": "ibrida",
    "segmento": "compatta",
-   "potenza_kw": 110,
+   "potenza_kw": 118,
    "cilindrata_cc": 1498,
    "consumo_l100": 6.65,
    "veicoli_eea": 629,
-   "prezzo_listino_eur": 39000,
+   "prezzo_listino_eur": 39400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Golf.pdf",
@@ -4691,8 +4692,8 @@
     "5": 0.51,
     "10": 0.25
    },
-   "data_prezzo": "2026-10-23",
-   "nota_listino": "listino: 1.5 eTSI ACT 160 CV"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), R-Line sostituito da R-Line Plus, 1.5 eTSI mild hybrid 118 kW (160 CV): potenza corretta da 110 kW"
   },
   {
    "id": "volkswagen-golf-diesel-1968-147kw",
@@ -4737,7 +4738,7 @@
    "cilindrata_cc": 1498,
    "consumo_l100": 6.65,
    "veicoli_eea": 340,
-   "prezzo_listino_eur": 33750,
+   "prezzo_listino_eur": 33850,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Golf.pdf",
@@ -4754,14 +4755,14 @@
     "5": 0.51,
     "10": 0.25
    },
-   "data_prezzo": "2026-10-23",
-   "nota_listino": "listino: 1.5 TSI ACT 150 CV; cambio non indicato"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), 1.5 TSI 150 CV manuale"
   },
   {
    "id": "volkswagen-golf-ibrida-1498-85kw",
    "marca": "Volkswagen",
    "modello": "Golf",
-   "allestimento": "Style (DSG)",
+   "allestimento": "R-Line Plus (DSG)",
    "motore": "1.5 eTSI ACT 115 CV",
    "alimentazione": "ibrida",
    "segmento": "compatta",
@@ -4769,7 +4770,7 @@
    "cilindrata_cc": 1498,
    "consumo_l100": 6.27,
    "veicoli_eea": 102,
-   "prezzo_listino_eur": 37150,
+   "prezzo_listino_eur": 37600,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Golf.pdf",
@@ -4786,8 +4787,8 @@
     "5": 0.51,
     "10": 0.25
    },
-   "data_prezzo": "2026-10-23",
-   "nota_listino": "listino: 1.5 eTSI ACT 115 CV"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), Style non più a listino, usato R-Line Plus (Edition Plus DSG 34.700), 1.5 eTSI 115 CV"
   },
   {
    "id": "volkswagen-golf-benzina-1984-235kw",
@@ -4855,7 +4856,7 @@
    "id": "volkswagen-golf-benzina-1498-85kw",
    "marca": "Volkswagen",
    "modello": "Golf",
-   "allestimento": "Life",
+   "allestimento": "Edition Plus",
    "motore": "1.5 TSI ACT 115 CV",
    "alimentazione": "benzina",
    "segmento": "compatta",
@@ -4863,7 +4864,7 @@
    "cilindrata_cc": 1498,
    "consumo_l100": 6.07,
    "veicoli_eea": 30,
-   "prezzo_listino_eur": 31650,
+   "prezzo_listino_eur": 32050,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Golf.pdf",
@@ -4880,8 +4881,8 @@
     "5": 0.51,
     "10": 0.25
    },
-   "data_prezzo": "2026-10-23",
-   "nota_listino": "listino: 1.5 TSI ACT 115 CV; listino VW MY2027 chiavi in mano IVA incl esclusa IPT. Cambio non indicato nel listino. Il PDF riporta anche validità 11.09.2026"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), Life sostituito da Edition Plus, 1.5 TSI 115 CV manuale"
   },
   {
    "id": "audi-a3-diesel-1968-85kw",
@@ -5919,7 +5920,7 @@
    "cilindrata_cc": 1968,
    "consumo_l100": 6.55,
    "veicoli_eea": 15655,
-   "prezzo_listino_eur": 48000,
+   "prezzo_listino_eur": 48150,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Tiguan.pdf",
@@ -5936,8 +5937,8 @@
     "5": 0.49,
     "10": 0.23
    },
-   "data_prezzo": "2026-10-22",
-   "nota_listino": "listino: 2.0 TDI SCR 150 CV"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa)"
   },
   {
    "id": "volkswagen-tiguan-benzina-1498-110kw",
@@ -6068,14 +6069,14 @@
    "marca": "Volkswagen",
    "modello": "Tiguan",
    "allestimento": "Edition 20 (DSG)",
-   "motore": "1.5 eTSI ACT 160 CV",
+   "motore": "1.5 eTSI mild hybrid 160 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV medio",
-   "potenza_kw": 110,
+   "potenza_kw": 118,
    "cilindrata_cc": 1498,
    "consumo_l100": 7.31,
    "veicoli_eea": 523,
-   "prezzo_listino_eur": 45900,
+   "prezzo_listino_eur": 46050,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Tiguan.pdf",
@@ -6092,8 +6093,8 @@
     "5": 0.52,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-22",
-   "nota_listino": "listino: 1.5 eTSI ACT 160 CV"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), 1.5 eTSI mild hybrid 118 kW (160 CV): potenza corretta da 110 kW"
   },
   {
    "id": "volkswagen-tiguan-plugin-1395-110kw",
@@ -6109,7 +6110,7 @@
    "consumo_l100_reale_misto": 5.76,
    "consumo_kwh100": 17.3,
    "veicoli_eea": 310,
-   "prezzo_listino_eur": 53400,
+   "prezzo_listino_eur": 53550,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Tiguan.pdf",
@@ -6126,9 +6127,9 @@
     "5": 0.45,
     "10": 0.2
    },
-   "data_prezzo": "2026-10-22",
+   "data_prezzo": "2027-01-01",
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 110 kW dello stesso modello",
-   "nota_listino": "listino: 1.5 TSI eHybrid 204 CV"
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), 1.5 TSI eHybrid 150 kW (204 CV) di sistema, 1498 cc"
   },
   {
    "id": "volkswagen-tiguan-diesel-1968-142kw",
@@ -6165,7 +6166,7 @@
    "id": "volkswagen-tiguan-ibrida-1498-96kw",
    "marca": "Volkswagen",
    "modello": "Tiguan",
-   "allestimento": "Life (DSG)",
+   "allestimento": "Edition Plus (DSG)",
    "motore": "1.5 eTSI ACT 130 CV",
    "alimentazione": "ibrida",
    "segmento": "SUV medio",
@@ -6173,7 +6174,7 @@
    "cilindrata_cc": 1498,
    "consumo_l100": 7.09,
    "veicoli_eea": 197,
-   "prezzo_listino_eur": 41200,
+   "prezzo_listino_eur": 41750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Tiguan.pdf",
@@ -6190,8 +6191,8 @@
     "5": 0.52,
     "10": 0.26
    },
-   "data_prezzo": "2026-10-22",
-   "nota_listino": "listino: 1.5 eTSI ACT 130 CV; Listino MY2027 chiavi in mano IVA e messa su strada 833,28 incluse. Esclude IPT"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), Life sostituito da Edition Plus DSG, 1.5 eTSI 130 CV"
   },
   {
    "id": "volkswagen-tiguan-benzina-1984-140kw",
@@ -6228,7 +6229,7 @@
    "id": "volkswagen-tiguan-plugin-1498-110kw",
    "marca": "Volkswagen",
    "modello": "Tiguan",
-   "allestimento": "R-Line (DSG)",
+   "allestimento": "R-Line Plus (DSG)",
    "motore": "1.5 TSI eHybrid 272 CV",
    "alimentazione": "plugin",
    "segmento": "SUV medio",
@@ -6238,7 +6239,7 @@
    "consumo_l100_reale_misto": 3.7,
    "consumo_kwh100": 17.3,
    "veicoli_eea": 68,
-   "prezzo_listino_eur": 58400,
+   "prezzo_listino_eur": 59750,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
    "fonte_prezzo": "https://www.volkswagen.it/idhub/content/dam/onehub_pkw/importers/it/download/listini/Listino-prezzi-Volkswagen-Nuova-Tiguan.pdf",
@@ -6255,9 +6256,9 @@
     "5": 0.45,
     "10": 0.2
    },
-   "data_prezzo": "2026-10-22",
+   "data_prezzo": "2027-01-01",
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 110 kW dello stesso modello; kWh/100 km da un'altra versione dello stesso modello",
-   "nota_listino": "listino: 1.5 TSI eHybrid 272 CV; eHybrid 272 CV"
+   "nota_listino": "listino ufficiale Volkswagen Italia MY2027 valido dal 01/01/2027, chiavi in mano (IVA e messa su strada incluse, IPT esclusa), R-Line sostituito da R-Line Plus, 1.5 TSI eHybrid 200 kW (272 CV) di sistema"
   },
   {
    "id": "volkswagen-tiguan-benzina-1984-235kw",
@@ -6370,7 +6371,7 @@
    "prezzo_listino_eur": 42400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.businessonline.it/news/jeep-compass-2-nuovi-allestimenti-summit-business-come-cambiano-prezzi-se-convengono-no_n83854.html",
+   "fonte_prezzo": "https://www.jeep-official.it/modello/compass/e-hybrid",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -6384,8 +6385,8 @@
     "5": 0.52,
     "10": 0.26
    },
-   "data_prezzo": "2026-04-07",
-   "nota_listino": "listino: 1.2 Turbo e-Hybrid 48V 145 CV"
+   "data_prezzo": "2027-01-01",
+   "nota_listino": "pagina prezzi Jeep Italia consultata il 02/01/2027, Business e-Hybrid 145 CV, IVA e messa su strada incluse, IPT e PFU esclusi"
   },
   {
    "id": "jeep-compass-plugin-1332-132kw",
@@ -6404,7 +6405,7 @@
    "prezzo_listino_eur": 47400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.businessonline.it/news/jeep-compass-2-nuovi-allestimenti-summit-business-come-cambiano-prezzi-se-convengono-no_n83854.html",
+   "fonte_prezzo": "https://www.jeep-official.it/modello/compass/plug-in",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -6418,9 +6419,9 @@
     "5": 0.45,
     "10": 0.2
    },
-   "data_prezzo": "2026-04-07",
+   "data_prezzo": "2027-01-01",
    "note_dati": "consumo a batteria scarica dalla versione termico da 110 kW dello stesso modello",
-   "nota_listino": "listino: 1.6 Turbo Plug-in Hybrid 225 CV"
+   "nota_listino": "pagina prezzi Jeep Italia consultata il 02/01/2027, Business Plug-in Hybrid 225 CV, IVA e messa su strada incluse"
   },
   {
    "id": "jeep-compass-benzina-1332-110kw",
@@ -6498,7 +6499,7 @@
    "prezzo_listino_eur": 49400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.businessonline.it/news/jeep-compass-2-nuovi-allestimenti-summit-business-come-cambiano-prezzi-se-convengono-no_n83854.html",
+   "fonte_prezzo": "https://www.jeep-official.it/modello/compass/elettrica",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -6512,9 +6513,9 @@
     "5": 0.39,
     "10": 0.17
    },
-   "data_prezzo": "2026-04-07",
+   "data_prezzo": "2027-01-01",
    "note_dati": "kWh/100 km: stima: come Peugeot e-3008 (stessa piattaforma)",
-   "nota_listino": "listino: Full Electric 74 kWh 213 CV"
+   "nota_listino": "pagina prezzi Jeep Italia consultata il 02/01/2027, Business elettrica 213 CV 74 kWh (prezzo d'ingresso)"
   },
   {
    "id": "hyundai-tucson-ibrida-1598-132kw",
@@ -6725,7 +6726,7 @@
    "prezzo_listino_eur": 33900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Jaecoo/7-shs-h.html",
+   "fonte_prezzo": "https://www.omodajaecooitalia.com/wp-content/uploads/Listino-Jaecoo-7-SHS-Marzo-2026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -6739,9 +6740,9 @@
     "5": 0.52,
     "10": 0.26
    },
-   "data_prezzo": "2026-03-05",
+   "data_prezzo": "2026-03-01",
    "note_dati": "consumo: media dei motori simili del segmento (nessun dato EEA per il modello)",
-   "nota_listino": "listino: 1.5 TGDi full hybrid 224 CV; Data dall'articolo motor1.com/news/789055 (5 marzo senza anno). Confermato su automoto.it e auto.it (2026-02-01). Auto.it riporta 143 CV; dati motore da listino (nessun dato EEA)"
+   "nota_listino": "listino ufficiale Jaecoo 7 Super Hybrid in vigore dal 01/03/2026, chiavi in mano (messa su strada 690 euro inclusa, IPT e contributo ambientale esclusi), 165 kW di sistema, WLTP 5,5 l/100 km"
   },
   {
    "id": "jaecoo-jaecoo-7-plugin-x-205kw",
@@ -6757,7 +6758,7 @@
    "prezzo_listino_eur": 38900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.automoto.it/listino/jaecoo/jaecoo-7-shs/-p-15-tgdi-phev-pure-auto/190937",
+   "fonte_prezzo": "https://www.omodajaecooitalia.com/wp-content/uploads/Listino-Jaecoo-7-SHS-Marzo-2026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -6771,9 +6772,9 @@
     "5": 0.45,
     "10": 0.2
    },
-   "data_prezzo": "2026-11-18",
+   "data_prezzo": "2026-03-01",
    "note_dati": "consumo a batteria scarica: media delle ibride del segmento; kWh/100 km: media del segmento",
-   "nota_listino": "listino 2026 (uguale su alvolante.it e quotidianomotori.com)"
+   "nota_listino": "listino ufficiale Jaecoo 7 Super Hybrid in vigore dal 01/03/2026, chiavi in mano (messa su strada 690 euro inclusa, IPT e contributo ambientale esclusi), batteria 18,4 kWh"
   },
   {
    "id": "audi-q3-diesel-1968-110kw",
@@ -6790,7 +6791,7 @@
    "prezzo_listino_eur": 45500,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.drivek.it/audi/q3/versioni",
+   "fonte_prezzo": "https://www.volkswagengroup.it/dam/files/88c4f3518eb59b287a96004da7d40843518bbecd/94dfe62c9af1e991502c361f7ac6f2c0/7dabae1d-e7e9-4bad-856c-0d779f7d8d07/MY_27_Listino_Nuova-Audi-Q3_20_10_2026",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -6804,8 +6805,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "nota_listino": "listino Audi Q3 MY27 valido dal 09/07/2026 (autoscout24.it), prezzi uguali su drivek.it",
-   "data_prezzo": "2026-07-09"
+   "nota_listino": "listino ufficiale Audi Italia Q3 MY27 del 20/10/2026 (VW Group Italia), chiavi in mano IVA inclusa, IPT e PFU esclusi",
+   "data_prezzo": "2026-10-20"
   },
   {
    "id": "audi-q3-diesel-1968-147kw",
@@ -6842,18 +6843,18 @@
    "id": "audi-q3-benzina-1498-110kw",
    "marca": "Audi",
    "modello": "Q3",
-   "allestimento": "TFSI 110 kW S tronic Business Advanced",
-   "motore": "TFSI 110 kW 150 CV",
+   "allestimento": "TFSI 118 kW S tronic Business Advanced",
+   "motore": "TFSI 118 kW 160 CV",
    "alimentazione": "benzina",
    "segmento": "SUV premium",
-   "potenza_kw": 110,
+   "potenza_kw": 118,
    "cilindrata_cc": 1498,
    "consumo_l100": 7.69,
    "veicoli_eea": 731,
    "prezzo_listino_eur": 46800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.drivek.it/audi/q3/versioni",
+   "fonte_prezzo": "https://www.volkswagengroup.it/dam/files/88c4f3518eb59b287a96004da7d40843518bbecd/94dfe62c9af1e991502c361f7ac6f2c0/7dabae1d-e7e9-4bad-856c-0d779f7d8d07/MY_27_Listino_Nuova-Audi-Q3_20_10_2026",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -6867,8 +6868,8 @@
     "5": 0.49,
     "10": 0.24
    },
-   "nota_listino": "listino Audi Q3 MY27 valido dal 09/07/2026, Business 44.200",
-   "data_prezzo": "2026-07-09"
+   "nota_listino": "listino ufficiale Audi Italia Q3 MY27 del 20/10/2026, chiavi in mano (IPT esclusa), il TFSI base è ora da 118 kW (160 CV)",
+   "data_prezzo": "2026-10-20"
   },
   {
    "id": "audi-q3-plugin-1395-110kw",
@@ -6887,7 +6888,7 @@
    "prezzo_listino_eur": 51600,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.drivek.it/audi/q3/versioni",
+   "fonte_prezzo": "https://www.volkswagengroup.it/dam/files/88c4f3518eb59b287a96004da7d40843518bbecd/94dfe62c9af1e991502c361f7ac6f2c0/7dabae1d-e7e9-4bad-856c-0d779f7d8d07/MY_27_Listino_Nuova-Audi-Q3_20_10_2026",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -6902,8 +6903,8 @@
     "10": 0.19
    },
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 110 kW dello stesso modello",
-   "nota_listino": "listino Audi Q3 MY27 valido dal 09/07/2026, 150 kW (204 CV) di sistema, i 110 kW sono del motore termico",
-   "data_prezzo": "2026-07-09"
+   "nota_listino": "listino ufficiale Audi Italia Q3 MY27 del 20/10/2026, chiavi in mano (IPT esclusa), 150 kW (204 CV) di sistema",
+   "data_prezzo": "2026-10-20"
   },
   {
    "id": "audi-q3-ibrida-1498-110kw",
@@ -7002,7 +7003,7 @@
    "id": "audi-q3-diesel-1968-142kw",
    "marca": "Audi",
    "modello": "Q3",
-   "allestimento": "Business / S line",
+   "allestimento": "TDI 142 kW quattro S tronic Business Advanced",
    "motore": "2.0 diesel 193 CV",
    "alimentazione": "diesel",
    "segmento": "SUV premium",
@@ -7010,10 +7011,10 @@
    "cilindrata_cc": 1968,
    "consumo_l100": 7.11,
    "veicoli_eea": 42,
-   "prezzo_listino_eur": 42000,
-   "affidabilita_prezzo": "stima",
-   "stato_listino": "fuori listino",
-   "fonte_prezzo": "stima listino Italia Ottobre 2026 / generico",
+   "prezzo_listino_eur": 54700,
+   "affidabilita_prezzo": "verificato",
+   "stato_listino": "a listino",
+   "fonte_prezzo": "https://www.volkswagengroup.it/dam/files/88c4f3518eb59b287a96004da7d40843518bbecd/94dfe62c9af1e991502c361f7ac6f2c0/7dabae1d-e7e9-4bad-856c-0d779f7d8d07/MY_27_Listino_Nuova-Audi-Q3_20_10_2026",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -7027,7 +7028,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "nota_listino": "motore non presente nel listino 2026 consultato"
+   "nota_listino": "listino ufficiale Audi Italia Q3 MY27 del 20/10/2026, chiavi in mano (IPT esclusa), versione di nuovo a listino (Business 52.100, S line 56.900)",
+   "data_prezzo": "2026-10-20"
   },
   {
    "id": "audi-q3-plugin-x-200kw",
@@ -7043,7 +7045,7 @@
    "prezzo_listino_eur": 54600,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.autoscout24.it/informare/novita/audi-q3-my27-piu-tecnologia-e-comfort-senza-aumenti-di-listino/",
+   "fonte_prezzo": "https://www.volkswagengroup.it/dam/files/88c4f3518eb59b287a96004da7d40843518bbecd/94dfe62c9af1e991502c361f7ac6f2c0/7dabae1d-e7e9-4bad-856c-0d779f7d8d07/MY_27_Listino_Nuova-Audi-Q3_20_10_2026",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -7058,8 +7060,8 @@
     "10": 0.19
    },
    "note_dati": "consumo a batteria scarica dalla versione termico da 180 kW dello stesso modello; kWh/100 km da un'altra versione dello stesso modello",
-   "nota_listino": "listino Audi Q3 MY27 valido dal 09/07/2026 (Business 52.000, S line 56.800)",
-   "data_prezzo": "2026-07-09"
+   "nota_listino": "listino ufficiale Audi Italia Q3 MY27 del 20/10/2026, chiavi in mano (IPT esclusa)",
+   "data_prezzo": "2026-10-20"
   },
   {
    "id": "bmw-x1-diesel-1995-110kw",
@@ -7559,7 +7561,7 @@
    "prezzo_listino_eur": 46667,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Mercedes-Benz/classe-gla.html",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/7e9bcc78-5242-469e-ade9-6fa34c723cfe/gla-h247-09072026-011020261.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7573,8 +7575,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "nota_listino": "GLA attuale (H247), listino 2026 consultato il 18/11/2026, autosupermarket.it riporta 30 € in meno, la nuova GLA ibrida è attesa nel 2027",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia GLA (H247) in vigore dal 09/07/2026 aggiornato al 01/10/2026, IVA e messa su strada incluse (IPT esclusa), H247 a fine serie, sostituita dalla GLA ibrida H248",
+   "data_prezzo": "2026-07-09"
   },
   {
    "id": "mercedes-benz-gla-diesel-1950-85kw",
@@ -7591,7 +7593,7 @@
    "prezzo_listino_eur": 44959,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Mercedes-Benz/classe-gla.html",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/7e9bcc78-5242-469e-ade9-6fa34c723cfe/gla-h247-09072026-011020261.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7605,8 +7607,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "nota_listino": "GLA attuale (H247), listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia GLA (H247) in vigore dal 09/07/2026 aggiornato al 01/10/2026, IVA e messa su strada incluse (IPT esclusa), H247 a fine serie",
+   "data_prezzo": "2026-07-09"
   },
   {
    "id": "mercedes-benz-gla-plugin-1332-118kw",
@@ -7657,7 +7659,7 @@
    "prezzo_listino_eur": 43800,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Mercedes-Benz/classe-gla.html",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/7e9bcc78-5242-469e-ade9-6fa34c723cfe/gla-h247-09072026-011020261.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7671,14 +7673,14 @@
     "5": 0.49,
     "10": 0.24
    },
-   "nota_listino": "GLA attuale (H247), listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia GLA (H247) in vigore dal 09/07/2026 aggiornato al 01/10/2026, IVA e messa su strada incluse (IPT esclusa), 100+10 kW mild hybrid, H247 a fine serie, la sostituisce la GLA 180 H248",
+   "data_prezzo": "2026-07-09"
   },
   {
    "id": "mercedes-benz-gla-plugin-1332-120kw",
    "marca": "Mercedes-Benz",
    "modello": "GLA",
-   "allestimento": "GLA 250 e Plug-in Executive",
+   "allestimento": "GLA 250 e Executive",
    "motore": "1.3 turbo plug-in 218 CV",
    "alimentazione": "plugin",
    "segmento": "SUV premium",
@@ -7691,7 +7693,7 @@
    "prezzo_listino_eur": 53255,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Mercedes-Benz/classe-gla.html",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/7e9bcc78-5242-469e-ade9-6fa34c723cfe/gla-h247-09072026-011020261.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7706,8 +7708,8 @@
     "10": 0.19
    },
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 120 kW dello stesso modello; kWh/100 km: media del segmento",
-   "nota_listino": "GLA attuale (H247), listino 2026 consultato il 18/11/2026, 160 kW (218 CV) di sistema",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia GLA (H247) in vigore dal 09/07/2026 aggiornato al 01/10/2026, IVA e messa su strada incluse (IPT esclusa), 120+80 kW, H247 a fine serie",
+   "data_prezzo": "2026-07-09"
   },
   {
    "id": "mercedes-benz-gla-benzina-1332-100kw",
@@ -7755,7 +7757,7 @@
    "prezzo_listino_eur": 55451,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Mercedes-Benz/classe-gla.html",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/7e9bcc78-5242-469e-ade9-6fa34c723cfe/gla-h247-09072026-011020261.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7769,8 +7771,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "nota_listino": "GLA attuale (H247), listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia GLA (H247) in vigore dal 09/07/2026 aggiornato al 01/10/2026, IVA e messa su strada incluse (IPT esclusa), H247 a fine serie",
+   "data_prezzo": "2026-07-09"
   },
   {
    "id": "mercedes-benz-gla-benzina-1332-120kw",
@@ -7818,7 +7820,7 @@
    "prezzo_listino_eur": 48131,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Mercedes-Benz/classe-gla.html",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/7e9bcc78-5242-469e-ade9-6fa34c723cfe/gla-h247-09072026-011020261.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7832,8 +7834,8 @@
     "5": 0.49,
     "10": 0.24
    },
-   "nota_listino": "GLA attuale (H247), listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia GLA (H247) in vigore dal 09/07/2026 aggiornato al 01/10/2026, IVA e messa su strada incluse (IPT esclusa), 120+10 kW mild hybrid, H247 a fine serie, la sostituisce la GLA 200 H248",
+   "data_prezzo": "2026-07-09"
   },
   {
    "id": "mercedes-benz-gla-benzina-1991-165kw",
@@ -7881,7 +7883,7 @@
    "prezzo_listino_eur": 57147,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Mercedes-Benz/classe-gla.html",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/7e9bcc78-5242-469e-ade9-6fa34c723cfe/gla-h247-09072026-011020261.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7895,14 +7897,14 @@
     "5": 0.49,
     "10": 0.24
    },
-   "nota_listino": "GLA attuale (H247), listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia GLA (H247) in vigore dal 09/07/2026 aggiornato al 01/10/2026, IVA e messa su strada incluse (IPT esclusa), 165+10 kW, H247 a fine serie",
+   "data_prezzo": "2026-07-09"
   },
   {
    "id": "mercedes-benz-gla-elettrica-x-165kw",
    "marca": "Mercedes-Benz",
    "modello": "GLA",
-   "allestimento": "nuova GLA 200 Advanced (elettrica)",
+   "allestimento": "GLA 200 Advanced (elettrica)",
    "motore": "elettrico 165 kW 224 CV",
    "alimentazione": "elettrica",
    "segmento": "SUV premium",
@@ -7911,7 +7913,7 @@
    "prezzo_listino_eur": 50156,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://it.motor1.com/news/803224/mercedes-gla-2026-prezzo-elettrica/",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/ef12d641-d534-4517-9101-26d7fcc82ea0/nuova-gla-elettrica-h244-30072026-30072026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -7926,14 +7928,14 @@
     "10": 0.16
    },
    "note_dati": "kWh/100 km: media del segmento",
-   "nota_listino": "listino della nuova GLA elettrica, ordinabile da fine luglio 2026, Executive 46.972",
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia nuova GLA elettrica in vigore dal 30/07/2026, IVA e messa su strada incluse (IPT esclusa), batteria 58 kWh, WLTP 14,8-17,0 kWh/100 km",
    "data_prezzo": "2026-07-30"
   },
   {
    "id": "mercedes-benz-gla-elettrica-x-200kw",
    "marca": "Mercedes-Benz",
    "modello": "GLA",
-   "allestimento": "nuova GLA 250+ Advanced (elettrica)",
+   "allestimento": "GLA 250+ Advanced (elettrica)",
    "motore": "elettrico 200 kW 272 CV",
    "alimentazione": "elettrica",
    "segmento": "SUV premium",
@@ -7942,7 +7944,7 @@
    "prezzo_listino_eur": 55890,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://it.motor1.com/news/803224/mercedes-gla-2026-prezzo-elettrica/",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/ef12d641-d534-4517-9101-26d7fcc82ea0/nuova-gla-elettrica-h244-30072026-30072026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -7957,7 +7959,7 @@
     "10": 0.16
    },
    "note_dati": "kWh/100 km: media del segmento",
-   "nota_listino": "listino della nuova GLA elettrica, ordinabile da fine luglio 2026, Executive 52.706",
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia nuova GLA elettrica in vigore dal 30/07/2026, IVA e messa su strada incluse (IPT esclusa), batteria 85 kWh, WLTP 15,1-17,3 kWh/100 km",
    "data_prezzo": "2026-07-30"
   },
   {
@@ -7973,7 +7975,7 @@
    "prezzo_listino_eur": 67163,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Mercedes-Benz/classe-gla.html",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/7e9bcc78-5242-469e-ade9-6fa34c723cfe/gla-h247-09072026-011020261.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -7988,8 +7990,8 @@
     "10": 0.24
    },
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (165 kW)",
-   "nota_listino": "GLA attuale (H247), listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia GLA (H247) in vigore dal 09/07/2026 aggiornato al 01/10/2026, IVA e messa su strada incluse (IPT esclusa), 225+10 kW, 1991 cc, H247 a fine serie",
+   "data_prezzo": "2026-07-09"
   },
   {
    "id": "tesla-model-3-elettrica-x-208kw",
@@ -8311,7 +8313,7 @@
    "prezzo_listino_eur": 39300,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Skoda/octavia-wagon/1-0-tsi-executive.html",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/b1c900a2-f792-4d24-a1a8-090612198959",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -8325,8 +8327,8 @@
     "5": 0.48,
     "10": 0.23
    },
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Skoda Italia Octavia valido dal 06/11/2026, chiavi in mano (IVA e messa su strada 833 euro incluse, IPT esclusa), WLTP 4,6-4,9 l/100 km",
+   "data_prezzo": "2026-11-06"
   },
   {
    "id": "skoda-octavia-wagon-benzina-x-85kw",
@@ -8341,7 +8343,7 @@
    "prezzo_listino_eur": 30550,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Skoda/octavia-wagon/1-0-tsi-executive.html",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/b1c900a2-f792-4d24-a1a8-090612198959",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -8356,8 +8358,8 @@
     "10": 0.25
    },
    "note_dati": "consumo copiato da Volkswagen T-Cross con motore di pari potenza (85 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Skoda Italia Octavia valido dal 06/11/2026, chiavi in mano (IPT esclusa), WLTP 5,4-5,8 l/100 km",
+   "data_prezzo": "2026-11-06"
   },
   {
    "id": "skoda-octavia-wagon-benzina-x-110kw",
@@ -8372,7 +8374,7 @@
    "prezzo_listino_eur": 35150,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Skoda/octavia-wagon/1-0-tsi-executive.html",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/b1c900a2-f792-4d24-a1a8-090612198959",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -8387,8 +8389,8 @@
     "10": 0.25
    },
    "note_dati": "consumo copiato da Volkswagen T-Roc con motore di pari potenza (110 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Skoda Italia Octavia valido dal 06/11/2026, chiavi in mano (IPT esclusa), WLTP 5,5-5,9 l/100 km",
+   "data_prezzo": "2026-11-06"
   },
   {
    "id": "skoda-octavia-wagon-benzina-x-195kw",
@@ -8403,7 +8405,7 @@
    "prezzo_listino_eur": 48150,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Skoda/octavia-wagon/1-0-tsi-executive.html",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/b1c900a2-f792-4d24-a1a8-090612198959",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -8418,8 +8420,8 @@
     "10": 0.25
    },
    "note_dati": "consumo copiato da Volkswagen Golf con motore simile (180 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Skoda Italia Octavia valido dal 06/11/2026, chiavi in mano (IPT esclusa), WLTP 6,8-7,2 l/100 km",
+   "data_prezzo": "2026-11-06"
   },
   {
    "id": "skoda-octavia-wagon-diesel-x-85kw",
@@ -8434,7 +8436,7 @@
    "prezzo_listino_eur": 36300,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Skoda/octavia-wagon/1-0-tsi-executive.html",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/b1c900a2-f792-4d24-a1a8-090612198959",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -8449,8 +8451,8 @@
     "10": 0.23
    },
    "note_dati": "consumo copiato dal motore EEA più simile dello stesso modello (110 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Skoda Italia Octavia valido dal 06/11/2026, chiavi in mano (IPT esclusa), WLTP 4,4-4,7 l/100 km",
+   "data_prezzo": "2026-11-06"
   },
   {
    "id": "skoda-octavia-wagon-ibrida-x-85kw",
@@ -8465,7 +8467,7 @@
    "prezzo_listino_eur": 34650,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Skoda/octavia-wagon/1-0-tsi-executive.html",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/b1c900a2-f792-4d24-a1a8-090612198959",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -8480,8 +8482,8 @@
     "10": 0.25
    },
    "note_dati": "consumo copiato da Volkswagen Golf con motore di pari potenza (85 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Skoda Italia Octavia valido dal 06/11/2026, chiavi in mano (IPT esclusa), WLTP 5,0-5,4 l/100 km",
+   "data_prezzo": "2026-11-06"
   },
   {
    "id": "skoda-octavia-wagon-ibrida-x-110kw",
@@ -8496,7 +8498,7 @@
    "prezzo_listino_eur": 37450,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Skoda/octavia-wagon/1-0-tsi-executive.html",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/b1c900a2-f792-4d24-a1a8-090612198959",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -8511,8 +8513,8 @@
     "10": 0.25
    },
    "note_dati": "consumo copiato da Cupra Leon Sportstourer con motore di pari potenza (110 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Skoda Italia Octavia valido dal 06/11/2026, chiavi in mano (IPT esclusa), WLTP 5,0-5,4 l/100 km",
+   "data_prezzo": "2026-11-06"
   },
   {
    "id": "ford-focus-sw-ibrida-999-92kw",
@@ -9595,17 +9597,17 @@
    "id": "bmw-i5-touring-elettrica-x-290kw",
    "marca": "BMW",
    "modello": "i5 Touring",
-   "allestimento": "eDrive40 / M60",
+   "allestimento": "i5 xDrive40 Touring",
    "motore": "elettrico 394 CV",
    "alimentazione": "elettrica",
    "segmento": "station wagon elettrica",
    "potenza_kw": 290,
    "consumo_kwh100": 17.8,
    "veicoli_eea": 95,
-   "prezzo_listino_eur": 70000,
-   "affidabilita_prezzo": "stima",
-   "stato_listino": "fuori listino",
-   "fonte_prezzo": "stima listino Italia Ottobre 2026 / generico",
+   "prezzo_listino_eur": 83800,
+   "affidabilita_prezzo": "verificato",
+   "stato_listino": "a listino",
+   "fonte_prezzo": "https://www.press.bmwgroup.com/italy/article/attachment/T0439636IT/650597",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -9619,23 +9621,24 @@
     "5": 0.38,
     "10": 0.16
    },
-   "nota_listino": "motore non presente nel listino 2026 consultato"
+   "nota_listino": "listino ufficiale BMW Serie 5 / i5 Touring valido dal 28/05/2026 (produzione dal 01/07/2026), prezzo con messa su strada, versione ancora a listino",
+   "data_prezzo": "2026-05-28"
   },
   {
    "id": "bmw-i5-touring-elettrica-x-442kw",
    "marca": "BMW",
    "modello": "i5 Touring",
-   "allestimento": "eDrive40 / M60",
+   "allestimento": "i5 M60 xDrive Touring",
    "motore": "elettrico 601 CV",
    "alimentazione": "elettrica",
    "segmento": "station wagon elettrica",
    "potenza_kw": 442,
    "consumo_kwh100": 19.0,
    "veicoli_eea": 42,
-   "prezzo_listino_eur": 85000,
-   "affidabilita_prezzo": "stima",
-   "stato_listino": "fuori listino",
-   "fonte_prezzo": "stima listino Italia Ottobre 2026 / generico",
+   "prezzo_listino_eur": 103900,
+   "affidabilita_prezzo": "verificato",
+   "stato_listino": "a listino",
+   "fonte_prezzo": "https://www.press.bmwgroup.com/italy/article/attachment/T0439636IT/650597",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -9649,7 +9652,8 @@
     "5": 0.38,
     "10": 0.16
    },
-   "nota_listino": "motore non presente nel listino 2026 consultato"
+   "nota_listino": "listino ufficiale BMW Serie 5 / i5 Touring valido dal 28/05/2026 (produzione dal 01/07/2026), prezzo con messa su strada, versione ancora a listino",
+   "data_prezzo": "2026-05-28"
   },
   {
    "id": "cupra-formentor-benzina-1498-110kw",
@@ -9848,7 +9852,7 @@
    "id": "cupra-formentor-benzina-2480-287kw",
    "marca": "Cupra",
    "modello": "Formentor",
-   "allestimento": "V2 / VZ",
+   "allestimento": "VZ5 2.5 TSI 4Drive DSG",
    "motore": "2.5 benzina 390 CV",
    "alimentazione": "benzina",
    "segmento": "SUV medio",
@@ -9856,10 +9860,10 @@
    "cilindrata_cc": 2480,
    "consumo_l100": 12.12,
    "veicoli_eea": 89,
-   "prezzo_listino_eur": 48000,
-   "affidabilita_prezzo": "stima",
-   "stato_listino": "fuori listino",
-   "fonte_prezzo": "stima listino Italia Ottobre 2026 / generico",
+   "prezzo_listino_eur": 69000,
+   "affidabilita_prezzo": "verificato",
+   "stato_listino": "a listino",
+   "fonte_prezzo": "https://www.cupraofficial.it/content/dam/countries/it/cupra-website/listini/2026/11/listino-formentor-112026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -9873,7 +9877,8 @@
     "5": 0.52,
     "10": 0.26
    },
-   "nota_listino": "motore non presente nel listino 2026 consultato"
+   "nota_listino": "listino ufficiale CUPRA Italia Formentor del 04/11/2026, versione ancora a listino",
+   "data_prezzo": "2026-11-04"
   },
   {
    "id": "cupra-formentor-ibrida-1498-110kw",
@@ -10289,16 +10294,16 @@
    "id": "skoda-kamiq-benzina-x-70kw",
    "marca": "Skoda",
    "modello": "Kamiq",
-   "allestimento": "Your Way 1.0 TSI 95 CV (manuale)",
+   "allestimento": "Black Look 1.0 TSI 95 CV (manuale)",
    "motore": "1.0 TSI 95 CV",
    "alimentazione": "benzina",
    "segmento": "SUV compatto",
    "potenza_kw": 70,
    "consumo_l100": 6.39,
-   "prezzo_listino_eur": 27150,
+   "prezzo_listino_eur": 27400,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://autosupermarket.it/marchi/skoda/kamiq",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/fb114a84-0985-42b8-85dd-6207f5097cbf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -10313,23 +10318,23 @@
     "10": 0.26
    },
    "note_dati": "consumo copiato da Volkswagen T-Cross con motore di pari potenza (70 kW)",
-   "nota_listino": "listino 2026 (uguale su patentati.it), Selection 25.500",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Skoda Italia Kamiq con data di validità 29/12/2026, chiavi in mano (IVA e messa su strada 833 euro incluse, IPT esclusa), Your Way non più a listino, usato Black Look (subito sopra Selection a 25.550)",
+   "data_prezzo": "2026-12-29"
   },
   {
    "id": "skoda-kamiq-benzina-x-85kw",
    "marca": "Skoda",
    "modello": "Kamiq",
-   "allestimento": "Your Way 1.0 TSI 115 CV (manuale)",
+   "allestimento": "Black Look 1.0 TSI 115 CV (manuale)",
    "motore": "1.0 TSI 115 CV",
    "alimentazione": "benzina",
    "segmento": "SUV compatto",
    "potenza_kw": 85,
    "consumo_l100": 6.67,
-   "prezzo_listino_eur": 28450,
+   "prezzo_listino_eur": 28700,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Skoda/kamiq/1-0-tsi-95cv-ambition/configuratore.html",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/fb114a84-0985-42b8-85dd-6207f5097cbf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -10344,23 +10349,23 @@
     "10": 0.26
    },
    "note_dati": "consumo copiato da Volkswagen T-Cross con motore di pari potenza (85 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, l'allestimento 130 Edition non è più a listino",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Skoda Italia Kamiq con data di validità 29/12/2026, chiavi in mano (IPT esclusa), Your Way non più a listino, usato Black Look, WLTP 5,3-5,6 l/100 km",
+   "data_prezzo": "2026-12-29"
   },
   {
    "id": "skoda-kamiq-benzina-x-110kw",
    "marca": "Skoda",
    "modello": "Kamiq",
-   "allestimento": "Your Way 1.5 TSI ACT 150 CV (manuale)",
+   "allestimento": "Black Look 1.5 TSI 150 CV (manuale)",
    "motore": "1.5 TSI ACT 150 CV",
    "alimentazione": "benzina",
    "segmento": "SUV compatto",
    "potenza_kw": 110,
    "consumo_l100": 7.17,
-   "prezzo_listino_eur": 30000,
+   "prezzo_listino_eur": 30250,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.patentati.it/listini-auto/marca/Skoda/kamiq/1-0-tsi-115cv-montecarlo.html",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/fb114a84-0985-42b8-85dd-6207f5097cbf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -10375,8 +10380,8 @@
     "10": 0.26
    },
    "note_dati": "consumo copiato da Volkswagen T-Roc con motore di pari potenza (110 kW)",
-   "nota_listino": "listino 2026 consultato il 18/11/2026, l'allestimento 130 Edition non è più a listino",
-   "data_prezzo": "2026-11-18"
+   "nota_listino": "listino ufficiale Skoda Italia Kamiq con data di validità 29/12/2026, chiavi in mano (IPT esclusa), Your Way non più a listino, usato Black Look, WLTP 5,6-5,9 l/100 km",
+   "data_prezzo": "2026-12-29"
   },
   {
    "id": "alfa-romeo-tonale-diesel-1598-96kw",
@@ -10555,7 +10560,7 @@
    "prezzo_listino_eur": 71500,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.press.bmwgroup.com/italy/article/attachment/T0443615IT/641215",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X3_G45_valido_da_prod_01122026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -10570,8 +10575,8 @@
     "10": 0.19
    },
    "note_dati": "consumo a batteria scarica dalla versione ibrida da 135 kW dello stesso modello",
-   "nota_listino": "listino ufficiale BMW X3 (G45) valido dal 12/11/2025, potenza di sistema 220 kW (299 CV), i 135 kW dei dati EEA sono del motore termico",
-   "data_prezzo": "2025-11-12"
+   "nota_listino": "listino ufficiale BMW Italia X3 (G45) valido dal 30/09/2026 (produzione dal 01/12/2026), prezzo con messa su strada, invariato, 220 kW (299 CV) di sistema",
+   "data_prezzo": "2026-09-30"
   },
   {
    "id": "bmw-x3-diesel-1995-110kw",
@@ -10681,7 +10686,7 @@
    "prezzo_listino_eur": 67900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.press.bmwgroup.com/italy/article/attachment/T0443615IT/641215",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X3_G45_valido_da_prod_01122026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -10695,8 +10700,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "nota_listino": "listino ufficiale BMW X3 (G45) valido dal 12/11/2025 per la produzione 2026, stesso prezzo su patentati.it e autosupermarket.it, MSport 71.900",
-   "data_prezzo": "2025-11-12"
+   "nota_listino": "listino ufficiale BMW Italia X3 (G45) valido dal 30/09/2026 (produzione dal 01/12/2026), prezzo con messa su strada, invariato",
+   "data_prezzo": "2026-09-30"
   },
   {
    "id": "bmw-x3-diesel-2993-250kw",
@@ -11087,7 +11092,7 @@
    "prezzo_listino_eur": 66200,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.press.bmwgroup.com/italy/article/attachment/T0443615IT/641215",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X3_G45_valido_da_prod_01122026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -11101,8 +11106,8 @@
     "5": 0.49,
     "10": 0.24
    },
-   "data_prezzo": "2025-11-12",
-   "nota_listino": "listino ufficiale BMW X3 (G45) valido dal 12/11/2025, prezzo confermato su patentati.it il 21/11/2026; consumo reale stimato: WLTP 6,9 l/100 km +26% (scarto della xDrive20d nei dati EEA)"
+   "data_prezzo": "2026-09-30",
+   "nota_listino": "listino ufficiale BMW Italia X3 (G45) valido dal 30/09/2026 (produzione dal 01/12/2026), prezzo con messa su strada, invariato"
   },
   {
    "id": "bmw-x3-diesel-2993-223kw",
@@ -11118,7 +11123,7 @@
    "prezzo_listino_eur": 75900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.press.bmwgroup.com/italy/article/attachment/T0443615IT/641215",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X3_G45_valido_da_prod_01122026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -11132,8 +11137,8 @@
     "5": 0.47,
     "10": 0.22
    },
-   "data_prezzo": "2025-11-12",
-   "nota_listino": "listino ufficiale BMW X3 (G45) valido dal 12/11/2025, prezzo confermato su patentati.it il 21/11/2026; consumo reale stimato: WLTP 6,2 l/100 km +26% (scarto della xDrive20d nei dati EEA)"
+   "data_prezzo": "2026-09-30",
+   "nota_listino": "listino ufficiale BMW Italia X3 (G45) valido dal 30/09/2026 (produzione dal 01/12/2026), prezzo con messa su strada, invariato"
   },
   {
    "id": "bmw-x3-ibrida-2998-293kw",
@@ -11149,7 +11154,7 @@
    "prezzo_listino_eur": 92300,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.press.bmwgroup.com/italy/article/attachment/T0443615IT/641215",
+   "fonte_prezzo": "https://www.bmw.it/content/dam/bmw/marketIT/bmw_it/listini-business-october/Listino_BMW_X3_G45_valido_da_prod_01122026.pdf.coredownload.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 1,
@@ -11163,14 +11168,14 @@
     "5": 0.49,
     "10": 0.24
    },
-   "data_prezzo": "2025-11-12",
-   "nota_listino": "listino ufficiale BMW X3 (G45) valido dal 12/11/2025, solo in allestimento MSport Pro; consumo reale stimato: WLTP 7,8 l/100 km +26% (scarto della xDrive20d nei dati EEA)"
+   "data_prezzo": "2026-09-30",
+   "nota_listino": "listino ufficiale BMW Italia X3 (G45) valido dal 30/09/2026 (produzione dal 01/12/2026), prezzo con messa su strada, invariato"
   },
   {
    "id": "mercedes-benz-gla-elettrica-x-260kw",
    "marca": "Mercedes-Benz",
    "modello": "GLA",
-   "allestimento": "nuova GLA 350 4MATIC Advanced (elettrica)",
+   "allestimento": "GLA 350 4MATIC Advanced (elettrica)",
    "motore": "elettrico 260 kW 354 CV, integrale",
    "alimentazione": "elettrica",
    "segmento": "SUV premium",
@@ -11179,7 +11184,7 @@
    "prezzo_listino_eur": 59221,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/listino_auto/mercedes-gla_elettrica/350_advanced_4matic-automatica-sommario",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/ef12d641-d534-4517-9101-26d7fcc82ea0/nuova-gla-elettrica-h244-30072026-30072026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -11194,7 +11199,7 @@
     "10": 0.16
    },
    "data_prezzo": "2026-07-30",
-   "nota_listino": "listino Mercedes-Benz Italia, ordini dal 30/07/2026 (la 350 4MATIC parte da 56.036 euro in allestimento Executive); consumo WLTP 15,1 kWh/100 km, batteria 85 kWh"
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia nuova GLA elettrica in vigore dal 30/07/2026, IVA e messa su strada incluse (IPT esclusa), batteria 85 kWh, WLTP 15,1-17,6 kWh/100 km"
   },
   {
    "id": "kia-ceed-sportswagon-benzina-998-74kw",
@@ -11735,7 +11740,7 @@
    "prezzo_listino_eur": 27500,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.electricmotornews.com/wp-content/uploads/2025/10/Listino-Prezzi-Jaecoo-5-Sett-25.pdf.pdf",
+   "fonte_prezzo": "https://omodajaecooitalia.com/wp-content/uploads/Listino-Jaecoo-5-ICE-e-EV-Marzo-2026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -11749,8 +11754,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2025-09-01",
-   "nota_listino": "listino ufficiale Jaecoo 5 ICE/EV in vigore dal 1/9/2025, chiavi in mano (messa su strada 690 euro inclusa, contributo ambientale escluso), copia del PDF ufficiale pubblicata da electricmotornews.com (originale su static.omodajaecooitalia.com non raggiungibile); prezzo ancora uguale su alvolante.it (giugno 2026) e patentati.it; solo due allestimenti (Pure, Exclusive 30.500); cilindrata da alvolante.it; consumo reale stimato: WLTP 7,0 l/100 km +20% (nessun motore Chery/Omoda/Jaecoo nei dati EEA)"
+   "data_prezzo": "2026-03-01",
+   "nota_listino": "listino ufficiale Omoda & Jaecoo Italia in vigore dal 01/03/2026, chiavi in mano (messa su strada 690 euro inclusa, IPT e contributo ambientale esclusi), WLTP 7,0 l/100 km"
   },
   {
    "id": "jaecoo-jaecoo-5-ibrida-1499-165kw",
@@ -11796,7 +11801,7 @@
    "prezzo_listino_eur": 35500,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.electricmotornews.com/wp-content/uploads/2025/10/Listino-Prezzi-Jaecoo-5-Sett-25.pdf.pdf",
+   "fonte_prezzo": "https://omodajaecooitalia.com/wp-content/uploads/Listino-Jaecoo-5-ICE-e-EV-Marzo-2026.pdf",
    "piano_tagliandi": {
     "intervallo_km": 20000,
     "intervallo_anni": 2,
@@ -11810,8 +11815,8 @@
     "5": 0.4,
     "10": 0.17
    },
-   "data_prezzo": "2025-09-01",
-   "nota_listino": "listino ufficiale Jaecoo 5 ICE/EV in vigore dal 1/9/2025, chiavi in mano (messa su strada 690 euro inclusa), copia del PDF ufficiale pubblicata da electricmotornews.com (originale su static.omodajaecooitalia.com non raggiungibile); prezzo uguale su automoto.it (Exclusive 38.500); consumo WLTP 16,5 kWh/100 km, batteria 60,9 kWh, autonomia 402 km"
+   "data_prezzo": "2026-03-01",
+   "nota_listino": "listino ufficiale Omoda & Jaecoo Italia in vigore dal 01/03/2026, chiavi in mano (messa su strada 690 euro inclusa), 60,9 kWh, 16,5 kWh/100 km"
   },
   {
    "id": "dr-dr-5-benzina-1498-70kw",
@@ -11827,7 +11832,7 @@
    "prezzo_listino_eur": 20900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.auto.it/marche/dr-motor-drm/modelli/dr-5-2026-3475",
+   "fonte_prezzo": "https://drautomobiles.com/dr-5-collection/",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -11841,8 +11846,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-01-07",
-   "nota_listino": "listino ufficiale non consultabile (drautomobiles.com non raggiungibile), prezzo da auto.it confermato da automoto.it e hdmotori.it (24/11/2025); data della scheda alvolante.it (7/1/2026); non indicato se chiavi in mano; versione base DR 5 a 19.900; consumo reale stimato: WLTP 7,6 l/100 km (CO2 172 g/km) +20% (nessun motore DR/Chery nei dati EEA)"
+   "data_prezzo": "2026-12-30",
+   "nota_listino": "prezzo di listino ufficiale DR Automobiles (pagina aggiornata il 30/12/2026), IVA e messa su strada incluse, IPT esclusa, promo 18.900 fino al 31/12/2026"
   },
   {
    "id": "dr-dr-5-gpl-1498-65kw",
@@ -11858,7 +11863,7 @@
    "prezzo_listino_eur": 22900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/listino_auto/dr-5/1.5_bifuel_collection-sommario",
+   "fonte_prezzo": "https://drautomobiles.com/dr-5-collection/",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -11872,8 +11877,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-01-07",
-   "nota_listino": "listino ufficiale non consultabile (drautomobiles.com non raggiungibile), prezzo da alvolante.it (scheda del 7/1/2026) confermato da auto.it, drivek.it, automoto.it e hdmotori.it; non indicato se chiavi in mano; versione base DR 5 GPL a 21.900; consumo a GPL = WLTP benzina 7,6 l/100 km x 1,25 = 9,5 (uguale al dato GPL dichiarato), +20% di scarto reale (nessun motore DR/Chery nei dati EEA)"
+   "data_prezzo": "2026-12-30",
+   "nota_listino": "prezzo di listino ufficiale DR Automobiles (pagina aggiornata il 30/12/2026), promo 20.900"
   },
   {
    "id": "dr-dr-5-ibrida-1498-70kw",
@@ -11889,7 +11894,7 @@
    "prezzo_listino_eur": 26900,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/listino_auto/dr-5/1.5_hev_collection-automatica-sommario",
+   "fonte_prezzo": "https://drautomobiles.com/dr-5-full-hybrid-collection/",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -11903,8 +11908,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-01-07",
-   "nota_listino": "listino ufficiale non consultabile (drautomobiles.com non raggiungibile), prezzo da alvolante.it (scheda del 7/1/2026) confermato da auto.it, drivek.it e patentati.it (chiavi in mano IPT esclusa); versione base DR 5 HEV a 25.900; i siti di listini indicano 220 kW/299 CV, che è la somma di termico 95 CV ed elettrico 204 CV: qui potenza del termico (70 kW, come per la MG3 Hybrid+); consumo reale stimato: WLTP 5,3 l/100 km (CO2 120 g/km) +20% (nessun motore DR/Chery nei dati EEA)"
+   "data_prezzo": "2026-12-30",
+   "nota_listino": "prezzo di listino ufficiale DR Automobiles (pagina aggiornata il 30/12/2026), promo 22.900, potenza del motore termico (elettrico 150 kW)"
   },
   {
    "id": "mg-hs-ibrida-1496-165kw",
@@ -11920,7 +11925,7 @@
    "prezzo_listino_eur": 31990,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/listino_auto/mg-hs/1.5_t-gdi_hybrid%2B_comfort-automatica-sommario",
+   "fonte_prezzo": "https://www.mgmotor.it/note-legali-promo-mg",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -11934,8 +11939,8 @@
     "5": 0.53,
     "10": 0.26
    },
-   "data_prezzo": "2026-08-09",
-   "nota_listino": "listino ufficiale non consultabile (mgmotor.eu non raggiungibile), prezzo da alvolante.it (scheda del 9/8/2026) confermato da motorbox.com e patentati.it; Luxury 34.490; 165 kW di sistema; consumo reale stimato: WLTP 5,5 l/100 km (CO2 126 g/km) +23% (scarto della ZS Hybrid+ nei dati EEA)"
+   "data_prezzo": "2027-01-02",
+   "nota_listino": "prezzo di listino ufficiale MG Italia dalle note legali delle promozioni (consultate il 02/01/2027), non indicato se chiavi in mano, 165 kW di sistema"
   },
   {
    "id": "mg-hs-plugin-1496-200kw",
@@ -11952,7 +11957,7 @@
    "prezzo_listino_eur": 37990,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://www.alvolante.it/listino_auto/mg-hs/1.5_t-gdi_phev_comfort-automatica-sommario",
+   "fonte_prezzo": "https://www.mgmotor.it/note-legali-promo-mg",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -11966,8 +11971,8 @@
     "5": 0.45,
     "10": 0.2
    },
-   "data_prezzo": "2026-08-09",
-   "nota_listino": "listino ufficiale non consultabile (mgmotor.eu non raggiungibile), prezzo da alvolante.it (scheda del 9/8/2026) confermato da motorbox.com e quotidianomotori.com (37.990, 272 CV); Luxury 40.490; consumo elettrico WLTP 21,8 kWh/100 km da dati EEA (HS plug-in 1496 cc, 1634 veicoli, autonomia 127 km); a batteria scarica consumo stimato della HS Hybrid+ (WLTP 5,5 l/100 km +23%)"
+   "data_prezzo": "2027-01-02",
+   "nota_listino": "prezzo di listino ufficiale MG Italia dalle note legali delle promozioni (consultate il 02/01/2027), non indicato se chiavi in mano"
   },
   {
    "id": "byd-dolphin-g-dm-i-plugin-1498-129kw",
@@ -12169,7 +12174,7 @@
    "prezzo_listino_eur": 28950,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://asset.moto.it/pricelist/auto/996a171e2b3c3785831b86ed4f448ebf/listino-mar-26.pdf",
+   "fonte_prezzo": "https://auto.suzuki.it/modello/VITARA_HYBRID_2024/listino.aspx",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -12184,7 +12189,7 @@
     "10": 0.24
    },
    "data_prezzo": "2026-03-05",
-   "nota_listino": "listino ufficiale Suzuki Vitara Hybrid in vigore dal 05/03/2026, chiavi in mano (IPT esclusa), prezzo confermato su quattroruote.it e drivek.it a dicembre 2026 (automatico 30.950); 80,9 kW, CO2 WLTP 119 g/km; consumo reale stimato: WLTP 5,3 l/100 km +15% (scarto della Vitara 1.4 Hybrid 129 CV nei dati EEA)"
+   "nota_listino": "listino ufficiale sul sito Suzuki Italia (pagina del 27/12/2026), chiavi in mano (IPT esclusa), invariato dal listino del 05/03/2026"
   },
   {
    "id": "suzuki-vitara-ibrida-1373-81kw-allgrip",
@@ -12200,7 +12205,7 @@
    "prezzo_listino_eur": 31950,
    "affidabilita_prezzo": "verificato",
    "stato_listino": "a listino",
-   "fonte_prezzo": "https://asset.moto.it/pricelist/auto/996a171e2b3c3785831b86ed4f448ebf/listino-mar-26.pdf",
+   "fonte_prezzo": "https://auto.suzuki.it/modello/VITARA_HYBRID_2024/listino.aspx",
    "piano_tagliandi": {
     "intervallo_km": 15000,
     "intervallo_anni": 1,
@@ -12215,7 +12220,7 @@
     "10": 0.24
    },
    "data_prezzo": "2026-03-05",
-   "nota_listino": "listino ufficiale Suzuki Vitara Hybrid in vigore dal 05/03/2026, chiavi in mano (IPT esclusa), prezzo confermato su quattroruote.it e drivek.it a dicembre 2026 (automatico 33.950); CO2 WLTP 128 g/km; consumo reale stimato: WLTP 5,4 l/100 km +15% (scarto della Vitara 1.4 Hybrid 129 CV nei dati EEA)"
+   "nota_listino": "listino ufficiale sul sito Suzuki Italia (pagina del 27/12/2026), chiavi in mano (IPT esclusa), invariato dal listino del 05/03/2026"
   },
   {
    "id": "nissan-juke-benzina-999-84kw",
@@ -12280,6 +12285,160 @@
    "data_prezzo": "2026-10-05",
    "nota_listino": "listino Nissan JUKE n°3/2026 del 05/10/2026 (italy.nissannews.com), PDF non consultato: prezzo da automoto.it (listino Ott'26) e quattroruote.it; ad aprile 2026 era 31.800 (alvolante.it); non verificato se il prezzo è chiavi in mano; potenza 69 kW del motore termico come nei dati EEA (105 kW di sistema); consumo reale EEA su 1433 veicoli",
    "veicoli_eea": 1433
+  },
+  {
+   "id": "mercedes-benz-gla-ibrida-1499-100kw",
+   "marca": "Mercedes-Benz",
+   "modello": "GLA",
+   "allestimento": "nuova GLA 180 Executive (ibrida)",
+   "motore": "1.5 benzina ibrida 136 CV (115 kW di sistema)",
+   "alimentazione": "ibrida",
+   "segmento": "SUV premium",
+   "potenza_kw": 100,
+   "cilindrata_cc": 1499,
+   "consumo_l100": 6.9,
+   "prezzo_listino_eur": 43202,
+   "affidabilita_prezzo": "verificato",
+   "stato_listino": "a listino",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/6a6f64b7-8d15-4b00-b46f-d52a3af15afb/listino-nuova-gla-h248-26112026-26112026.pdf",
+   "piano_tagliandi": {
+    "intervallo_km": 20000,
+    "intervallo_anni": 1,
+    "costo_medio_eur": 450
+   },
+   "misura_pneumatici": "235/55 R18",
+   "costo_treno_pneumatici_eur": 750,
+   "durata_pneumatici_km": 30000,
+   "curva_residuo": {
+    "3": 0.6,
+    "5": 0.49,
+    "10": 0.24
+   },
+   "data_prezzo": "2026-11-26",
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia nuova GLA ibrida (H248) in vigore dal 26/11/2026, IVA e messa su strada incluse (IPT esclusa), in concessionaria dal primo trimestre 2027; potenza del motore termico 100 kW (115 kW di sistema, da mercedes-benz.it); consumo reale stimato: WLTP 6,0 l/100 km (valore alto della forchetta 5,5-6,0) +15% (scarto della GLA 180 H247 nei dati EEA: 7,58 l/100 km reali contro 153 g/km WLTP)"
+  },
+  {
+   "id": "mercedes-benz-gla-ibrida-1499-120kw",
+   "marca": "Mercedes-Benz",
+   "modello": "GLA",
+   "allestimento": "nuova GLA 200 Executive (ibrida)",
+   "motore": "1.5 benzina ibrida 163 CV (135 kW di sistema)",
+   "alimentazione": "ibrida",
+   "segmento": "SUV premium",
+   "potenza_kw": 120,
+   "cilindrata_cc": 1499,
+   "consumo_l100": 7.14,
+   "prezzo_listino_eur": 46252,
+   "affidabilita_prezzo": "verificato",
+   "stato_listino": "a listino",
+   "fonte_prezzo": "https://media.mercedes-benz.it/download/6a6f64b7-8d15-4b00-b46f-d52a3af15afb/listino-nuova-gla-h248-26112026-26112026.pdf",
+   "piano_tagliandi": {
+    "intervallo_km": 20000,
+    "intervallo_anni": 1,
+    "costo_medio_eur": 450
+   },
+   "misura_pneumatici": "235/55 R18",
+   "costo_treno_pneumatici_eur": 750,
+   "durata_pneumatici_km": 30000,
+   "curva_residuo": {
+    "3": 0.6,
+    "5": 0.49,
+    "10": 0.24
+   },
+   "data_prezzo": "2026-11-26",
+   "nota_listino": "listino ufficiale Mercedes-Benz Italia nuova GLA ibrida (H248) in vigore dal 26/11/2026, IVA e messa su strada incluse (IPT esclusa), in concessionaria dal primo trimestre 2027; potenza del motore termico 120 kW (135 kW di sistema, da mercedes-benz.it); consumo reale stimato: WLTP 6,1 l/100 km (valore alto della forchetta 5,7-6,1) +17% (scarto della GLA 200 H247 nei dati EEA: 7,75 l/100 km reali contro 154 g/km WLTP)"
+  },
+  {
+   "id": "skoda-octavia-wagon-ibrida-1498-100kw",
+   "marca": "Skoda",
+   "modello": "Octavia Wagon",
+   "allestimento": "1.5 TSI Full Hybrid 136 CV Executive",
+   "motore": "1.5 TSI benzina full hybrid 136 CV (100 kW di sistema)",
+   "alimentazione": "ibrida",
+   "segmento": "station wagon",
+   "potenza_kw": 100,
+   "cilindrata_cc": 1498,
+   "consumo_l100": 6.24,
+   "prezzo_listino_eur": 36400,
+   "affidabilita_prezzo": "verificato",
+   "stato_listino": "a listino",
+   "fonte_prezzo": "https://www.skoda-auto.it/_doc/b1c900a2-f792-4d24-a1a8-090612198959",
+   "piano_tagliandi": {
+    "intervallo_km": 15000,
+    "intervallo_anni": 1,
+    "costo_medio_eur": 280
+   },
+   "misura_pneumatici": "205/55 R16",
+   "costo_treno_pneumatici_eur": 480,
+   "durata_pneumatici_km": 30000,
+   "curva_residuo": {
+    "3": 0.61,
+    "5": 0.5,
+    "10": 0.25
+   },
+   "data_prezzo": "2026-11-06",
+   "nota_listino": "listino ufficiale Skoda Italia Octavia valido dal 06/11/2026, chiavi in mano (IPT esclusa), prime consegne da gennaio 2027 (comunicato VW Group Italia del 09/11/2026); potenza di sistema come per la VW T-Roc 1.5 TSI Hybrid; cilindrata da quotidianomotori.com; consumo reale stimato: WLTP 5,2 l/100 km (valore alto della forchetta 4,7-5,2) +20% (nessuna Octavia full hybrid nei dati EEA)"
+  },
+  {
+   "id": "jaecoo-jaecoo-7-benzina-1598-108kw",
+   "marca": "Jaecoo",
+   "modello": "Jaecoo 7",
+   "allestimento": "Pure 1.6 TGDi 2WD (7DCT)",
+   "motore": "1.6 TGDi benzina 147 CV",
+   "alimentazione": "benzina",
+   "segmento": "SUV medio",
+   "potenza_kw": 108,
+   "cilindrata_cc": 1598,
+   "consumo_l100": 8.4,
+   "prezzo_listino_eur": 31900,
+   "affidabilita_prezzo": "verificato",
+   "stato_listino": "a listino",
+   "fonte_prezzo": "https://omodajaecooitalia.com/wp-content/uploads/Listino-Jaecoo-7-ICE-Marzo-2026.pdf",
+   "piano_tagliandi": {
+    "intervallo_km": 15000,
+    "intervallo_anni": 1,
+    "costo_medio_eur": 200
+   },
+   "misura_pneumatici": "215/55 R17",
+   "costo_treno_pneumatici_eur": 520,
+   "durata_pneumatici_km": 30000,
+   "curva_residuo": {
+    "3": 0.63,
+    "5": 0.52,
+    "10": 0.26
+   },
+   "data_prezzo": "2026-03-01",
+   "nota_listino": "listino ufficiale Jaecoo 7 benzina in vigore dal 01/03/2026, chiavi in mano (messa su strada 690 euro inclusa, IPT e contributo ambientale esclusi), Select 33.900; consumo reale stimato: WLTP 7,0 l/100 km (CO2 159 g/km) +20% (nessun motore Chery/Omoda/Jaecoo nei dati EEA)"
+  },
+  {
+   "id": "dacia-spring-elettrica-x-60kw",
+   "marca": "Dacia",
+   "modello": "Spring",
+   "allestimento": "Expression electric 80",
+   "motore": "elettrico 80 CV, batteria 27,5 kWh",
+   "alimentazione": "elettrica",
+   "segmento": "citycar elettrica",
+   "potenza_kw": 60,
+   "consumo_kwh100": 12.7,
+   "prezzo_listino_eur": 17900,
+   "affidabilita_prezzo": "verificato",
+   "stato_listino": "a listino",
+   "fonte_prezzo": "https://cdn.group.renault.com/dac/it/listini/nuova-spring.pdf",
+   "piano_tagliandi": {
+    "intervallo_km": 20000,
+    "intervallo_anni": 2,
+    "costo_medio_eur": 140
+   },
+   "misura_pneumatici": "165/70 R14",
+   "costo_treno_pneumatici_eur": 450,
+   "durata_pneumatici_km": 30000,
+   "curva_residuo": {
+    "3": 0.45,
+    "5": 0.37,
+    "10": 0.16
+   },
+   "data_prezzo": "2026-11-18",
+   "nota_listino": "listino ufficiale Dacia Italia della nuova Spring del 18/11/2026, chiavi in mano (IVA esclusa 14.060,20 x 1,22 + messa su strada); consumo WLTP 12,7 kWh/100 km, batteria 27,5 kWh e autonomia 250 km da auto.it (non nel listino)"
   }
  ]
 }
