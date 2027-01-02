@@ -2,9 +2,9 @@
   "formato": 1,
   "file": {
     "auto.json": {
-      "byte": 388321,
-      "sha256": "a9c36aca65021de025ceccfab3b581f2e3ec09b76a78c0a796c30e435e4624c8",
-      "data": "2026-12-16"
+      "byte": 401514,
+      "sha256": "85c5a40fde54dea81269897aa3e603a46b35b440e21639a941739ea9a634eded",
+      "data": "2027-01-02"
     },
     "carburanti.json": {
       "byte": 1086,
@@ -13,8 +13,8 @@
     },
     "listino.json": {
       "byte": 313759,
-      "sha256": "6abc55ac07347ed18434ebf5442092d69fd152282d25d2cb531e302c8b0964e4",
-      "data": "2026-12-16"
+      "sha256": "a1d3dbd8ffdbcf7cb23ad1c07f0c56828f6e28dbb09808326b0fefa9bd18a5f4",
+      "data": "2027-01-02"
     },
     "storico_carburanti_it.csv": {
       "byte": 35184,
